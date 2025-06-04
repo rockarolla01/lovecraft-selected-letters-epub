@@ -49,5 +49,7 @@
 - text-author has a date - date supported for poems only
 - no empty line after the poem
 
+&#769; - accent
+
 
 https://www.imagetotext.info/
