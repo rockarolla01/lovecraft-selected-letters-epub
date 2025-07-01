@@ -800,54 +800,89 @@
    <p>I am, Gents, yr. obt. &ampc</p>
    <p>M. LOLLIVS</p>
   </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <section>
+   <title>
+    <p>55. TO REINHARDT KLEINER</p>
+   </title>
+   <p>date</p>
+   <p></p>
+   <p></p>
+   <empty-line/>
+   <p>Admirable St. John:—</p>
+   <empty-line/>
+   <p>I celebrated Columbus Day by one of my cherished solitary rambles through the agrestic recesses of Quinsnicket Park. The day was as delightful as October can produce, and I had the most congenial of companions—a pocket telescope, and a century-old copy of Thomson's <emphasis>Seasons</emphasis>—which Alfredus despises so bitterly. As is my custom, I read those parts which possessed a particular bearing on the season—including the episode of Lavinia, where Mr. Pope inserted several lines of his own when criticising Thomson's rough MS. The time was late afternoon, and it was delightful to penetrate the primeval country after leaving behind the alienised suburbs where reigns Hebrew, Italian, and French-Canadian squalor. As I mounted the slope which leads to the most delightful portion of the forest, the sun was cut off from me, and was visible shining on the plains and villages below in such a manner that the scene suggested a beautiful picture rather than actual landskip. As I bade farewell to the meadows at set of sun, I regretted the absence of my camera; for truly, few sights are more lovely than that of the harvest fields by twilight, walls, hedges, stubble, sheaves, and all, blending into a delicious whole. Verily, I cannot comprehend the psychology of a town poet who can fail to succumb to the spell! And as if to complete the enchantment, I heard the mellow voices of distant swains in simple melody. True, they were probably town youths on an outing; but I preferred to think of them as the scions of that contented peasantry of old, who happy stirr'd the glebe.</p>
+   <empty-line/>
+   <p>Yr. most Obt. humble Servt.,</p>
+   <p>H. Paget Lowe</p>
+  </section>
+  <section>
+   <title>
+    <p>56. TO REINHARDT KLEINER</p>
+   </title>
+   <p>Same Old Address</p>
+   <p>November 9, 1919</p>
+   <empty-line/>
+   <p>Lothario Chimney, Esqr. / Brooklyn, in New-York / Philandering and Nocotinical Sir:—</p>
+   <empty-line/>
+   <p>Anent tobacco—I fancy you will be tired of it ere long. Lest you assign to me an excess of credit for conscious asceticism, let me say that perhaps the chief factor in my abstinence from the beguiling weed is that I detest the d—d stuff most cordially! Its fumes are disgusting to me, hence though I smoked when about twelve years old—just to seem like a grown man—I left off as soon as I acquired long trousers; which formed a substitute symbol of independent adulthood. I cannot see yet what anyone finds attractive about the habit of imitating a smokestack! . . .</p>
+   <p>. . . . .At 7:00 a party consisting of Miss H., her aunt, young Lee, and L. Theobald set out for the great event. Arriving early at the Copley-Plaza, we obtained front seats; so that during the address I sat directly opposite the speaker, not ten feet from him. Dunsany entered late, accompanied and introduced by Prof. George Baker of Harvard. He is of Galpinian build—6 ft. 2 in. in height, and very slender. His face is fair and pleasing, though marred by a slight moustache. In manner he is boyish and a trifle awkward; and his smile is winning and infectious. His hair is light brown. His voice is mellow and cultivated, and very clearly British. He pronounces <emphasis>were</emphasis> as <emphasis>wair</emphasis>, etc. Dunsany first touched upon his ideals and methods; then hitched a chair up to his reading table, seated himself, crossed his long legs, and commenced reading his short play, <emphasis>The Queen's Enemies</emphasis>. This is based very obviously upon the anecdote of Nitocris in the second book of Herodotus; but Dunsany averred that he had purposely avoided reading details or even learning the names of the characters in the story, for fear his original imaginative work on the play might be hampered or impaired. I advise you to read it for yourself—it is in <emphasis>Plays of Gods and Men</emphasis>, which every well-regulated library has or ought to have on the shelves. Later Dunsany read selections from other works of his, including a masterly burlesque on his own style—<emphasis>Why the Milkman Shudders when he Sees the Dawn</emphasis>. As he read this, he could not repress his own smiles and incipient chuckles! The audience was large, select, and appreciative; and after the lecture Dunsany was encircled by autograph-seekers. Egged on by her aunt, Miss Hamlet almost mustered up courage enough to ask for an autograph, but weakened at the last moment. Of this more anon. For mine own part, I did not seek a signature; for I detest fawning upon the great. Dunsany himself has written a piece (<emphasis>Fame and the Poet</emphasis>, in the August </emphasis>Atlantic</emphasis>) which shews his contempt for the flatterers of genius. To some of those with whom he shook hands, Dunsany remarked that he had a severe headache. I could sympathise; for although I had stood the day of unusual exertion remarkably well, my poor cranium was pounding and reeling most lamentably the pain having begun about half way through the lecture. Still, I was able to keep up and navigate my course through the maze of now disarranged chairs in the vast ballroom where the address was delivered. We saw Dunsany enter his cab and drive off; then repaired to the nearest white post for my South Stationward car. . . . Altogether it was a most remarkable and highly enjoyable experience for me in these latter days of valetudinarian retirement. I had not been in Boston before since Jan. 1916—and not in Cambridge since <emphasis>1910</emphasis>. To see and hear a favourite author is something rare indeed for one whose favourites lie so largely in the past! With you, Mocrates, and little Galpinius there, my pleasure would have been compleat!</p>
+   <p>The one sequel to the lecture does not concern me, but deserves narration (an unconsciously egotistical sentence!). Miss H. could not quite give up the idea of an autograph, so on the following day wrote a letter to Dunsany, enclosing several tokens of esteem for him and for his wife; the greatest of which was a genuine autograph letter of Abraham Lincoln. Soon afterward she received a most courteous reply from His Lordship, written personally with his celebreated <emphasis>quill</emphasis>, and containing a pleasant enclosed note from Lady Dunsany! Of this letter from so great an author, Miss H. is justly proud in the extreme; and she will doubtless retain it as a treasure of priceless worth. I will here present a verbatim transcription!</p>
+   <cite>
+    <p>"My dear Miss Hamlet:—</p>
+	<p>Thank you very much for your kind letter and present, and for the charming little presents to my wife. I had not seen the Lincoln Letter before, and I am very glad to have it. It is a stately letter, and above all, it is full of human kindness; and I doubt if any of us by any means can achieve anything better than that.</p>
+	<p>With many thanks,</p>
+	<p>Yours very cincerely,</p>
+	<p><emphasis>Dunsany</emphasis></p>
+	<p>P.S. I'll write plenty more for you"</p>
+   </cite>
+   <empty-line/>
+   <p>Yr. most oblig'd Obt. Servt.</p>
+   <p>Humphry Littlewit, Gent.</p>
+  </section>
+  <section>
+   <title>
+    <p>57. TO REINHARDT KLEINER</p>
+   </title>
+   <p>Twickenham</p>
+   <p>3rd Decr., 1919</p>
+   <empty-line/>
+   <p>My dear Kleiner:—</p>
+   <empty-line/>
+   <p>As you infer, <emphasis>The White Ship</emphasis> is in part influenced by my new Dunsanian studies. There are many highly effective points in Dunsany's style, and any writer of imaginative prose will be the better for having read him. . . . Today I go down to obtain the very latest Dunsany book—just published—<emphasis>Unhappy Far-Off Things</emphasis>, which I first saw advertised in the November <emphasis>Atlantic</emphasis>. Recently I read <emphasis>Time and the Gods</emphasis>, which is not only highly interesting but richly philosophical. You surely must read Dunsany—in places his work is pure poetry despite the prose medium. If anyone can restore the old literary Kleiner it is this same Edward John Moreton Drax Plunkett! . . .</p>
+   <p>I am glad to say that during the past two months my mother's health has shewn a more decided improvement than at any other time since her breakdown in January. She will not, however, be strong enough to return home for a very long time. . . .</p>
+   <empty-line/>
+   <p>With sincere assurances of profound esteem and unvarying regard,</p>
+   <p>I am, Sir,</p>
+   <empty-line/>
+   <p>Ever yr. most humble, most obedient Servt.</p>
+   <p>Horace Walpole.</p>
+  </section>
+  <section>
+   <title>
+    <p>58. THE GALLOMO (TO GALPIN, LOVECRAFT, &amp; MOE)</p>
+   </title>
+   <p>Providence, RI.</p>
+   <p>December 11, 1919</p>
+   <empty-line/>
+   <p>Before quitting the subject of Loveman and horror stories, I must relate the frightful dream I had the night after I received S. L.'s latest letter. We have lately been discussing weird tales at length, and he has recommended several hair-raising books to me; so that I was in the mood to connect him with any thought of hideousness or supernatural terror. I do not recall how this dream began, or what it was really all about. There remains in my mind only one damnably blood-curdling fragment whose ending haunts me yet.</p>
+   <p>We were, for some terrible yet unknown reason, in a very strange and very ancient cemetery—which I could not identify. I suppose no Wisconsinite can picture such a thing—but we have them in New-England; horrible old places where the slate stones are graven with odd letters and grotesque designs such as a skull and crossbones. In some of these places one can walk a long way without coming upon any grave less than an hundred and fifty years old. Some day, when Cook issues that promised <emphasis>Monadnock</emphasis>, you will see my tale <emphasis>The Tomb</emphasis>, which was inspired by one of these places. Such was the scene of my dream—a hideous hollow whose surface was covered with a coarse, repulsive sort of long grass, above which peeped the shocking stones and markers of decaying slate. In a hillside were several tombs whose facades were in the last stages of decrepitude. I had an odd idea that no living thing had trodden that ground for many centuries till Loveman and I arrived. It was very late in the night—probably in the small hours, since a waning crescent moon had attained considerable height in the east. Loveman carried, slung over his shoulder, a portable telephone outfit; whilst I bore two spades. We proceeded directly to a flat sepulchre near the centre of the horrible place, and began to clear away the moss-grown earth which had been washed down upon it by the rains of innumerable years. Loveman, in the dream, looked exactly like the snap-shots of himself which he has sent me—a large, robust young man, not the least Semitic in features (albeit dark), and very handsome save for a pair of protruding ears. We did not speak as he laid down his telephone outfit, took a shovel, and helped me clear away the earth and weeds. We both seemed very much impressed with something—almost awestruck. At last we completed these preliminaries, and Loveman stepped back to survey the sepulchre. He seemed to know exactly what he was about to do, and I also had an idea—though I cannot now remember what it was! All that I recall is that we were following up some idea which Loveman had gained as the result of extensive reading in some rare old books, of which he possessed the only existing copies. (Loveman, you may know, has a vast library of rare first editions and other treasures precious to the bibliophile's heart.) After some mental estimates, Loveman took up his shovel again, and using it as a lever, sought to pry up a certain slab which formed the top of the sepulchre. He did not succeed, so I approached and helped him with my own shovel. Finally we loosened the stone, lifted it with our combined strength, and heaved it away. Beneath was a black passageway with a flight of stone steps; but so horrible were the miasmic vapours which poured up from the pit, that we stepped back for a while without making further observations. Then Loveman picked up the telephone outfit and began to uncoil the wire—speaking for the first time as he did so.</p>
+   <p>"I'm really sorry," he said in a mellow, pleasant voice; cultivated, and not very deep, "to have to ask you to stay above ground, but I couldn't answer for the consequences if you were to go down with me. Honestly, I doubt if anyone with a nervous system like yours could see it through. You can't imagine what I shall have to see and do—not even from what the book said and from what I have told you—and I don't think anyone without ironclad nerves could ever go down and come out of that place alive and sane. At any rate, this is no place for anybody who can't pass an army physical examination. I discovered this thing, and I am responsible in a way for anyone who goes with me—so I would not for a thousand dollars let you take the risk. But I'll keep you informed of every move I make by the telephone—you see I've enough wire here to reach to the center of the earth and back!"</p>
+   <p>I argued with him, but he replied that if I did not agree, he would call the thing off and get another fellow-explorer—he mentioned a "Dr. Burke," a name altogether unfamiliar to me. He added, that it would be of no use for me to descend alone, since he was sole possessor of the real key to the affair. Finally I assented, and seated myself upon a marble bench close by the open grave, telephone in hand. He produced an electric lantern, prepared the telephone wire for unreeling, and disappeared down the damp stone steps, the insulated wire rustling as it uncoiled. For a moment I kept track of the glow of his lantern, but suddenly it faded out, as if there were a turn in the stone staircase. Then all was still. After this came a period of dull fear and anxious waiting. The crescent moon climbed higher, and the mist or fog about the hollow seemed to thicken. Everything was horribly damp and bedewed, and I thought I saw an owl flitting somewhere in the shadows. Then a clicking sounded in the telephone receiver.</p>
+   <p>"Lovecraft-I think I'm finding it"—the words came in a tense, excited tone. Then a brief pause, followed by more words in a tone of ineffable awe and horror.</p>
+   <p>"God, Lovecraft! <emphasis>If you could see what I am seeing!</emphasis>" I now asked in great excitement what had happened. Loveman answered in a trembling voice:</p>
+   <p>"I can't tell you—I don't dare—I never dreamed of <emphasis>this</emphasis>—I can't tell—It's enough to unseat any mind——wait——What's this?" Then a pause, a clicking in the receiver, and a sort of despairing groan. Speech again—</p>
+   <p>"Lovecraft—for God's sake—it's all up—Beat it! <emphasis>Beat it!</emphasis> Don't lose a second!" I was now thoroughly alarmed, and frantically asked Loveman to tell what the matter was. He replied only "Never mind! Hurry!" Then I felt a sort of offence through my fear—it irked me that anyone should assume I would be willing to desert a companion in peril. I disregarded his advice and told him I was coming down to his
+aid. But he cried.</p>
+   <p>"Don't be a fool—it's too late—there's no use—nothing you or anyone can do now." He seemed calmer—with a terrible, resigned calm, as if he had met and recognised an inevitable, inescapable doom. Yet he was obviously anxious that I should escape some unknown peril.</p>
+   <p>"For God's sake get out of this, if you can find the way! I'm not joking—So long, Lovecraft, won't see you again—God! Beat it! <emphasis>Beat it!</emphasis>" As he shrieked out the last words, his tone was a frenzied crescendo. I have tried to recall the wording as nearly as possible, but I cannot reproduce the tone. There followed a long—hideously long—period of silence. I tried to move to assist Loveman, but was absolutely paralysed. The slightest motion was an impossibility. I could speak, however, and kept calling excitedly into the telephone—"Loveman! Loveman! What is it? What's the trouble?" But he did not reply. And then came the unbelievably frightful thing—the awful, unexplainable, almost unmentionable thing. I have said that Loveman was now silent, but after a vast interval of terrified waiting another clicking came into the receiver. I called "Loveman—are you there?" And in reply came a <emphasis>voice</emphasis>—a thing which I cannot describe by any words I know. Shall I say that it was hollow—very deep—fluid—gelatinous—infinitely distant—unearthly—guttural—thick? What shall I say? In that telephone I heard it; heard it as I sat on a marble bench in that very ancient unknown cemetery with the crumbling stones and tombs and long grass and dampness and the owl and the waning crescent moon. Up from the sepulchre it came, and this is what it said:</p>
+   <p>"YOU FOOL, LOVEMAN IS DEAD!"</p>
+   <p>Well, that's the whole damn thing! I fainted in the dream, and the next I knew I was awake—and with a prize headache! I don't know yet what it was all about—what on (or under) earth we were looking for, or what that hideous voice at the last was supposed to be. I have read of ghouls—mould shades—but hell—the headache I had was worse than the dream! Loveman will laugh when I tell him about that dream! In due time, I intend to weave this picture into a story, as I wove another dream-picture into <emphasis>The Doom that Came to Sarnath</emphasis>. I wonder, though, if I have a right to claim authorship of things I dream? I hate to take credit, when I did not really think out the picture my own conscious wits. Yet if I do not take credit, who'n Heaven <emphasis>will</emphasis> I give credit tuh? Coleridge claimed <emphasis>Kubla Khan</emphasis>, so I guess I'll claim the thing an' let it go at that. But believe muh, that was <emphasis>some</emphasis> dream!!</p>
+   <p>Well, God rest you, Merry Gentlemen, may nothing you dismay.</p>
+   <empty-line/>
+   <p>Well, God rest you, Merry Gentlemen, may nothing you dismay.</p>
+   <p>Your affectionate Grandfather,</p>
+   <p>M. LOLLIVS. TIBALDVS</p>
+  </section>
 
 
 
