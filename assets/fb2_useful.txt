@@ -49,10 +49,22 @@
 - text-author has a date - date supported for poems only
 - no empty line after the poem
 
-&#769; - accent
+&#769; - accent (after the letter) - бо́льшую
 
+----
+Pics:
+
+</empty-line>
+<image />
+<p>optional caption</p>
+</empty-line>
+
+----
 
 
 
 αταραχια
 Α α, Β β, Γ γ, Δ δ, Ε ε, Ζ ζ, Η η, Θ θ, Ι ι, Κ κ, Λ λ, Μ μ, Ν ν, Ξ ξ, Ο ο, Π π, Ρ ρ, Σ σ ς, Τ τ, Υ υ, Φ φ, Χ χ, Ψ ψ, Ω ω
+
+
+
