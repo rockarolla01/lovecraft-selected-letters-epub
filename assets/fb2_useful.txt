@@ -29,6 +29,12 @@
     <stanza>
    </poem>
 
+   <cite>
+    <p></p>
+    <p></p>
+    <p></p>
+   </cite>
+
 <emphasis>
 <subtitle>
 <sup>
@@ -68,3 +74,7 @@ Pics:
 
 
 
+How to proofread:
+- Check original for </emphasis>
+- Check original for long dashes
+- Check that formats is consistent (same pattern of empty lines, etc)
