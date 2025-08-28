@@ -1024,8 +1024,78 @@
    <p>Yr. obt. Servt.</p>
    <p>Theobaldus</p>
   </section>
-
-
-
+  <section>
+   <title>
+    <p67. TO REINHARDT KLEINER></p>
+   </title>
+   <p>Theobald Manor</p>
+   <p>June 11, 1920</p>
+   <empty-line/>
+   <p>Revered Bolingbroke:—</p>
+   <empty-line/>
+   <p>Your recent indifference to cosmical ideas is actually puzzling to me. Of course, we know that there is no life after death; for life and thought are peculiar to complex material organisms; but about us stretches an illimitable expanse of space filled with other worlds—an expanse wherein we are as nothing—and the titanic questions it suggests fairly beat upon the human mind in a desperate tattoo. What I cannot comprehend, is how your <emphasis>imagination</emphasis> can fail to react to these mysterious abysses; how you can escape the burning curiosity of a child at a nearly-closed door through whose crevice come sounds of strange and unearthly wonder, and fragments of sights that suggest unthinkable things. How, after these terrible glimpses, you can still remain indifferent to ultramundane hints; can still take tiny mankind and his affairs and desires seriously, I find actual difficulty in understanding. My only solution is that in you emotion replaces imagination; that the keenly sensitive development which in the philosopher affects the imaginative and speculative functions, in the poet affects those simple nervous-ganglial centres which give rise to the emotions of human relationship.</p>
+   <p>You and I undoubtedly represent cases of unusually <emphasis>localised<emphasis> and precisely opposite nervous development. I am objective enough to realise that my lack of interest in purely human matters is in its way as inexplicable to the humano-centrist, as his lack of interest in cosmic problems is to me. We both <emphasis>see the same things</emphasis>, but because of our dissimilar receptive or interpretative organisations these things assume with us a totally different order in our active consciousness. You are looking through a microscope, I through a telescope; you tend toward subjectivity, I toward objectivity. Your valuecentric standard is man, mine infinity and eternity. Perhaps a good illustration of our differences—or of my difference from the average person in this especial matter—would be the manner of receiving that gradual unfolding or reality from ideality which comes with years, and which is sometimes called <emphasis>disillusionment</emphasis>. When young, we believe in the existence of many virtues which our older eyes perceive to be unreal. That is, as we grow older we perceive more and more keenly that the motives for human acts are exclusively selfish, and that the average person is governed by no moral law save appearances and self-interest. To most, and probably to you, this disillusionment was markedly <emphasis>painful</emphasis>. The discovery of the unreality of "Sunday-School" motives gives to the average person something of an unwelcome shock. But to me, this process had merely a <emphasis>scientific interest</emphasis>. All motives being simply material phenomena, I was not at all crushed at finding that the idealistic system is false; if I was annoyed, It was only in the way that a scientist is annoyed when an old theory breaks down and he is forced to assimilate the details of a new theory. For human ideals never had any personal interest or application to me. I was ever an intellectual outsider-spectator and not a participant. Dissillusionment's only pang was a sense of mortification at a slight scientific error—an error whereby I had estimated too large a gap betwixt the species <emphasis>homo sapiens</emphasis> and <emphasis>homo niger vel Africannus</emphasis>. I now saw that these species, together with the extinct <emphasis>pithecanthropus erectus</emphasis> of Java, represent less evolutional separation than I had before calculated. But as for emotional disturbance over "lost ideals"—bah! Theobaldus was a cosmic observer—</p>
+   <poem>
+    <stanza>
+     <v>"What's Hecuba to him, or he to Hecuba,</v>
+     <v>That he shou'd weep for her?"</v>
+	</stanza>
+   </poem>
+   <empty-line/>
+   <p>And so years have not changed me very much. An outlook like mine never has many disturbances; for no matter what I may observe in man, it neither surprises nor impresses me. Of course, I have personal preferences and disgusts; but to me all personal things are philosophically trivial. My human reactions remain as in childhood because I deem them superficial. I have the same repulsions and respects, and disillusionment does not "mature" or "broaden" them, because they were always based on <emphasis>pure taste, never faith</emphasis>. . . .</p>
+   <p>. . . . . As to dreams—the only trouble with fictionising them is plot-invention. In spite of all the value of imagery, the real Zoë and Psyche of a story is the <emphasis>plot</emphasis>-a connected, climactic unit which must move along with relentless coherence and suspense to a thrill of horror and surprise which shall impress the reader more than all the fine speech and scenery combined. The plot must be stronger than the atmosphere, else the "story" will degenerate into a mere fantasy. It is far easier to write prose-poems than to create real stories, and I am determined to make my products <emphasis>stories</emphasis> in every sense of the word. In <emphasis>Randolph Carter</emphasis> I did my best. I cannot always reach that level, but I can at least avoid such vogue junk as my <emphasis>Memory</emphasis> in the <emphasis>Coöperative</emphasis>. De Quincey is familiar to me, but impressed me more with his language and erudition than with his fancy. I never took opium, but if I can't beat him for <emphasis>dreams</emphasis> from the age of three or four up, I am a dashed liar! Space, strange cities, weird landscapes, unknown monsters, hideous ceremonies, Oriental and Egyptian gorgeousness, and indefinable mysteries of life, death, and torment, were daily—or rather nightly commonplaces to me before I was six years old. Today it is the same, save for a slightly increased <emphasis>objectivity</emphasis>. Today the percentage of dreams in which I am an observer and not an actor has slightly risen. As to the Rubaiyat of Omar and Fitzgerald, it is so long since I read the thing that I have forgotten its details. I did not especially like it—which is doubtless the reason I never perused it a second time. I am now perusing some of the pessimistical writings of S. L. Clemens, which I find much to my taste. "What is Man?" is a veritable masterpiece.</p>
+   <empty-line/>
+   <p>Yr. most obt. humble Servt.</p>
+   <p>H:Lovecraft</p>
+  </section>
+  <section>
+   <title>
+    <p>68. TO REINHARDT KLEINER</p>
+   </title>
+   <p>Still at the Old Stand</p>
+   <p>June 25, 1920</p>
+   <empty-line/>
+   <p>Venerated Viscount:—</p>
+   <empty-line/>
+   <p>As to philosophy—its effects on various individuals are different. I merely know that in my case the cosmos dwarfs my interest in the tiny insects called men. Their doings seem so absurd and trivial when one reflects upon their absolute insignificance. I wish the poor devils (including myself, of course) could all be mercifully blotted out by a whiff of cyanogen gas in some comet's tail! The immortality myth is too childish to talk about. Of course there can be no technically positive knowledge of anything of the sort, but we may safely say that a life snuffed out survives no more than an electric light smashed to pieces. Life and light—both are forms of energy manifest only through material media. Destroy the medium in either case, and the energy is irreclaimably lost in transformation to other forms.</p>
+   <empty-line/>
+   <p>Yr. most Obt. Servt.</p>
+   <p>Theobaldus</p>
+  </section>
+  <section>
+   <title>
+    <p>69. TO FRANK BELKNAP LONG</p>
+   </title>
+   <p>598 Angell St.</p>
+   <p>Providence, R. I.</p>
+   <p>November 19, 1920</p>
+   <empty-line/>
+   <p>My dear Mr. Long:—</p>
+   <empty-line/>
+   <p>I am very glad you liked the tales I sent for your perusal, and feel vastly complimented that you should have gone to the pains of copying them. This latter process is what I hate—I delight in composition, but once I have written a thing it is a dreaded task to type it. I think I am constitutionally lazy, for mechanical activity bores and fatigues me im measurably. I should probably have others type my manuscripts for me if it were not for the fact that no one but myself can read the scrawled and interlined original versions. I am always searching for exactly the right word, and make many changes before I am satisfied; so that my rough draughts are the very antithesis of neatness. About the plot of <emphasis>The Tree</emphasis>—it was the result of some rather cynical reflection on the possible real motives which may underlie even the most splendid-appearing acts of mankind. With this nucleus I developed a tale based on the Greek idea of divine justice and retribution, (a very pretty though sadly mythical idea!) with the added Oriental notion of the soul of a man passing into something else. Quite an heterogeneous combination—modern cynicism, Greek tragedy, and Oriental fantasy! . . .</p>
+   <p>The remaining two enclosures are my very latest products. I wrote <emphasis>Celephais</emphasis> a week ago, and finished <emphasis>From Beyond</emphasis> only yesterday morning. Your eyes will be the first save my own to behold the latter yarn.</p>
+   <empty-line/>
+   <p>(The remainder of this letter has been lost.)</p>
+   <empty-line/>
+   <p>I remain</p>
+   <p></p>
+  </section>
+  <section>
+   <title>
+    <p>70. TO FRANK BELKNAP LONG</p>
+   </title>
+   <p>598 Angell St.</p>
+   <p>Providence, R. I.</p>
+   <p>Jany. 26, 1921</p>
+   <empty-line/>
+   <p>My dear Mr. Long:—</p>
+   <empty-line/>
+   <p>. . . . . I am not sure but that all human activity is based on a striving for excitement and pleasure, and that art is a form of devising a factitious excitement to serve in place of natural excitement which circumstances deny.</p>
+   <p>. . . . . You must reflect that some of the greatest men have been the smallest—Newton was almost a dwarf, Pope, was tiny, Poe was small and delicate—but why continue? The catalogue is well-nigh endless. Sometimes I am provoked by my own hugeness—I am five feet and nearly eleven inches, and vary in weight between 150 and 175 according to my immediate state of health. I half fancy that I am too large to be classed among the real literati—though Dunsany's six feet four inches heartens me! Galpin is six feet one inch, but lean to the point of emaciation. I am deceptive in appearance—except for a certain pallor of complexion I suggest robustness rather than ill-health, for my nervous afllictions do not entail any organic disorder. This exterior often causes me suffering through misjudgment. If you received G. J. Houtain's <emphasis>Zenith</emphasis> you will see how I impress a stranger—as a husky, pampered hypochondriac, tied down to indolence by indulgent relatives, and by false notions of heredity. Nothing, of course, could be less true. If Houtain knew how constant are my struggles against the devastating headaches, dizzy spells, and spells of poor concentrating power which hedge me in on all sides, and how feverishly I try to utilise every available moment for work, he would be less confident in classifying my ills as imaginary. I do not arbitrarily pronounce myself an invalid <emphasis>because</emphasis> of a nervous heredity. The condition itself is only too apparent—the hereditary part is only one explanatory factor. (My paternal grandfather had to retire from active life because of a breakdown, my maternal grandfather died of a shock in 1904, my father died in a sanitarium in 1898 after five years of total collapse, and my mother is now in a sanitarium from her second nervous breakdown—1919.) . . .</p>
+   <p>I am glad you like <emphasis>Nyarlathtep</emphasis>, and at the risk of boring you will enclose my latest—just finished and typed—<emphasis>The Nameless City</emphasis>. This had its basis in a dream, which in turn was probably caused by contemplation of the peculiar suggestiveness of a pharse in Dunsany's <emphasis>Book of Wonder</emphasis>—"the unreverberate blackness of the abyss". The character of the "mad Arab Alhazred" is fictitious. The lines are mine—written especially for this story—and <emphasis>Abdul Alhazred</emphasis> is a psyeudonym I took when I was about five years old and crazy about the <emphasis>Arabian Nights</emphasis>. I hardly know yet what to think of this story—you are the first to see it—but I certainly put enough work into it. I tore up two beginnings, only hitting the right atmosphere the third time, and destroyed (or rather rearranged) one conclusion. I aim at a cumulative succession of horrors—thrill upon thrill and each one worse! . . .</p>
+   <empty-line/>
+   <p>With all good wishes, Most sincerely yours,</p>
+   <p>H. P. Lovecraft</p>
+  </section>
 
 
