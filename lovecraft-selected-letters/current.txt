@@ -1225,63 +1225,73 @@
    <p>Most sincerely yours,</p>
    <p>H. P. Lovecraft</p>
   </section>
+  <section>
+   <title>
+    <p>78. TO MISS WINIFRED VIRGINIA JACKSON</p>
+   </title>
+   <p>589 Angell St.</p>
+   <p>Providence, R. I.</p>
+   <p>June 7, 1921</p>
+   <empty-line/>
+   <p>My dear Miss Jackson:—</p>
+   <empty-line/>
+   <p>It may indeed be said with justice that you have lost a friend in my mother for although you never heard directly from her, she may be reckoned among the earliest and most enthusiastic admirers of your work. As I recall her especial appreciation of your poems, from the very first she saw, I regret the more that you did not know her personally, either by letter or meeting. Of amateurdom in general her opinion was not high, for she had a certain aesthetic hypersensitiveness which made its crudenesses very obvious and very annoying to her—in fact, she was rather ashamed of my complete absorption in an institution having so many mediocre phases. But from the mass of amateur writings she singled your poetry out at once for the highest praise and keenest liking, and never ceased to read every scrap of your work which she could secure. Moreover, she regarded it not merely as mature writing, but as literature to be enjoyed apart from its setting. Many of your poems she knew by heart, and frequently repeated; especially <emphasis>A Merchant from Arcady</emphasis> and the didactic piece <emphasis>If You Think You are Beaten, Well, Why?</emphasis>—this latter as an antidote to my own frequent and unavoidable depression. . . . Considering her literary taste as manifested in other fields, I believe you have a right to feel very substantially complimented by the extreme liking she displayed—a liking which I have here set forth without exaggeration in any particular, no matter how odd it may seem when related of one who never met you or wrote you directly. In case it would interest you to know my mother's appearance during these latter days, I enclose a snap-shot—inadequate enough, I regret to say—which I took a year ago last autumn. Her appearance was as handsome as mine is homely, and her youthful pictures would form close rivals to your own in a contest for aesthetic supremacy. Her beauty was of the opposite type—a very fair complexion, but dark eyes and dark brown hair before it became grey. Some of her portraits have, in truth, been mistaken for art studies. . . .</p>
+   <empty-line/>
+   <p>Yr. most oblig'd &amp; Obt. Servt:</p>
+   <p>HP Lovecraft</p>
+  </section>
+  <section>
+   <title>
+    <p>79. TO REINHARDT KLEINER</p>
+   </title>
+   <p>June 12, 1921</p>
+   <empty-line/>
+   <p>My dear Klei:—</p>
+   <empty-line/>
+   <p>Psychologically I am conscious of a vastly increased aimlessness and inability to be interested in events; a phenomenon due partly to the fact that much of my former interest in things lay in discussing them with my mother and securing her views and approval. This bereavement decentralises existence—my sphere no longer possesses a nucleus, since there is now no one person especially interested in what I do or whether I be alive or dead. However, the inevitability of such disasters renders tears and clamorous lamentation not only futile but puerile and vulgar as well. My mother has secured exactly what she most desired—complete oblivion and non-existence,—so that grief must needs be for oneself rather than for her. I am as active as possible—quite so in amateurdom—and externally appear as usual; since I never display emotion, but prefer to be calm or slightly satirical. For some time I was unable to dress or be about—the shock affected my throat and motor nerves so that I could not eat much, or stand and walk with ease; but even then I was free from all emotional displays. As I continued to stagnate in dressing-gown and slippers—increasingly active with the pen, but inert physically—my aunts endeavoured to arouse me to some variation of the indoor monotony, and insisted that I respond to an invitation which I had received a month before, to visit an exceedingly learned and brilliant new United member—Miss M. A. Little, A. B., A. M., a former college professor now starting as a professional author—in Hampstead, N. H., near Haverhill, Mass. This I finally did, as you already know from the postcard mailed at the latter place.</p>
+   <p>On Thursday came the Smith call. I had intended to stop there alone on my return trip, but Miss Little was so much interested in the genial Grovelandite as revealed in his paper that she wished to go also. We found him in his little <emphasis>Tryout</emphasis> office behind the house, cordial and hospitable, and eagerly awaiting the visit which my card had heralded. He has, I am sure, been utterly misrepresented in the matter of hospitality; for never have I received a more hearty, genuine, and spontaneous welcome. He was sorry we could not stay longer, and made both Miss L. and me promise to visit him sometime when we could stay all day and eat a dinner of his cooking—he prides himself on his skill as an amateur chef. Smith is a lean, wiry man of medium stature and good features, with a short iron-grey full beard, a good head of iron-grey hair, and a bronzed weather-beaten complexion gained by his outdoor programme. He wears old clothes—which sit neatly and quaintly on his active frame—and has a pleasant voice with a somewhat rural accent. His deafness is no obstacle to conversation if one speaks incisively and near his ear. He confesses to 69 years, but does not look a day over 50. In person he bears out every impression which one gains from the <emphasis>Tryout</emphasis>—I like him immeasurably, for he is the most unspoiled, simple, contented, artless, and altogether delightful small boy of his age that I have ever beheld. He never grew up, but lives on without any of the dull complexities of adulthood—active, busy with his little press, stamp album, cat, and woodland excursions—in short, a perfect old Damaetas whom Theocritus would have loved to delineate. Let none tell me hereafter that my Georgian pastorals are not true to life; for I have with mine own eyes seen happy Tityrus in his beechen shade. Smith says he wants to leave me all his old amateur papers, but I tell him he must live on for ever, like the kindly, gracious old faun that he is!</p>
+   <p>Tom, the cat, was inexcusably rude, being apparently afraid of both his visitors! After all the verse I have dedicated to him, this is a positive insult! We also saw Smith's tiny grandchild—"The Mascot"—who was less impolite, but withal of few words. <emphasis>Tryout</emphasis> office is a veritable curiosity shop, with all the odds and ends of forty years hung or strewn about. There are buttons, stamps, chromos, and dingy photographs on the walls, and in various corners sundry odd iron objects—a miniature anvil, for instance—washed in by the tides of the neighbouring Merrimack. My own personality was very much in evidence, since Smith was setting up my story <emphasis>The Terrible Old Man</emphasis>, and had Theobaldian proofs and Mss. all around. He gave me a vast pile of old <emphasis>Tryouts</emphasis> for recruiting work, and gave Miss Little as complete a file of back numbers as he could. She is going to bake him a loaf of gingerbread as a reward—he dilated at length upon the excellencies of one which good Mrs. K. Leyson Brown baked and sent him recently. Altogether, there is scarce anyone alive as deliciously wholesome and pastoral as the Haverhill swain. We remained two hours, and wished the sojourn might have been longer. 408 Groveland Street is a dilapidated old cottage, but the locality is very beautiful; with woods extending up to the edge of <emphasis>Tryout's</emphasis> little yard and flower and vegetable garden. I believe he is really a faun, just dwelling for a while on the rim of the sylvan shades that gave him birth! As his guests departed, he presented each with some of his cherished pansies, plucked with his own hands. He told me to wear mine as a boutonniere, which I did—till out of sight of the house. I shall preserve them pressed in my <emphasis>Tryout</emphasis> file! On the whole, I like few persons more than honest <emphasis>Tryout</emphasis>. I am a rustic at heart, and he is a character escaped from one of my heroic pastorals!</p>
+   <empty-line/>
+   <p>Yr. most obt. Servt.</p>
+   <p>L. Theobald Junr.</p>
+  </section>
+  <section>
+   <title>
+    <p>80. TO FRANK BELKNAP LONG</p>
+   </title>
+   <p>598 Angell St.</p>
+   <p>Providence, R. I.</p>
+   <p>July 17, 1921</p>
+   <empty-line/>
+   <p>My dear Mr. Long:—</p>
+   <empty-line/>
+   <p>I appreciate highly your expressions of sympathy regarding my recent bereavement, and am regretful to hear that your own mother has been so dangerously ill. I hope that her present improvement may prove the beginning of a complete recovery. A major bereavement has the effect of increasing one's listlessness and killing one's ambition. I cannot concertrate on any definite work, and have written nothing for aeons. One feels that there is no especial reason for doing anything when there is no one in particular to show it to. My father died when I was very young—so that he is only the vaguest of memories to me.</p>
+   <p>. . . . . Clear-cut atheism and materialism seem to me the only tenable hypotheses today. You speak of immortality as if one's personality were something apart from his material structure, yet when we analyse personality we can trace every quality to the atoms and electrons of the body. Certainly, these electrons were never thus assembled till the body in question took form; and equally certainly they will never be thus assembled again. When a man dies, his body turns to liquids and gases whose molecules soon enter into an infinitude of new combinations—there is nothing left. Haeckel has dealt so clearly with this subject in <emphasis>The Riddle of the Universe</emphasis> that it is really superfluous for me to repeat the arguments here. As to free-will—like the Epicureans, whose school I followed, I used to believe in it. Now, however, I am forced to admit that there is no room for it. It is fundamentally opposed to all those laws of causality which every phenomenon of Nature confirms and verifies. Man cannot "supplement and change the forces of Nature" because he is himself but a force of Nature. It is hardly a pleasant belief, but truth was not made to please.</p>
+   <p>. . . . . If I ever acquire any kind of fortune, one of my first extravagances will be some genuine Poe autograph letters.</p>
+   <empty-line/>
+   <p>Most sincerely yrs.</p>
+   <p>H. P. Lovecraft</p>
+  </section>
+  <section>
+   <title>
+    <p>81. TO REINHARDT KLEINER</p>
+   </title>
+   <p>The Palace</p>
+   <p>July 30, 1921</p>
+   <empty-line/>
+   <p>My dear:—</p>
+   <empty-line/>
+   <p>O Sainted Prophet Iokanaan, Hail!</p>
+   <empty-line/>
+   <p>I heard from Mrs. Greene some time ago, and she is joining the United— as all philosophers should do. (Have you paid your own dues yet?) She spoke of reading <emphasis>Nyarlathotep</emphasis> and <emphasis>Polaris</emphasis>, but confessed that both were incomprehensible to her mind—Teutonic mysticism is too subtle for Slavs. I furnished the necessary diagrams, sent some fictional specimens of more easy comprehension, and appended some philosophical remarks which ought to be more convincing than my oral arguments because they will have to be read quietly, without opportunities for interrupting the speaker and securing the approval of the Boeotian bystanders. (In one case M. Oscar White, and in another, Charles W. Heins.) Mrs. G. has an acute, receptive, and well-stored mind; but has yet to learn that impersonal point of view which weighs evidence irrespective of its palatability. She forms a welcome addition to the United's philosophical arena, and ought to find such mental giants as A. Galpinius Secundus highly interesting.</p>
+   <empty-line/>
+   <p>Yr. most obedient humble Servt.,</p>
+   <p>H. von Liebkraft</p>
+  </section>
 
 
 
 
 
 
-78. TO MISS WINIFRED VIRGINIA JACKSON
-My dear Miss Jackson:-
 
-589 Angell St. Providence, R. I. June 7, 1921
-It may indeed be said with justice that you have lost a friend in my mother for although you never heard directly from her, she may be
-
-
-reckoned among the earliest and most enthusiastic admirers of your work. As I recall her especial appreciation of your poems, from the very first she saw, I regret the more that you did not know her personally, either by letter or meeting. Of amateurdom in general her opinion was not high, for she had a certain aesthetic hypersensitiveness which made its crudenesses very obvious and very annoying to her-in fact, she was rather ashamed of my complete absorption in an institution having so many mediocre phases. But from the mass of amateur writings she singled your poetry out at once for the highest praise and keenest liking, and never ceased to read every scrap of your work which she could secure. Moreover, she regarded it not merely as mature writing, but as literature to be enjoyed apart from its setting. Many of your poems she knew by heart, and frequently repeated; especially A Merchant from Arcady and the didactic piece If You Think You are Beaten, Well, Why?—this latter as an antidote to my own frequent and unavoidable depression.... Considering her literary taste as manifested in other fields, I believe you have a right to feel very substantially complimented by the extreme liking she displayed-a liking which I have here set forth without exaggeration in any particular, no matter how odd it may seem when related of one who never met you or wrote you directly. In case it would interest you to know my mother's appearance during these latter days, I enclose a snap-shot-inadequate enough, I regret to say--which I took a year ago last autumn. Her appearance was as handsome as mine is homely, and her youthful pictures would form close rivals to your own in a contest for aesthetic supremacy. Her beauty was of the opposite type a very fair complexion, but dark eyes and dark brown hair before it became grey. Some of her portraits have, in truth, been mistaken for art studies....
-Yr. most oblig'd & Obt. Servt:
-HP Lovecraft
-
-
-
-
-79. TO REINHARDT KLEINER
-My dear Klei:-
-June 12, 1921
-Psychologically I am conscious of a vastly increased aimlessness and inability to be interested in events; a phenomenon due partly to the fact that much of my former interest in things lay in discussing them with my mother and securing her views and approval. This bereavement de- centralises existence-my sphere no longer possesses a nucleus, since there is now no one person especially interested in what I do or wheth. er I be alive or dead. However, the inevitability of such disasters ren- ders tears and clamorous lamentation not only futile but puerile and vulgar as well. My mother has secured exactly what she most de- sired-complete oblivion and non-existence,-so that grief must needs be for oneself rather than for her. I am as active as possible-quite so in amateurdom-and externally appear as usual; since I never display emotion, but prefer to be calm or slightly satirical. For some time I was unable to dress or be about-the shock affected my throat and motor nerves so that I could not eat much, or stand and walk with ease; but even then I was free from all emotional displays. As I continued to stagnate in dressing-gown and slippers-increasingly active with the pen, but inert physically-my aunts endeavoured to arouse me to some variation of the indoor monotony, and insisted that I respond to an in- vitation which I had received a month before, to visit an exceedingly learned and brilliant new United member-Miss M. A. Little, A. B., A. M., a former college professor now starting as a professional au- thor-in Hampstead, N. H., near Haverhill, Mass. This I finally did, as you already know from the postcard mailed at the latter place.
-On Thursday came the Smith call. I had intended to stop there alone on my return trip, but Miss Little was so much interested in the genial Grovelandite as revealed in his paper that she wished to go also. We found him in his little Tryout office behind the house, cordial and hos- pitable, and eagerly awaiting the visit which my card had heralded. He has, I am sure, been utterly misrepresented in the matter of hospitality; for never have I received a more hearty, genuine, and spontaneous wel- come. He was sorry we could not stay longer, and made both Miss L.
-
-
-
-
-and me promise to visit him sometime when we could stay all day and eat a dinner of his cooking-he prides himself on his skill as an ama teur chef. Smith is a lean, wiry man of medium stature and good fea. tures, with a short iron-grey full beard, a good head of iron-grey hair, and a bronzed weather-beaten complexion gained by his outdoor pro- gramme. He wears old clothes-which sit neatly and quaintly on his active frame and has a pleasant voice with a somewhat rural accent. His deafness is no obstacle to conversation if one speaks incisively and near his ear. He confesses to 69 years, but does not look a day over 50. In person he bears out every impression which one gains from the Try- out-I like him immeasurably, for he is the most unspoiled, simple, contented, artless, and altogether delightful small boy of his age that I have ever beheld. He never grew up, but lives on without any of the dull complexities of adulthood-active, busy with his little press, stamp album, cat, and woodland excursions-in short, a perfect old Damaetas whom Theocritus would have loved to delineate. Let none tell me hereafter that my Georgian pastorals are not true to life; for I have with mine own eyes seen happy Tityrus in his beechen shade. Smith says he wants to leave me all his old amateur papers, but I tell him he must live on for ever, like the kindly, gracious old faun that he
-is!
-Tom, the cat, was inexcusably rude, being apparently afraid of both his visitors! After all the verse I have dedicated to him, this is a posi tive insult! We also saw Smith's tiny grandchild-"The Mascot"-who was less impolite, but withal of few words. Tryout office is a veritable curiosity shop, with all the odds and ends of forty years hung or strewn about. There are buttons, stamps, chromos, and dingy photographs on the walls, and in various corners sundry odd iron objects-a miniature anvil, for instance-washed in by the tides of the neighbouring Merri- mack. My own personality was very much in evidence, since Smith was setting up my story The Terrible Old Man, and had Theobaldian proofs and Mss. all around. He gave me a vast pile of old Tryouts for recruiting work, and gave Miss Little as complete a file of back num bers as he could. She is going to bake him a loaf of gingerbread as a reward-he dilated at length upon the excellencies of one which good Mrs. K. Leyson Brown baked and sent him recently. Altogether, there is scarce anyone alive as deliciously wholesome and pastoral as the Hav- erhill swain. We remained two hours, and wished the sojourn might have been longer. 408 Groveland Street is a dilapidated old cottage,
-
-
-
-
-but the locality is very beautiful; with woods extending up to the edge of Tryout's little yard and flower and vegetable garden. I believe he is really a faun, just dwelling for a while on the rim of the sylvan shades that gave him birth! As his guests departed, he presented each with some of his cherished pansies, plucked with his own hands. He told me to wear mine as a boutonniere, which I did-till out of sight of the house. I shall preserve them pressed in my Tryout file! On the whole, I like few persons more than honest Tryout. I am a rustic at heart, and he is a character escaped from one of my heroic pastorals!
-Yr. most obt. Servt.
-L. Theobald Junr.
-80. TO FRANK BELKNAP LONG
-My dear Mr. Long:-
-598 Angell St. Providence, R. I. July 17, 1921
-I appreciate highly your expressions of sympathy regarding my re- cent bereavement, and am regretful to hear that your own mother has been so dangerously ill. I hope that her present improvement may prove the beginning of a complete recovery. A major bereavement has the effect of increasing one's listlessness and killing one's ambition. I cannot concertrate on any definite work, and have written nothing for acons. One feels that there is no especial reason for doing anything when there is no one in particular to show it to. My father died when I was very young-so that he is only the vaguest of memories to me.
-..... Clear-cut atheism and materialism seem to me the only tenable hypotheses today. You speak of immortality as if one's personality were something apart from his material structure, yet when we analyse personality we can trace every quality to the atoms and electrons of the body. Certainly, these electrons were never thus assembled till the body in question took form; and equally certainly they will never be thus assembled again. When a man dies, his body turns to liq- uids and gases whose molecules soon enter into an infinitude of new combinations-there is nothing left. Haeckel has dealt so clearly with this subject in The Riddle of the Universe that it is really superfluous
-
-
-
-
-for me to repeat the arguments here. As to free-will-like the Epicu reans, whose school I followed, I used to believe in it. Now, however, I am forced to admit that there is no room for it. It is fundamentally opposed to all those laws of causality which every phenomenon of Na ture confirms and verifies. Man cannot "supplement and change the forces of Nature" because he is himself but a force of Nature. It is hardly a pleasant belief, but truth was not made to please.
-..... If I ever acquire any kind of fortune, one of my first extrava- gances will be some genuine Poe autograph letters.
-Most sincerely yrs.
-81. TO REINHARDT KLEINER
-H. P. Lovecraft
-O Sainted Prophet Iokanaan, Hail!
-The Palace July 30, 1921
-I heard from Mrs. Greene some time ago, and she is joining the United- as all philosophers should do. (Have you paid your own dues yet?) She spoke of reading Nyarlathotep and Polaris, but confessed that both were incomprehensible to her mind-Teutonic mysticism is too subtle for Slavs. I furnished the necessary diagrams, sent some fictional specimens of more easy comprehension, and appended some philosophical remarks which ought to be more convincing than my oral arguments because they will have to be read quietly, without opportuni- ties for interrupting the speaker and securing the approval of the Boeo- tian bystanders. (In one case M. Oscar White, and in another, Charles W. Heins.) Mrs. G. has an acute, receptive, and well-stored mind; but has yet to learn that impersonal point of view which weighs evidence irrespective of its palatability. She forms a welcome addition to the United's philosophical arena, and ought to find such mental giants as A. Galpinius Secundus highly interesting.
-
-
-Yr. most obedient humble Servt.,
-H. von Liebkraft
