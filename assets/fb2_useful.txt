@@ -15,7 +15,9 @@
    <p></p>
   </section>
 
-
+   <p>POEM NAME</p>
+   <p>by AUTHOR</p>
+   <empty-line/>
    <poem>
     <stanza>
      <v></v>
@@ -26,14 +28,16 @@
      <v></v>
      <v></v>
      <v></v>
-    <stanza>
+    </stanza>
    </poem>
+   <empty-line>
 
    <cite>
     <p></p>
     <p></p>
     <p></p>
    </cite>
+   <empty-line/>
 
 <emphasis>
 <subtitle>
@@ -48,6 +52,7 @@
 
 ¼
 ½
+×
 
 - remove nbsp
 - remove double space

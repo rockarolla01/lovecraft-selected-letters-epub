@@ -669,6 +669,7 @@
    <p>Honour'd St. John:—</p>
    <empty-line/>
    <p>THE HOUSE</p>
+   <empty-line/>
    <poem>
     <stanza>
      <v>'Tis a grove-circled dwelling</v>
@@ -957,6 +958,7 @@
     <p>Man makes appointment with old enemy for final settlement. Enemy dies meanwhile. <emphasis>But appointment is not broken.</emphasis></p>
     <p>Old house and gardens—take on a singular aspect as seen at twilight by narrator.</p>
    </cite>
+   <empty-line/>
    <p>But <emphasis>the</emphasis> event of the season was the burning of the large Chapman house last Wednesday night—the yellow house across two lawns to the north of #598 Angell. At about 12:30 a.m. I was seated at my table writing when a curious and persistent popping or crackling out doors arrested my attention. Lifting the dark curtain and peering out, I be held a red world as light as day, with the falling snow-flakes glittering weirdly. Seeking the source of the uncanny glare, I repaired to a north window. There, in full view, was the most impressive sight my eyes have ever beheld. Where that evening had stood the unoccupied Chapman house, recently sold and undergoing repairs, was now a titanic pillar of roaring, living flame amidst the deserted night—reaching into the illimitable heavens and lighting the country for miles around. The heat was intense—even here in the house—and the glare was stupendous. Awaking my aunt, who watched the rest of the spectacle from the window, I went out to view the disaster at close range. Lights had now appeared in all the windows around, and the engines had reached the scene. The house next us caught fire along the edge of the shingles, but was speedily saved by the first spouting of the hose. A high east wind was blowing, and the sparks flew freely, but ice-coated roofs saved the neighbourhood. At one time the chimney of the doomed house fell, carrying with it the south wall, and precipitating the roof and all the floors to the cellar. At last the blaze died down for want of further material. Smoke arose in torrents from the ruins, but the "show was over". The crowd dispersed and went back to bed, and the firemen idly soaked down the glowing embers. Of that once stately house, only the charred east wall was left standing. Today the view from our northern windows resembles devastated France or Belgium! The cause of the blaze was an overheated stove—in which careless workmen had left a fire.</p>
    <pBut I must desist, subscribing my self, with customary evidences of regard and protestations of esteem, as></p>
    <empty-line/>
@@ -1500,11 +1502,227 @@
    <p>I remain</p>
    <p></p>
   </section>
+  <section>
+   <title>
+    <p>94. TO REINHARDT KLEINER</p>
+   </title>
+   <p>598 Angell</p>
+   <p>December 14, 1921</p>
+   <empty-line/>
+   <p>Venerated Viscount:—</p>
+   <empty-line/>
+   <p><emphasis>Nyarlathotep</emphasis> is a nightmare—an actual phantasm of my own, with the first paragraph written <emphasis>before I fully awaked</emphasis>. I have been feeling execrably of late—whole weeks have passed without relief from headache and dizziness, and for a long time three hours was my utmost limit for continuous work. (I seem better now.) Added to my steady ills was an unaccustomed ocular trouble which prevented me from reading fine print—a curious tugging of nerves and muscles which rather startled me during the weeks it persisted. Amidst this gloom came the nightmare of nightmares—the most realistic and horrible I have experienced since the age of ten—whose stark hideousness and ghastly appressiveness I could but feebly mirror in my written phantasy. . . . The first phase was a general sense of undefined apprehension—vague terror which appeared universal. I seemed to be seated in my chair clad in my old grey dressing-gown, reading a letter from Samuel Loveman. The letter was unbelievably realistic—thin, 8½ × 13 paper, violet ink signature, and all—and its contents seemed portentous. The dream-Loveman wrote:</p>
+   <cite>
+    <p>"Don't fail to see Nyarlathotep if he comes to Providence. He is horrible—horrible beyond anything you can imagine—but wonderful. He haunts one for hours afterward. I am still shuddering at what he showed."</p>
+   </cite>
+   <empty-line/>
+   <p>I had never heard the name NYARLATHOTEP before, but seemed to understand the allusion. Nyarlathotep was a kind of itinerant showman or lecturer who held forth in publick halls and aroused widespread fear and discussion with his exhibitions. These exhibitions consisted of two parts—first, a horrible—possibly prophetic—cinema reel; and later some extraordinary experiments with scientific and electrical apparatus. As I received the letter, I seemed to recall that Nyarlathotep was already in Providence; and that he was the cause of the shocking fear which brooded over all the people. I seemed to remember that persons had whispered to me in awe of his horrors, and warned me not to go near him. But Loveman's dream-letter decided me, and I began to dress for a trip down town to see Nyarlathotep. The details are quite vivid—I had trouble tying my cravat—but the indescribable terror overshadowed all else. As I left the house I saw throngs of men plodding through the night, all whispering affrightedly and bound in one direction. I fell in with them, afraid yet eager to see and hear the great, the obscure, the unutterable Nyarlathotep. After that the dream followed the course of the enclosed story almost exactly, save that it did not go quite so far. It ended a moment after I was drawn into the black yawning abyss between the snows, and whirled tempestuously about in a vortex with shadows that once were men! I added the macabre conclusion for the sake of climactic effect and literary finish. As I was drawn into the abyss I emitted a resounding shriek (I thought it must have been audible, but my aunt says it was not) and the picture ceased. I was in great pain—forehead pounding and ears ringing—but I had only one automatic impulse to <emphasis>write</emphasis>, and preserve the atmosphere of unparallelled fright; and before I knew it I had pulled on the light and was scribbling desperately. Of what I was writing I had very little idea, and after a time I desisted and bathed my head. When fully awake I remembered all the incidents but had lost the exquisite thrill of fear—the actual sensation of the presence of the hideout unknown. Looking at what I had written I was astonished by its coherence. It comprises the first paragraph of the enclosed manuscript, only three words having been changed. I wish I could have continued in the same subconscious state, for although I went on immediately, the primal thrill was lost, and the terror had become a matter of conscious artistic creation. . . .</p>
+   <p>The other piece—<emphasis>Celephais</emphasis>—weaves together a large number of my recent dreams on a thread of pathos. It is the first non-horror story I have written since <emphasis>The White Ship</emphasis>. The remaining three are not of the fantastic but of the realistically gruesome type—the last, which I finished day before yesterday, being rather unique. I am wondering what Loveman will think of it. The title is <emphasis>The Picture in the House</emphasis>, and it hinges on a very old engraving by the brothers DeBry—Plate XII of Pigafetta's <emphasis>Regnum Congo</emphasis>, printed in Frankfort in 1598. Please be sure to return the enclosed manuscripts—they are the original typed copies which will go to the publisher if I can find such a person. I suppose it is absurd for me to try to write, since there is no demand for my work, yet the pleasure is in the creation of the images, and I could not help scribbling if I wished.</p>
+   <empty-line/>
+   <p>Yr. most Obt. Servt.</p>
+   <p>L:Theobald Junr.</p>
+  </section>
+  <section>
+   <title>
+    <p>95. TO MAURICE W. MOE</p>
+   </title>
+   <p>Prof. Dr. Maritz Viuter Moli,</p>
+   <p>University of Viskonsin,</p>
+   <p>Milwaukee, Nova Germania.</p>
+   <empty-line/>
+   <p>Hey, Mowruss, ol' Sport!</p>
+   <empty-line/>
+   <p>Kidlet and I have discovered a poet as great as Loveman—indeed, Alfredus says he's greater, and calls him the greatest living poet of America. I allude to Loveman's California friend Clark Ashton Smith, about whose hideous sketches and water-colours I think we wrote you from Cleveland. Smith is an American Baudelaire—master of ghoulish worlds no other foot ever trod. I own both his published books, and shall purchase his third this fall when it appears. . . . Here's a typical Ashtonsmithic sonnet—</p>
+   <p>THE REFUGE OF BEAUTY</p>
+   <p>by Clark Ashton Smith</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>From regions of the sun's half-dreamt decay,</v>
+     <v>All day the cruel rain strikes darkly down;</v>
+     <v>And from the night thy fatal stars shall frown—</v>
+     <v>Beauty, wilt thou abide this night and day?</v>
+     <v>Roofless, at portals dark and desperate,</v>
+     <v> Wilt thou a shelter unrefus'd implore,</v>
+     <v>And, past the tomb's too-hospitable door,</v>
+     <v>Evade thy lover in eluding Hate?</v>
+    </stanza>
+    <stanza>
+     <v>Alas, for what have I to offer thee?</v>
+     <v>Chill halls of mind, dank rooms of memory,</v>
+     <v>Where thou shalt dwell with woes and thoughts infirm;</v>
+     <v>This rumor-throng'd citadel of sense.</v>
+     <v>Trembling before some nameless imminence:</v>
+     <v>And fellow-questship with the glutless Worm.</v>
+    </stanza>
+   </poem>
+   <empty-line/>
+   <p>If that ain't supreme poesy, I'm a damned liar! . . .</p>
+   <p>Just now Belknap, Alfredus, and I are amusing ourselves with a series of mutual hoaxes—which we do not take too seriously. Last month Belknap and I concocted an account of an 125-year-old hermit from Maine, who had in his possession an undiscover'd poem of Poe's. I wrote the "poem"; and although Kidlet didn't swallow the Poe yarn, he praised the verses to the skies in an analytical critique, assuming that we had cribbed it from some standard barb!!!!  When we put him wise to the fact that it was written at Long's house, amidst gusts of merriment, by the very old Theobald whose verse he so cordially despises, he began to see defects! And yet he had spoken so eloquently of its "sincerity"!!! One on Galba this time. And here's the spasm:</p>
+   <p>TO ZARA</p>
+   <p>By Edgar Allan Poe (?)</p>
+   <p>Inscribed to Miss Sarah Longhurst—June 1829.</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>I look'd upon thee yesternight</v>
+     <v>Beneath the drops of yellow light</v>
+     <v>That fell from out a poppy moon</v>
+     <v>ike notes of some far opiate tune.</v>
+     <v>I look'd and sigh'd, I knew not why,</v>
+     <v>As when a condor flutters by,</v>
+     <v>And thought the moonbeams on thy face</v>
+     <v>Tim'd to seek thy resting-place.</v>
+     <v>O Sacred spot! Memorial bow'r!</v>
+     <v>Unsuited to the mocking hour</v>
+     <v>When winds of myrrh from Tempë's Cake</v>
+     <v>Stir soft, yet stir thee not awake!</v>
+     <v>Thy clear brow, Zara, rests so fair,</v>
+     <v>I cannot think Death lingers there;</v>
+     <v>Thy lip, as from thy blood, is red,</v>
+     <v>Nor hints of ichors of the dead:</v>
+     <v>Canst thou, whom love so late consum'd, </v>
+     <v>Lie prey to worms—dissolv'd, entomb'd?</v>
+     <v>And he, whose name suffus'd thy cheek</v>
+     <v>With ecstasies thou couldst not speak;</v>
+     <v>Will he in fancy hold thee ever</v>
+     <v>Fair as thou art, decaying never,</v>
+     <v>And dreaming, on thine eyelids press</v>
+     <v>A tribute to thy loveliness?</v>
+     <v>Or will his fancy rove beneath</v>
+     <v>The carven urn and chisell'd wreath,</v>
+     <v>Where still—so still—the shroud shall drape</v>
+     <v>Grotesque, liquescent turns of shape?</v>
+     <v>No, Zara, no! Such beauty reigns</v>
+     <v>Immortal in immortal fanes;</v>
+     <v>Radiant for ever, ever laden</v>
+     <v>With beams of uncorrupted Aidenn,</v>
+     <v>And naught that slumbers here tonight</v>
+     <v>Can perish from a lover's sight.</v>
+     <v>Where'er thy soul, whe'er thy clay</v>
+     <v>May rise to hail another day,</v>
+     <v>Thy second soul, thy beauty's fame,</v>
+     <v>The songs of passionate lutes shall claim;</v>
+     <v>Pale, lovely ghost—so young, so fair,</v>
+     <v>To flutter in sepulchral air—</v>
+     <v>To flutter where the taper dies</v>
+     <v>Amidst a mourner's choking sighs!</v>
+    </stanza>
+   </poem>
+   <empty-line/>
+   <p>With every good wish, believe me, Sir,</p>
+   <p>Yr. most obt. Servt.</p>
+   <p><emphasis>Theobaldus</emphasis></p>
+  </section>
+  <section>
+   <title>
+    <p>96. TO REINHARDT KLEINER</p>
+   </title>
+   <p>Jany. 15, 1922</p>
+   <empty-line/>
+   <p>Valued Bolingbroke:—</p>
+   <empty-line/>
+   <p>I yesterday receiv'd the first number of <emphasis>Home Brew</emphasis>, and am doing as well as can be expected. Misery loves company, and I have at least some sorry consolation in the companionship of yourself and Morton amidst the arid waste of ochreous commercialism. Like the painted punks in your dancing dactyls, the Muses have sold themselves for a golden guinea. . . .</p>
+   <empty-line/>
+   <p>Yr. most hble., most obt. Servt.</p>
+   <p>L: Theobald, Junr.</p>
+  </section>
+  <section>
+   <title>
+    <p>97. TO FRANK BELKNAP LONG</p>
+   </title>
+   <p>Feby. 8, 1922</p>
+   <empty-line/>
+   <p>My dear Mr. Long:—</p>
+   <empty-line/>
+   <p>From my silence you might well fancy that I had duplicated your ordeal of illness, but such is hardly the literal truth. My afflictions have been a series of persistent and prostrating colds, a nervous tension approaching but not quite attaining the state of a real breakdown, and labour in quantities so oppressive and overwhelming that I have given up all hope of rectifying my schedule or securing any literary leisure. I, have indeed, had to share my toil with two others—unloading superfluous revision upon the sympathetic shoulders of Samuel Loveman and James F. Morton, Jr. . . .</p>
+   <p>As an admirer of Verlaine and Baudelaire, you may enjoy looking over the enclosed translations by our scintillant fellow-amateur Samuel Loveman. (To be returned ultimately to me.) In my opinion they are strikingly excellent—Loveman himself is a romantic figure, about whose poverty, sufferings, genius, and divine melancholy one might write a moving volume. He is today almost destitute—has been forced to sell some of his treasured books, including rare incunabulae extending back to 1482—yet will not accept the loan of a farthing. He is one step in advance of his beloved vagabonds and bohemians—for he has pride, honour, and character. A glorious pagan—and a Jew by race. I plan to do what I can to immortalise him in the "Loveman Issue" of the <emphasis>United Amateur</emphasis>, which I shall send to sundry celebrities. . . .</p>
+   <p>I never <emphasis>try</emphasis> to write a story, but wait till a story <emphasis>has to be</emphasis> written. It was thus with <emphasis>Nyarlathotep</emphasis> and <emphasis>Randolph Carter</emphasis>, which I <emphasis>dreamed</emphasis>. When I set to work deliberately to fashion a tale, the result is cheap and flat. I think I told you of the series I am writing for Houtain's <emphasis>Home Brew</emphasis>. (All series are inartistic, since they involve tedious repetitions, and weak stretching out of the idea.) If you have received the opening number you will see what a miserable result I have achieved!</p>
+   <p>I enclose two stories you have not previously seen. One is the long—promised <emphasis>Randolph Carter</emphasis>, and the other is my latest. Please return both. The "Carter" thing is an actual dream, with Loveman and myself as characters. He is "Warren" and I am "Carter". I dreamed that we stood in a strange and terrible graveyard in a swamp, and that we bore peculiar instruments. Then we opened a grave—and the things told in the story happened. I woke up transfixed with terror, and immediately wrote the story. That was in December 1919. <emphasis>Randolph Carter</emphasis> is called by practically all amateurs my best story. Certainly, it has the most hideous suspense and surging terror of anything I have evolved. <emphasis>Erich Zann</emphasis> I wrote only recently. It has horror—the horror of the grotesque and visionary—but it does not "grip" like <emphasis>Randolph Carter</emphasis>. It is not, as a whole, a dream, though I have dreamt of steep streets like the Rue d' Auseil.</p>
+   <empty-line/>
+   <p>Most sincerely yours,</p>
+   <p>H. P. Lovecraft</p>
+  </section>
+  <section>
+   <title>
+    <p>98. TO REINHARDT KLEINER</p>
+   </title>
+   <p>Will's Coffee-House</p>
+   <p>March 12, 1722</p>
+   <empty-line/>
+   <p>Cherish'd Bolingbroke:—</p>
+   <empty-line/>
+   <p>. . . . . I have lately completed the fourth of the West tales, entituled <emphasis>The Scream of the Dead</emphasis>, and form'd a synopsis of the fifth, to be call'd <emphasis>The Horror from the Shadows</emphasis>. I shall be glad when the burthen of this hack labour is removed from my back. . . .</p>
+   <p></p>
+   <empty-line/>
+   <p>Ever yr. I'dship's most devoted, most faithful Servt.</p>
+   <p>L: Theobald Junr.</p>
+  </section>
+  <section>
+   <title>
+    <p>99. TO REINHARDT KLEINER</p>
+   </title>
+   <p>Twickenham</p>
+   <p>Apr. 15, 1722</p>
+   <empty-line/>
+   <p>Benignant Bolingbroke:—</p>
+   <empty-line/>
+   <p>Your conjecture regarding my somnolent pursuits was form'd with equal shrewdness and accuracy. Having quit the metropolis Wesnesday morning, on a coach leaving the Grand Central Tavern at half past eight, I was wholly wrapt in sleep till we reach'd the Union Tavern in Providence; tho' I have a few vague impressions of wayside inns, and of changing horses at Stamford, in the Connecticut-Colony. The remainder of Wednesday is hazy in my recollection, but at 11 p. m. I retir'd to bed, where I enjoy'd an unbroken sleep of 23 hours; arising at 10 p. m. Thursday. After that I attempted with indifferent success to cope with accumulated mail—22 letters, 5 packages, and 2 papers—and to read the file of the <emphasis>Evening Bulletin</emphasis> which had accumulated during my absence. At some hour to me unknown I laps'd gently into a slumber in my chair; later unconsciously transferring my bulk to the couch, where I slept till 1:30 p. m. Friday. Friday afternoon I sought to redeem some of my promises in letter-writing, but with ill success. Friday night I retir'd at 11 p. m., sleeping till 2 p. m. this afternoon. Now I am amongst the living once more, and much enlivened by your vivid and agreeable communication. Altogether, the journey was an event of the keenest pleasure and greatest singularity. Not for the wealth of Peru wou'd I have miss'd it, and when I consider the fatigue incident upon former travels, I am impress'd with my relative immunity from ill effects.</p>
+   <p>Concerning the personality of S: Loveman, Esq., I believe you are right in assuming that he seeks to cover his aesthetick predilections with a masque of the commonplace. In externals, it may be said that he succeeds to no mean extent; but the penetrating vision is not slow to discover the sensitive artist beneath his worldly robes. Perhaps I had a particular advantage in the making of such discoveries, since I had the honour of his company for a full day amidst the classical reliquiae of the Metropolitan Museum, where we cast aside the centuries and revell'd in antique visions that bore us through the tombs of AEgyptus, the Academes of Hellas, and the Forum and Temples of ROMA. CAPVT. MVNDI. In such an artistick paradise the need for protective colouring departs, and one may exhibit his appreciation of beauty without fear of the ridicule of the vulgar and stupid. The underlying sensitiveness of our colleague was many times display'd during our sojourn, largely in connexion with apprehensions regarding the impression he produced upon others. He was at great pains to inquire how well he fulfill'd my expectations of him, and was a whole day miserable because of the seeming indifference of young Long; who in truth, however, entertain'd the most ardent regard and admiration for him. Loveman undoubtedly suffers very keenly from small things which scarce perturb the generality of mankind. He is not sufficiently a cynick, and is made timid by situations which have no effect at all upon me, who am contemptuous of all men and things. It is this sensitive desire to escape comment which impels him to adopt the disguise of commonplace demeanour—a disguise which I am myself adopting to an increasing degree, tho' I do it not from sensitiveness but from cynicism and contempt of pretence. . . .</p>
+   <p>. . . . . For mine own part, I think I overdid not at all, from the point of view of safety, for my physical condition steadily improves from year to year.</p>
+   <empty-line/>
+   <p>Yr. l'dship's most oblig'd,</p>
+   <p>Most obt. Servt,</p>
+   <p>L: Theobald Jun.</p>
+  </section>
+  <section>
+   <title>
+    <p>100. TO FRANK BELKNAP LONG</p>
+   </title>
+   <p>598 Angell St.</p>
+   <p>Providence, R.I.</p>
+   <p>April 18, 1922</p>
+   <empty-line/>
+   <p>My dear F. Belknap:—</p>
+   <empty-line/>
+   <p>I had intended writing much sooner, but upon reaching home found myself confronted with a peculiarly baffling combination of obstacles—a fatigue and reaction making prolonged sleeping periods necessary, and a record-breaking stack of accumulated work partially symbolised by the contents of the mail-box; 22 letters, 5 packages, and 2 papers! Only now am I beginning to pull myself together for a return to "normalcy"—this being the first epistle of any length which I have attempted.</p>
+   <p>It is needless to say how delighted I was to meet you in person, or how keenly I enjoyed and appreciated the delightful hospitality extended by your household. Indeed, I may truthfully say that no other single incident forms so pleasing a memory of my unexpected and inspiring first trip to the metropolis. Loveman also found the House of Long delightful, and I hope that you will keep permanently in touch with him.</p>
+   <empty-line/>
+   <p>* * * * *</p>
+   <empty-line/>
+   <p>I can always sympathise with illness, for my life has been a nightmare of nerves. Physically I have seemed to improve from year to year, but I have no power of endurance—the recent trip has practically laid me up for a week. Paradoxically, I have an outward appearance of health which probably alienates much sympathy from me—perhaps some day I shall be able to live up to this exterior and really be vigorous! I weigh so much I dare not mount a pair of scales—I loathe a fat man, yet seem to be developing into one with disconcerting rapidity! The fat face in that Brooklyn snap shot—the first I have had since September—positively sickens me!</p>
+   <empty-line/>
+   <p>Most sincerely yours,</p>
+   <p>H. P. L.</p>
+  </section>
 
 
- 
 
-94. TO REINHARDT KLEINER
-Venerated Viscount:-
-598 Angell December 14, 1921
-Nyarlathotep is a nightmare-an actual phantasm of my own, with the first paragraph written before I fully awaked. I have been feeling execrably of late-whole weeks have passed without relief from head- ache and dizziness, and for a long time three hours was my utmost limit for continuous work. (I seem better now.) Added to my steady ills was an unaccustomed ocular trouble which prevented me from reading fine print-a curious tugging of nerves and muscles which
+101. TO FRANK BELKNAP LONG
+My dear F. B. L:-
+May 3, 1922
+Among amateurs the typewriter is a favourite instrument of corres- pondence and in the late lamented Gallomo circle it was absolutely essential, since each of the triad, Moe, Galpin, H. P. L., sent every thing in duplicate to the other two; making carbon copies needful.... Speaking of circles, I like your idea of a new Long-Loveman-Galpin- Lovecraft inner circle in amateurdom, and think I shall propose it to the sages of Cleveland and Madison. It would probably follow the gen eral lines of the old Kleicomolo, which was not duplicated but passed around. Each time it reached a member of the quartette (finally en- larged to a quintette) he took out his old section and inserted a new one. Sections were sometimes very long-extending to 22 typed pages, single spacing! The original "gang" was KLEIner, Cole, MOe, and Lovecraft. Ira A. Cole was a strange and brilliant character-an utterly illiterate ranchman and ex-cowboy of Western Kansas who possessed a streak of brilliant poetic genius. He was a sort of protegé of the more literate amateurs, and came to acquire a surprising amount of scholar- ship himself. His imagination was the most weird and active I have ever seen in any human being. But in the end that very streak of over. developed imagination and emotionalism was his aesthetic undoing. Worked upon by a hectic and freakish "Pentecostal" revivalist, he "got religion" and became an absolutely impossible fanatic in his eccentric sect. He even reached the hallucination stage-he fancied strange voices spoke gospel messages through his tongue-in languages he did not understand. He is a Pentecostal preacher and small farmer now, living in Boulder, Colorado. He is quite dead to amateur journal- ism-but what a meteor he was in his heyday! You may have seen bits
+
+
+of his work in the older amateur papers. Moe you may know-he is a very proficient English teacher, but like Cole has recently lost some of his literary interest in religious enthusiasm. His religion, however, is of the stolid Presbyterian type. He is not erratic-but merely backward. Moe is a great scholar-a University of Wisconsin man, and a special- ist in Semitic languages; he even knows Assyrian cuneiform writing!! But he was never an aesthetic genius like Cole. He has been an ideal amateur-and we all owe him a debt for discovering Galpin. Galpin was in his H. S. class 1916-18. In 1918 we admitted Galpin to the Kleicomolo, but did not add a syllable of his name to our title, since we were rather fond of our millifluous polysyllable just as it was. About that time Cole dropped out and Kleiner's interest began to slacken, so we soon had a brand new triangle, The Gallomo-GALpin, Lovecraft, and MOe. This lasted until last fall, when Moe dropped out. He had often threatened to quit before on account of his pious horror of the combined paganism of his two colleqgues. So just now the United has no inner circle whatever. In my opinion it is time to found one, and I believe the ideal personnel would be you and Loveman as novices and Galpin and I as Kleicomolo veterans. It would be a lineal descendant of the old circle which Moe founded so long ago! In select- ing a name, one is struck with the preponderance of LO's-LOng, Loveman, and Lovecraft! A good name, involving a reduplicated prefix, would the THE LOLOGALLO. I suggest that you broach the matter yourself to Loveman and Galpin. The requisites for enjoyable membership in such a circle-varied literary and philosophical inter- ests, agnosticism, discursiveness-seem to be possessed by all the poten- tial high contracting parties. Loveman may be rather briefer than the rest, but he will never fail to be intensely interesting....
+I am glad you have heard from Galpin, who mentioned receiving an interesting letter and who says he likes you very much. He is a phe- nomenon such as one rarely meets-a perfect cynic and sophisticated intellectual, but despite all that a genuine boy full of energy and en- thusiasm. He is not only a keen thinker, but provocative of thought-I believe he has influenced my own philosophical views more than any other one person. Anyone who can elicit a flourishing correspondence from him is lucky indeed, for his letters are cultural stimuli.
+
+
+My own view toward aesthetic things has always been one of awe at the mystery of the cosmos. The dominant sensation has been a kind of ecstatic wonder at the unfathomed reaches of nighted space and the glittering jewels of nebular, solar, and planetary fire. Amidst this colos- sal, kaleidoscopic, undying and unbounded drama of infinite time and space, everything terrestrial and human has seemed to shrink away to insignificance. There is, to my mind, a kind of hideous irony in the assumption of the human point of view at all-in the exaltation, cele- bration, or even detailed notice of the contemptible organic processes of the filthy louse called man. I could not take humanity seriously if I wanted to, and it rather sickens me to see a poet's vision bound up: in the trivial sensations and affairs of this crawling insect-species. To limit one's range to human things, and to look on the universe with the eyes of mankind only, seems to me pitifully absurd. I like to view the uni- verse as an isolated cosmic intelligence outside time and space-to sym pathise not only with man, but with forces opposed to man, or forces which have nothing to do with man, and do not realise that he exists. When Kleiner showed me the sky-line of New-York I told him that man is like the coral insect-designed to build vast, beautiful, mineral things for the moon to delight in after he is dead. And so to me the only poignant sensation in life is that of wonder, fascination, and ter ror at the unknown. My province is that dim realm where night clutch- es the worlds, and the things we know are shadowed by the infinity of things we can never know save in dreams. The Freudism of such deca- dents as Baudelaire mildly amuses me. It may be that eroticism indeed overshadows all human interests-at least, during the modern historical period but I cannot help laughing at the claim of human interests to paramount notice when through illimitable gulfs of uncanny light and haunted darkness blow winds of ether to whose habitant winged fiends and genii the name of man-and even the name of organic life-is un- known. Decadents will argue, metaphysically, that human things must be supreme because we can perceive the universe only through human eyes and with human brains. This contention, however, is sound only on the assumption that art must be approached emotionally and sen- suously, without the exercise of abstract reason as one of the factors of perception and appreciation. This assumption I emphatically dispute, as something altogether arbitrary and formalistically dogmatic. I believe that no honest aesthetic canon can exclude that highest of organic fac-
+
+
+
+ulties the pure, ice-cold reason; which gives man his sole contact with things outside himself, and which must be superimposed upon emotion before anything like imagination can be produced.
+To me Poe is the apex of fantastic art-there was in him a vast and cosmic vision which no imitator has been able to parallel. It is no won- der that his work was totally devoid of the sensual, because his domi- nant excitant lay outside the domain of human relations altogether. His was the true awe of the atom in the presence of the infinite-the essen- tially intellecutal wonder of one who looks out upon the whirling, grotesque, and unfathomable abysses which engulf the entire world, yet of which the sensually-minded are utterly unconscious. I have yet to find in Baudelaire, great as he was in the domain of the hideously imag- inative, any trace of this terrible realisation of the mysteries beyond the stars. I do find it in Dunsany, though in a much weaker form, and diluted with a certain shrewd self-consciousness which Poe sublimely lacked. There may be something rather sophomoric in my intense and unalterable devotion to Poe; a devotion which has lasted for some twenty-five years without diminution; but I do not think it is so far amiss as the average ultra-modern would hasten to pronounce it. Poe was beyond anything this age can produce, and is so far America's sole contribution to the general current of world literature. He is the father of most of the redeeming features of decadent literature, and differs from the actual decadents in that they have failed to comprehend the magnificent and ultra-human point of view on which his unique crea- tions are based....
+Many thanks for the words of comfort which cheer me amidst my load of increasing avoirdupois! I have just had my last season's summer suit altered to fit the new physique, and am about to waddle into a local emporium to obtain the first new suit I shall have had since the sad inflation. I wonder if the salesmen will recognize me? I am feeling wretched today-had my teeth attended to yesterday, and feel as if I had been chewing stones.... Last week I went to see The Emperor Jones by Eugene O'Neill. Have you seen it? It is a thing of terror, ably presented. O'Neill strikes me as the one real dramatist of America today-starkly tragic, and with a touch of the Poe-esque.
+With every good wish, and hoping to hear from you soon, I remain
+Yr. most hble. obt. & resp. Servt.
+H. P.
+
+
+
+102. TO MRS. ANNE TILLERY RENSHAW
+Dear Mrs. Renshaw:-
+Theobald Butcher-Shop May 3, 1922
+April 6-12 I took the most extended trip of my montonous existence, going for the first time to New York City to meet the illustrious Sa- muel Loveman.... We were guests of Mrs. Greene of The Rainbow, whose philanthropy went to the length of turning over her entire flat to us and stopping with a neighbour herself. Loveman is utterly de lightful-refined, delicate, sensitive, and aesthetic; though he does his best to conceal his artistic predilections beneath a modest exterior of common-place good-fellowship. He read two of his unfinished master- pieces, and I cannot but pronounce him in my mature opinion the greatest poet amateur journalism has ever produced. To meet him in person was a delight I had hardly dared to expect-now I must meet that delectable little imp Galpin, and life will be complete! We were given the most agreeable hospitality by all the local amateurs, and took infinite pleasure in meeting that young wonder Frank Belknap Long, Jr., who will be one of the literary giants of the next amateur genera tion. Long is a slight, dark, exceedingly handsome, and altogether poet- ic lad of twenty. We dined twiced at his house-his parents are de- lightful-and in his company visited the historic Fordham cottage oc cupied from 1844 to 1849 by the one real literary figure of America- Edgar Allan Poe. Kleiner and Morton also showed us many sights, the most impressive of which was the almost dreamlike and Dunsanian city skyline as seen from Manhattan Bridge. One whole day Loveman and I roamed around the Metropolitan Museum of Art, drinking in classic beauty, and agreeing that real beauty perished utterly with the Graeco- Roman age....
+Yr. most obt. Servt. L: Theobald Jun.
