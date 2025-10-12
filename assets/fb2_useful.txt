@@ -85,3 +85,10 @@ How to proofread:
 - Check original for </emphasis>
 - Check original for long dashes
 - Check that formats is consistent (same pattern of empty lines, etc)
+
+
+
+
+----
+103 - форматирование текстовый блоков по центру
+(напр: FRANK BELKNAP LONG, JR. и звездочки тоже)
