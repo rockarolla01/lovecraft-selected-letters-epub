@@ -43,6 +43,10 @@
 <subtitle>
 <sup>
 
+   <empty-line/>
+   <p>* * * * *</p>
+   <empty-line/>
+
 
 — long dash - Alt + 0151
 ' ' - nbsp
@@ -92,3 +96,26 @@ How to proofread:
 ----
 103 - форматирование текстовый блоков по центру
 (напр: FRANK BELKNAP LONG, JR. и звездочки тоже)
+
+
+
+
+---
+ 
+  
+ 
+-
+
+
+
+  [a-zA-Z0-9]
+  [а-яА-Я0-9]
+
+.  
+,  
+:  
+;  
+?  
+!  
+–  
+-  

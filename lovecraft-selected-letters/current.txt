@@ -2123,16 +2123,197 @@ Servt.</p>
    <p>Thine hble, and obt. Servt.</p>
    <p>Θεοβάλδος</p>
   </section>
-
+  <section>
+   <title>
+    <p>123. TO CLARK ASHTON SMITH</p>
+   </title>
+   <p>598 Angell St.</p>
+   <p>March 25, 1923</p>
+   <empty-line/>
+   <p>My dear Smith:—</p>
+   <empty-line/>
+   <p>My card sent from Salem last month attempted in a feeble way to express the delirious delight &amp; unboundedly enthusiastic admiration which <emphasis>Ebony &amp; Crystal</emphasis> aroused in me. . . . It is genius, if genius ever existed! As I have said before, there is no author but yourself who seems to have glimpsed fully those tenebrous wastes, immensurable gulfs, grey topless pinnacles, crumbling corpses of forgotten cities, slimy, stagnant, cypress-bordered rivers, &amp; alien, indefinable, antiquity-ridden gardens of strange decay, with which my own dreams have been crowded since earliest childhood. I read your work as the record of the only other human eye which has seen the things I have seen in far planets.</p>
+   <p>And the <emphasis>Lurking Fear</emphasis> illustrations! I have already told you how the gryphon gazing on the gulf impressed me, &amp; now I have seen the third set—with that eldritch funereal forest of nameless vegetation. That drawing is wonderful—not only in the staggering conception, but in the almost diabolic technical skill—I can't say how much I envy you your pictorial as well as literary genius! I have not seen the fourth &amp; final set, but await it with the keenest expectancy. Meanwhile I was delighted to see your portrait in the March <emphasis>Home Brew</emphasis>, &amp; to gain an idea of the outward aspect of that <emphasis>Emperor of Dreams</emphasis> to whom I so gladly bow down. Certainly you look every inch the poet—which is not true of any other poet I know except Frank B. Long, Jr. . . .</p>
+   <empty-line/>
+   <p>* * * * *</p>
+   <empty-line/>
+   <p>. . . . . Cabell's work represents one of three distinct currents which I seem to discern in modern literature—i. e., the ironic juggling of the traditional images &amp; language in a manner conformable to comtemporary psychology. The other two currents are symbolic chaos, as in T. S. Eliot &amp; the imagists, &amp; stark, dreary realism as in Sherwood Anderson &amp; Ben Hecht. I am fond of none of these things, though I recognise their purely intellectual superiority to Victorian mush.</p>
+   <empty-line/>
+   <p>* * * * *</p>
+   <empty-line/>
+   <p>The magnificence of <emphasis>The Hashish-Eater</emphasis> is beyond description—how I wish the local printers had been able to include the bizarre <emphasis>illustrations</emphasis> which Loveman shewed me last summer! I delight in your use of the cosmos instead of merely the <emphasis>world</emphasis> as a background; you can't imagine—or then again, you probably <emphasis>can</emphasis>—the pictures that flit through my mind at lines like</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>". . . I know the blooms</v>
+     <v>Of bluish fungus, freak'd with mercury</v>
+     <v>That bloat within the craters of the moon,</v>
+     <v>And in one still selenic hour have shrunk</v>
+     <v>To pools of slime &amp; foetor; &amp; I know</v>
+     <v>What clammy blossoms, blanch's &amp; cavern-grown,</v>
+     <v>Are proffer'd in Uranus* to their gods</v>
+     <v>By mole-eyed peoples. . . ."</v>
+    </stanza>
+    <stanza>
+     <v>* but isn't it U'-ra-nus?</v>
+    </stanza>
+   </poem>
+   <empty-line>
+   <p>or</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>". . . The blind</v>
+     <v>And worm-shape'd monsters of a sunless world,</v>
+     <v>With krakens of the ultimate abyss,</v>
+     <v>And demogorgons of the outer dark. . . ."</v>
+     <v></v>
+     <v></v>
+     <v></v>
+     <v></v>
+    </stanza>
+   </poem>
+   <empty-line>
+   <p>These images have a double appeal to me because <emphasis>astronomy</emphasis> has always been my favourite science, followed assiduously since I was twelve years old. I have seen the ringed Saturn through my own telescope, (a Bardon instrument with 3″ object-glass &amp; eyepieces up to 150 diameters) &amp; have gazed upon the moon's frightful abysses where no diffusing air softens the nighted blackness of distorted shadows. I wrote monthly astronomical articles for a Providence daily from the time I was 15 to a period only 5 years ago—when the paper was sold to the Democrats. I'll enclose one of the later articles, of which some duplicates encumber the rubbish-heaps hereabouts. You needn't return it. It has always been my intention to write a set of tales involving other planets—both of this system &amp; of other stars—but I keep deferring the project because of its magnitude. I want the things to be the fruit of a mind stored with all the primordial, colourful, morbid, &amp; grotesque lore of literature—&amp; hitherto my reading has had some lamentable lacunae. I never got hold of <emphasis>Vathek</emphasis> till 1921, &amp; all of Hoffman is still ahead of me.</p>
+   <p>The prose-poems in <emphasis>E &amp C</emphasis> are Cyclopean! I am especially fond of this literary form, &amp; you have proved yourself its master. <emphasis>The Flower Devil</emphasis> drugs me to strange dreams, &amp; <emphasis>The Memnons of the Night</emphasis> will never depart 'from the crypts of my memory.' Some of the images haunt me—"bat-like lilies that open their ribbed petals by night, &amp; fasten with tiny yellow teeth on the bodies of sleeping dragon-flies." And then the verse . . . <emphasis>Nightmare</emphasis>. . . .</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>". . . Shapes . . .</v>
+     <v>With Gothic wings enormous arch'd the night."</v>
+    </stanza>
+   </poem>
+   <empty-line>
+   <p>But I could cover sheet after sheet with ebullient praise &amp; yet fail to convey the extent of my admiration &amp; appreciation. I read some of the pieces aloud to my aunt; &amp; despite her general leaning toward the realists she could not escape the breathless spell of your cacodaemoniacal incantations, but ended up by becoming an admirer!</p>
+   <empty-line/>
+   <p>Most cordially &amp; sincerely yours,</p>
+   <p>H P Lovecraft</p>
+  </section>
+  <section>
+   <title>
+    <p>124. TO JAMES F. MORTON</p>
+   </title>
+   <p>Old 598</p>
+   <p>March 25, 1923</p>
+   <empty-line/>
+   <p>Rain, Snow, and hail, your Mightiness!</p>
+   <empty-line/>
+   <p>The paramount end, aim, and object of life is contentment or tranquil pleasure; such as can be gained only by the worship and creation of beauty, and by the adoption of an imaginative and detached life which may enable us to appreciate the world as a beautiful object (as Schopenhauer tells us it is) without feeling too keenly the pain which inevitably results from reflecting on its relation to ourselves.</p>
+   <p>. . . . .</p>
+   <empty-line/>
+   <p>Thine ignominious helot—</p>
+   <p>ΘΕΟΒΑΛΔΟΣ</p>
+   <p>THEOBALDUS</p>
+  </section>
+  <section>
+   <title>
+    <p>125. TO FRANK BELKNAP LONG</p>
+   </title>
+   <p>Old 598</p>
+   <p>April 6, 1923</p>
+   <empty-line/>
+   <p>H'lo, Grandpa's Nice Boy!</p>
+   <empty-line/>
+   <p>To match the sore throat and general wretchedness which have disturb'd your programme, I can boast a continuous headache and a wretchedness equally general and extensive; which have reduced all my activities to an almost absolute standstill. I am opprest with languor and lethargy, and have no disposition to perform the multitude of tasks that confront me; besides which I am getting so monstrous fat that I know not what to do about collars and other clothing. I fear, Child, that you will scarce know your old grandpa when you behold him; tho' I will sign my name in your presence, so that my handwriting may establish my identity. I have not been outside the house since March eleventh, and have no energy or ambition to stir. . . .</p>
+   <p>But the event of events is the visit of my little grandson Belknap, which positively must take place! I am sure that your slumbers wou'd be promoted by the village breezes of late May; and if these zephyrs shou'd fail, I wou'd undertake to cure the most stubborn forms of your insomnia by reading to you some original compositions in the heroick couplet!</p>
+   <p>I appreciate immensely your invitation for me to reverse the order of the visitation, but believe it even more than usually impossible just now. My financial state is indescribable—Bush work hath been beyond the power of my nerves to accomplish, whilst expenses are unprecedented. For example—your own observation of my wardrobe (all of which you saw!) will at once convince you of the indisputable necessity of a new suit, if I am to move at all amongst civilised men. . . .</p>
+   <p>. . . . . In truth, Poe and Dunsany betwixt them say all that I have to say; so that my incentive to emulous composition can never be very great.</p>
+   <empty-line/>
+   <p>S'long, Sonny!</p>
+   <p>Grandpa.</p>
+  </section>
+  <section>
+   <title>
+    <p>126. TO JAMES F. MORTON</p>
+   </title>
+   <p>The Old Dump</p>
+   <p>22 April 1923</p>
+   <empty-line/>
+   <p>Ave Maxime!</p>
+   <empty-line/>
+   <p>Hell! Work is my Nemesis! Having accumulated over <emphasis>fifty</emphasis> unanswer'd epistles, I'm trying to dispose of 'em at the rate of fifteen per diem, but am falling down on it. I could have done it once, but ten average specimens seems to be my limit now.</p>
+   <p>. . . . . In my preface to the <emphasis>Inspiring Scenes</emphasis> Thing, we find "Dillon's pleasing heights" (good Georgianism) debased to "Dillon's pleasant heights". (Nondescript banality.)</p>
+   <p>Also in my 1922 tribute—</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>"Gorgeous <emphasis>be</emphasis> they brother</v>
+    </stanza>
+   </poem>
+   <empty-line/>
+   <p>sinks to "Gorgeous <emphasis>by</emphasis> thy brother sun". The way of the world! But I wish when they misprint they'd be truly incoherent, and not make a sort of feeble half-sense. I'd rather have <emphasis>the</emphasis> appear as <emphasis>thx yhe</emphasis>, than have <emphasis>inane</emphasis> appear as <emphasis>insane</emphasis>, or anything of that sort. This reminds me of what they did to poor Kleiner and me in the Dowe memorial.</p>
+   <p>Kleiner had a line</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>"Beauty and joy <emphasis>in</emphasis> everything",</v>
+    </stanza>
+   </poem>
+   <empty-line/>
+   <p>and they rendered it</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>"Beauty and joy <emphasis>and</emphasis> everything",</v>
+    </stanza>
+   </poem>
+   <empty-line/>
+   <p>'n everything! Blah! Such is life! I had a line
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>"Unfeign'd the grief with which <emphasis>the</emphasis> gen'ral heart"</v>
+    </stanza>
+   </poem>
+   <empty-line/>
+   <p>and they gave it</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>"Unfeign'd the grief with which <emphasis>each</emphasis> gen'eral heart"</v>
+    </stanza>
+   </poem>
+   <empty-line/>
+   <p>yah! Grrr! . . .</p>
+   <p>. . . . . All I want now is to settle down in a comfortable middle-aged way with my reading and authorship, revision when necessary, and the correspondence of a few particularly congenial friends. The turmoil and technicality of associational machinations have become so disgusting and irksome to me, that I shall never again come into contact with them save as an especial favour now and then to some more than ordinarily valued friend. The 1914-1922 chapter of spontaneous activity is closed. I'm now too thoroughly cynical to expect much of amateurdom, or to give many damns about it; save as a perpetually chaotic mess from which a few odd souls can get some impetus toward literary development . . . or at least toward a fairly comfortable literary dissillusion.</p>
+   <empty-line/>
+   <p>With appropriate congratulations, commiserations, etc. I am Ever yr. most oblig'd, most obt. Servt.n</p>
+   <p>Tibaldus</p>
+  </section>
+  <section>
+   <title>
+    <p>127. TO FRANK BELKNAP LONG AND ALFRED GALPIN</p>
+   </title>
+   <p>598 Angell Street</p>
+   <p>Providence, R.I.</p>
+   <p>May 1, 1923</p>
+   <empty-line/>
+   <p>My dear Little Grandchildren:—</p>
+   <empty-line/>
+   <p>The meeting dispers'd without overt violence at about 11 p. m., and I accompany'd the Parker-Miniter delegation to their modest abode. There, after a conversational session with my joint hosts which lasted nearly till morning, I retir'd early and slept soundly; dreaming mainly of "Victory", the six-weeks-old kitten who had sat, squirm'd, or scratch'd in my lap during the entire period. Victory was born March first, and is the most engaging mite I have beheld in years. He climb'd over the entire area of his aged and adipose Grandpa, and finally settled on the back of the Old Gentleman's neck as an ideal sleeping-porch. . . .</p>
+   <p>Arriv'd in Salem, I stroll'd a while through the venerable streets, and finally embark'd for Danvers—call'd "Salem-Village" in the 17th century, and forming the seat of most of the witchcraft cases of 1692. The coach ride was delightful, giving frequent glimpses of ancient houses in a fashion to stimulate the antiquarian soul. Suddenly, at a graceful and shady village corner which the coach was about to turn, I beheld the tall chimneys and ivy'd walls of a splendid brick house of later Colonial design, and espy'd a sign which proclaim'd it open for publick inspection. Captivated by the sight, I signall'd the driver and alighted; determin'd to add an item to my Colonial itinerary. Inform'd by the sign that this was the Capt. Samuel Fowler house, built 1809, accessible for eightpence, and the property of the Society for the Preservation of New-England Antiquities, I loudly sounded the knocker and awaited developments. Nothing develop'd. I then knock'd at the side door, but with equal futility. Then I noted a door half open in a miserable "ell" at the back of the house; and believing the place tenanted, made a third trial there.</p>
+   <p>My summons was answer'd simultaneously by two of the most pitiful and decrepit-looking persons imaginable—hideous old women more sinister than the witches of 1692, and certainly not under eighty. For a moment I believ'd them to be Salem witches in truth; for the peculiarly sardonick face of one of them, with furtive eyes, sneering lips, and a conspicuously undershot lower jaw, intensify'd the impression produc'd by their incredible age and gauntness, and the utterly nondescript bundles of brownish rags which form'd their attire. The "ell" in which they dwelt was in a state of indescribable squalor; with heaps of rags, books, cooking utensils, and the like on every hand. One meagre wood stove fail'd altogether to heat the barren room against the cold of that sharp afternoon. The smaller, and probably older, of the two spoke first—in a hoarse rattleing voice that dimly suggested death, and that was occasionally halted by a curious gutteral impediment. This was the crone who did not have the corpse-like sneer—but what a study they wou'd both have made for a Poe, a Baudelaire, or a Goya! If, however, their weird aspect and hideous squalor were sinister; what can one say of the <emphasis>contrast</emphasis> involv'd when the guttural salutation of the speaker became intelligible? For despite the omnipresent evidences of a slatternly decadence beyond words, this ancient witch was mumbling forth a courtly and aristocratick welcome in language and accents beyond question bespeaking the gentlest birth and proudest cultivation! The witch apologised for the unfavourable conditions prevailing, and lamented that she had not heard my knocking at the front door of the mansion proper. There was, she coughed in explanation, not enough fuel to heat the mansion; so she and her sister had to dwell in the wooden "ell" once used as a shed and storehouse. But in summer, indeed, they dwelt in the mansion—for was it not their own by inheritance, and had they not been born in one of its upper rooms? Yes—it was the old, old New-England story of family decay and aristocratick pauperism—a case like that of the poor Salem Nicholses, but infinitely worse. These tatter'd ancients were the Misses Fowler, own granddaughters of the proud seafarer and fighter who in his dashing prime had built that house for the comfort, dignity, and splendour of his descendants. Short-sighted man! Had he but foreseen the depths to which those descendants would be driven! To think of their rags and kennel, and of his fastidious elegance in demanding the best French wall-paper, the finest brass latches, the choicest carved mantels, cornices, and wainscoting, and the most delicate silver, china, and ornaments that both Europe and America cou'd furnish! 1809-1923—one hundred and fourteen years of slow, insidious decay. In the veins of those terrible wrecks—last of their line—flows the mingled blood of all that was proudest in the Salem region—Endecotts who boasted the first Colonial governor, Fowlers who were known the seven seas over, Pickmans who bowed only to those whom they thought worthy, Ropeses whose halls were portrait-galleries of great ancestors, Pages who live in history . . . the great-grandmother of these poor relics was that sprightly Mrs. Page who, at the time of the Colonial tea agitation, serv'd her guests with the beverage <emphasis>on the roof</emphasis> after her husband had forbidden her to serve it <emphasis>under his roof</emphasis>. Such is the dying New-England of today—a whole section's tragedy was epitomised when these unfortunate survivors paus'd beneath an oaken frame and amidst their tatters hoarsely call'd attention to the coat-of-arms which bespoke the haughty gentility of the Fowler blood. The house is finely preserv'd and restor'd, having been purchas'd from the aged sisters at their frantick request by the Society for the Preservation of New-England Antiquities. The Society hath given them the care of it for the pitiful remainder of their lives—as is the custom of such societies when dealing with such cases—but it has not money enough to keep them in food, fuel, and clothing. Still—it is better then the almshouse. The lives of the sisters is not wholly dull, for many intelligent persons come to see the house and its marvellous interior. The day before I was there, an architect from New-York had been over the place, and had copy'd many of the priceless Colonial designs for modern use. Fallen New-England! And yet how great were thine ancient glories! Who today cou'd create such things of beauty as the carvings of Salem craftsmen, the plate of Boston silversmiths, or the designs of classick architects all over the several provinces? Golden 18th century! It is not in jest that I hail thee as the age of universal taste and vigour! Led by the Sibylline wraiths of decay'd gentry, I explor'd the house from cellar to attick. Its decorations are of unrivall'd beauty, and its furniture, ornaments, china, and silver, are beyond description. Fine ancestral portraits, old garments of great richness, priceless laces and other Colonial remnants of domesticity—all these recall uncannily a bygone prosperity which the present mocks. I was allow'd to don a cap which Captain Fowler wore in the War of 1812, and a civilian swallow-tail coat of the same period—a cream-colour'd dress garment which fitted me finely, and shew'd that the good captain was as stout an old gentleman as your grandpa. Finally I left—pressing upon my pathetick hostesses the admission fee which they sought to refuse in a last gesture of reminiscent aristocracy.</p>
+   <p>I now put the aera of Colonial refinement behind me, and hark'd back farther still to an age of darker and weirder appeal—the age of the dreaded witchcraft. Leaving Danvers, I struck out along the roads and across the fields toward the lone farmhouse built by Townsend Bishop in 1636, and in 1692 inhabited by the worthy and inoffensive old widow Rebekah Nurse, who was seventy years of age and wished no one harm. Accused by the superstitious West-Indian slave woman Tituba (who belong'd to the Reverend Samuel Parris and who caus'd the entire wave of delusion) of bewitching children, and denounc'd blindly by some of the hysterical children in question. Goodwife Nurse was arrested and brought to trial. Thirty-nine persons sign'd a paper attesting to her blameless conduct, and a jury render'd a verdict of "not guilty"; but popular clamour led the judges to reverse the verdict, (as was then possible) and on July 19, 1692 the poor old grandam was hang'd on Gallows Hill in Salem for a mythological crime. Her remains were brought back from Salem and interr'd in the family burying-ground—a ghoulish place shadow'd by huge pines and at some distance from the house. In 1885 a monument was erected to her memory, bearing an inscription by the poet Whittier.</p>
+   <p>As I approach'd the spot to which I had been directed, after passing through the hamlet of Tapleyville, the afternoon sun was very low. Soon the houses thinn'd out; so that on my right were only the hilly fields of stubble, and occasional crooked trees clawing at the sky. Beyond a low crest a thick group of spectral boughs bespoke some kind of grove or orchard—and in the midst of this group I suddenly descry'd the rising outline of a massive and ancient chimney. Presently, as I advanced, I saw the top of a grey, drear, sloping roof—sinister in its distant setting of bleak hillside and leafless grove, and unmistakably belonging to the haunted edifice I sought. Another turn—a gradual ascent—and I beheld in full view the sprawling, tree-shadow'd house which had for nearly three hundred years brooded over those hills and held such secrets as men may only guess. Like all old farmhouses of the region, the Nurse cottage faces the warm south and slopes low toward the north. It fronts on an ancient garden, where in their season gay blossoms flaunt themselves against the grim, nail-studded door and the vertical sundial above it. That sundial was long concealed by the overlaid clapboards of gothick generations, but came to light when the house was restored to original form by the memorial society which owns it. Everything about the place is ancient—even to the tiny-paned lattice windows which open outward on hinges. The atmosphere of witchcraft days broods heavily upon that low hilltop.</p>
+   <p>My rap at the ancient door brought the caretaker's wife, an elderly unimaginative person with no appreciation of the dark glamour of the ancient scene. This family live in a lean-to west of the main structure—an addition probably one hundred years less ancient than the parent edifice. I was the first visitor of the 1923 season, and took pride in signing my name at the top of the register. Entering, I found myself in a low, dark passage whose massive beams almost touched my head; and passing on, I travers'd the two immense rooms on the ground floor—sombre, barren, panell'd apartments with colossal fireplaces in the vast central chimney, and with occasional pieces of the plain, heavy furniture and primitive farm and domestick utensils of the ancient yeomanry. In these wide, low-pitch'd rooms a spectral menace broods—for to my imagination the seventeenth century is as full of macabre mystery, repression, and ghoulish adumbrations as the eighteenth century is full of taste, gayety, grace, and beauty. This was a typical Puritan abode; where amidst the bare, ugly necessities of life, and without learning, beauty, culture, freedom, or ornament, terrible stern-fac'd folk in conical hats or poke-bonnets dwelt two hundred fifty and more years ago—close to the soil and all its hideous whisperings; warp'd in mentality by isolation and unnatural thoughts, and shivering in fear of the devil on autumn nights when the wind howl'd through the twisted orchard trees or rustled the hideous corpse-nourish'd pines in the graveyard at the foot of the hill. There is eldritch fascination—horrible bury'd evil—in these archaick farmhouses. After seeing them, and smelling the odour of centuries in their walls, one hesitates to read certain passages in Cotton Mather's strange old <emphasis>Magnalia</emphasis> (which you, little Belknap, shall see when you come to visit your old grandpa) after dark. After exploring the ground floor I crept up the black crooked stairs and examin'd the bleak chambers above. The furniture was as ugly as that below, and included a small trundle-bed in which infant Puritans (even as you, children) were lull'd to sleep with meaningless prayers and morbid hints of daemons riding the night-wind outside the small-paned lattice-windows. Poor little creatures! No wonder there were very few Alfredi or Belnapii amongst them—what artistick or intellectual mind cou'd survive so stultifying an environment? It was the somewhat more civilised class in the larger towns, and the newer colonists from Mother England, (GOD SAVE THE KING!) who in the next century burst forth into the sublimation of beauty which is Colonial architecture and decoration. That was New-England's one gift to the fine arts—and a magnificent gift it was. But still the old Rebekah Nurse house broods and leers on its ancient hill. I saw old Rebekah's favourite chair, where she used to sit and spin before the Salem magistrates dragged her to the gallows. And the sunset wind whistled in the colossal chimney, and the ghouls rattled ghastly skeletons from unseen attic rafters overhead. Though it was not suppos'd to be open to the publick, I persuaded the caretaker to let me ascend to that hideous garret of century'd secrets. Thick dust cover'd everything, and unnatural shapes loom'd on everyhand as the evening twilight oozed through the little blear'd panes of the ancient windows. I saw something hanging from the wormy ridge-pole—something that sway'd as if in unison with the vesper breeze outside, though that breeze had no access to this funeral and forgotten place—shadows . . . shadows . . . shadows . . . And I descended from that accursed garret of palaeogean arcana, and left that portentous abode of antiquity; left it and went down the hill to the graveyard under the shocking pines, where twilight show'd sinister slabs and rusty bits of fallen iron fence, and where something squatted in shadow on a monument—something that made me climb the hill again, hurry shudderingly past the venerable house, and descend the opposite slope to Tapleyville as night came. . . . . .</p>
+   <p>Dawn of Saturday! I was up betimes, and ate breakfast with Victory climbing sportively all over me. Near the close of the meal, my young friend essayed a journey from the floor up my leg and chest to his chosen perch behind my neck; but as he near'd the summit he unwisely chose the lace ruffles of my shirt instead of my brocade waistcoat or velvet coat as a handhold. Unponderous as he was with his meer mouth and a half of terrestrial entity, the dubious fabrick of the too-often-launder'd garment was not enough to sustain him—and down he went, leaving an aching void in my aged bosom!! Not that he was hurt—bless my soul! . . . the mite was kicking and rolling about gleefully in my lap before I knew what had happen'd—but that aching void was in a place which neither suit nor cravat cou'd cover, and in my attempt to "travel light" I had provided no other shirt! Eheu! And when I sought to bunch the place and fix it with pins, my fingers made new rents! No use—the old rag had reach'd the end of its rope—and it had to choose a place like Malden for the grand finale! Well—the only solution was a new shirt, so after bidding my hosts adieu, and running off a page of the new HUB CLUB QUILL on Parker's press, (it took three trials to shew me the knack of feeding and pedalling the confounded thing) I beat it for Boston, where I stock'd up at a linen-draper's and threw the old outfit away. I could not find anything antient enough exactly to suit me—the new shirt hath cheviot fabrick and turn'd-back soft cuffs—but any port in a storm. So, duly garb'd, I took the coach for Haverhill and was there by mid-afternoon.</p>
+   <p>Transferring to the Merrimack coach, and speeding toward the abode of my great-grandchild Davis, whom I was to visit, I pass'd Whittier's birthplace (built 1688 by his ancestor Tho: Whittier, inhabited by the poet till 1837, and scene of <emphasis>Snow-Bound</emphasis>) and beheld a region of delightful scenery. The trip was not long, and I soon alighted by the large early Victorian house in sleepy Main-Street which shelters the youthful near-Galba and his family. Edgar himself answer'd the door, and lo! I found him in his first suit with long trousers! How you children do grow! His fifteenth birthday occurr'd a week ago last Friday, and he is consuming the second year of high-school as a pure pleasure. . . .</p>
+   <empty-line/>
+   <p>* * * * *</p>
+   <empty-line/>
+   <p>Timothy Dexter—or Lord Timothy Dexter, as he lov'd to be call'd—died 117 years ago, but is still the principal topick of interest in Newburyport. His fame, indeed, went far beyond his native shoars; and you children have probably heard of him as the man who was jested into buying warming-pans to export to tropical Cuba, yet who made a fortune with them because the Cubans eagerly bought them as molasses ladles; who was trick'd into buying some useless whalebone, yet who made another fortune with that because of the rise of a new fashion which put the commodity in demand; who stock'd his cellar with needless provisions in expectation of a visit from the heirs of the murder'd Louis XVI, whom he had spectacularly invited to live in his mansion; yet who sold those provisions at an handsome profit when the visit fail'd to materialise. "Lord" Timothy is a semi-legendary figure, and New-England will never forget him!</p>
+   <p>In 1796, stung by the ridicule of the publick, Dexter publish'd what was probably America's queerest book—Bush's <emphasis>Peace Poems and Sausages</emphasis> not excepted. This hilarious pamphlet, intitul'd <emphasis>A Pickle for the Knowing Ones</emphasis>, consisted of odd scraps of Dexter's views on everything under the sun; together with some sharp rebukes of the inquisitive Newburyporters who gossip'd about how he made his money. It is here that he told the warming-pan and whalebone stories which are so famous, yet which are set down by modern criticks as meer fabrications of Dexter's odd ironick humour.</p>
+   <empty-line/>
+   <p>Yr. most aff: ancestor and obt: Servt:</p>
+   <p>GRANDPA THEOBALD</p>
+  </section>
 
 
 
 
  
-
-
-
-
-
-
-
+128. TO JAMES F. MORTON
+The Old Roost
+Most Sovran Citizen:
+Thursday the Third, May 1923
+Ecce! Grandpa Theobald is articulate, though damn near all in with a sort of beastly near-grippe which has made me nearly stone deaf for a week and a half, and play'd gawd's own deuce with my digestion. The only faculty left unimpair'd is my profane contempt for all creation. Bah. Meanwhile my small child Alfredus has come finely out of the appendicitis operation, with fourteen stitches and a cheerful serenity of temper.
