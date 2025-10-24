@@ -51,7 +51,7 @@
 — long dash - Alt + 0151
 ' ' - nbsp
 ë - eng
-ā ("A with macron")
+ā Ā ("A with macron")
 é
 ö
 
