@@ -52,6 +52,7 @@
 ' ' - nbsp
 ë - eng
 ā Ā ("A with macron")
+Ī, ī - I with macron
 é
 ö
 
@@ -97,7 +98,9 @@ How to proofread:
 ----
 103 - форматирование текстовый блоков по центру
 (напр: FRANK BELKNAP LONG, JR. и звездочки тоже)
-
+   <empty-line/>
+   <p>GOD SAVE THE KING</p>
+   <empty-line/>
 
 
 
