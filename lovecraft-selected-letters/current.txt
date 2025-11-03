@@ -2948,52 +2948,174 @@ trouble with S. H. G.'s story was that they changed the title to
    <p>Ever yr. most obt. Servt.</p>
    <p>H. P. L.</p>
   </section>
+  <section>
+   <title>
+    <p>161. TO FRANK BELKNAP LONG</p>
+   </title>
+   <p>7 Feby. 1924</p>
+   <empty-line/>
+   <p>Young Man with Spectacles:—</p>
+   <empty-line/>
+   <p>. . . . . But about <emphasis>Weird Tales</emphasis>—bless me, I've been getting so many inside glimpses into that of late, that I feel as though I own'd it! When I answer the letters in question, I will show them to you. . . .</p>
+   <p>. . . One is from Baird, . . . but the main one . . . is from Henneberger, who it turns out is . . . the actual owner of the magazine.</p>
+   <p>. . . He . . . proposes . . . installing Farnsworth Wright (a mediocre Chicago author) . . . as editor. . . . Henneberger has lost $51,000.00 on his two magazines, and is planning a big reorganization. He will introduce a column by the magician Houdini, and wants to cut down the fiction to one novel and two or three short stories per issue, filling the rest of the space with written-up morbid crimes of real life. . . .</p>
+   <p>He flattered me outrageously, calling my <emphasis>Rats in the Walls</emphasis> the best story <emphasis>Weird Tales</emphasis> has ever secured. . . . But one thing interests me—Henneberger wants a novel or a novelette from me—something unspeakably terrible, and over 25,000 words in length. I think I shall comply with his request, developing a monstrous and nocious idea which has for some time been simmering unwholesomely in my consciousness—a ghastly thing to be intitul'd <emphasis>The House of the Worm</emphasis>. . . .</p>
+   <p>And your Grandpa hath read <emphasis>The Terror!</emphasis> Child, 'tis monstrous well done, with an horror that gathers each moment to the imminence of catsatrophic evil. No one can so well as Mr. Machen suggest dim regions of terror whose very existence is an affront to creation. This tale I conceive to be inferior to <emphasis>The Three Impostors</emphasis>, not only because of the excessive looseness of the author's later style, but because of the laborious explanation at the end. One shou'd never state an horror when it can be suggested. . . .</p>
+   <p>As to pornography—no Child, I don't believe you enjoy it! You've heard all the big boys praising it, and you think it's awfully grown-up and everything . . . but I don't believe you like it for yourself any more than I used to like the tobacco I so assiduously smoked for effect before I put on long trousers. There's nothing beautiful or artistick about it, any more than the idealisation of certain ultimate digestive processes would be; and its only value is extrinsick—as a necessity in the detail'd and realistick depiction of mankind in psychological fiction. I am undogmatick enough to affirm that it hath no interest in itself, and that its apparent interest amongst the young is wholly factitious, and deriv'd from that curiosity which false education and unwise reticence impart. When I was six or seven I was of course curious about the allusions which I did not understand in adult books, and about the prohibitions imposed by elders upon my conversation. Being of a scientifick and investigative cast, I naturally followed up the mysteries step by step in encyclopedias and other books—for with my temper no one dared seriously restrict my reading. Ending with the medical books of my physician-uncle, I knew everything there is to be known about the anatomy and physiology of reproduction in both sexes before I was eight years old; after which curiosity was of course impossible. The entire subject had become merely a tedious detail of animal biology, without interest for one whose tastes led him to faery gardens and golden cities glorified by exotick sunsets. Curiosity, the one impelling motive, had been satisfied in this field, and thenceforward drove me into other fields apart from mankind—the fields of chemistry, and the ultimate composition of matter; astronomy, and the utimate nature of the universe; legendry, and the ultimate possibilities of the imagination. . . . Whether or not this element, or "humanness" of any kind, has a true and intrinsick place in aestheticks, I am neither dogmatick nor interested enough to dispute seriously. It may, though personally I don't believe it. I must have told you long ago that I consider anything connected with man as sadly cramped and wanting in universality. . . . I think anything based on low instinct necessarily tawdry, local and limited to a vast degree. Freedom—the lofty freedom that puts a great imagination outside mankind, outside the world, outside the universe—that I take to be the true godlike inspiration. Man is a brood of detestable vermin—a curse upon this planet, or at least a trivial incident of no ultimate significance. I respect only such minds as ignore or minimise him—such minds as that of the early Dunsany, who dreampt of Pegana's gods and of the unsubstantial visions of their sleep, which are the worlds. Of course I may be wrong . . . probably I am . . . but nothing in the cosmos is of the least importance, so I am not in the least concern'd whether I be right or wrong. I know what interests and pleases me, and what wearies and bores me. That criterion is sufficient for me. Keep your Thomas a Kempis, and I will take my Machen!. . . I . . . writ a piece in the manner of Dean Swift wherein the true grossness of the subject might appear, and the true vileness of immorality might vividly be display'd. If the rough draught be yet in my files I will here copy it for you—I writ it some three years gone, and with a carelessness which must excuse its many asperities of style.—Yes—here it is:</p>
+   <empty-line/>
+   <p>THE PATHETICK HISTORY OF SIR WILFUL WILDRAKE:</p>
+   <p>By L. Theobald, Jun.</p>
+   <empty-line/>
+   <p>Dedicated to the Rt. Hon. Reinhardt Kleiner, Gent.</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v>In elder Days, when ruttish Rips</v>
+     <v>Were always pardon'd for their Slips;</v>
+     <v>When CHARLES (as if to set the Pace)</v>
+     <v>With Doxies swell'd our British Race,</v>
+     <v>There liv'd a Rake of antient Name</v>
+     <v>Whose Sires had known a martial Fame;</v>
+     <v>But who, indiff'rent to the Sword,</v>
+     <v>Fought softer Fights, and gayly whor'd.</v>
+     <v>This Brat, of rampant Squire begot,</v>
+     <v>Was sure design'd for Lecher's Lot:</v>
+     <v>At Birth he had a roving Eye</v>
+     <v>That winkt at wenches passing by,</v>
+     <v>And ere he cou'd in Speech converse</v>
+     <v>He got a Bastard on his Nurse.</v>
+     <v>When ten the Boy had known with Pride</v>
+     <v>Each Trollop of the Countryside,</v>
+     <v>And pass'd so ably did he whore 'em,</v>
+     <v>The old <emphasis>Jus Trium Liberorum!</emphasis></v>
+     <v>⎧His Father, liking not to fee</v>
+     <v>⎨So swift a Growth of Peasantry,</v>
+     <v>⎩(Or yet a Rival quite so bold as he)</v>
+     <v>Ere long the little Satyr sent</v>
+     <v>To travel on the Continent;</v>
+     <v>But many a Tale his Tutor told</v>
+     <v>That prov'd the Stripling still more bold.</v>
+     <v>He charm'd the <emphasis>easie</emphasis> Gallick Jades,</v>
+     <v>And Bitches of <emphasis>Italia's</emphasis> Shades—</v>
+     <v>God help us all if Years ahead</v>
+     <v>Our Sons must fight the Troops he bred!</v>
+     <v>(Myself, I think it downright Treason</v>
+     <v>To wench abroad in any Season.)</v>
+     <v>But in due Time young WILDRAKE came</v>
+     <v>Back to our Isle to vaunt his Fame,</v>
+     <v>And gain the Prize our King design'd</v>
+     <v>For Merit of a gallant Kind.</v>
+     <v>Behold him now at ev'ry Ball</v>
+     <v>That frets the Peace of Windsor Hall;</v>
+     <v>A Maccaronie of Renown</v>
+     <v>With ev'ry Baggage of the Town;</v>
+     <v>Bold with the Trulls, and quick to boast</v>
+     <v>Of Vict'ries o'er each reigning Toast,</v>
+     <v>Nor slow to hint he hath been rash</v>
+     <v>With Lady <emphasis>Blank</emphasis>, or Countess <emphasis>Dash!</emphasis></v>
+     <v>One idle Day a Nymph he knew</v>
+     <v>Prov'd pleasing to the Royal View,</v>
+     <v>Whereat our crafty riggish Imp</v>
+     <v>To serve his Fortune turn'd a Pimp:</v>
+     <v>The Fray was won—the Maiden blighted—</v>
+     <v>And WILL, to pay his Virtue, knighted.</v>
+     <v>(I need but add, the Drab was made</v>
+     <v>A Duchess, grand in red Brocade.)</v>
+     <v>Whene'er some pious Fool wou'd snivel</v>
+     <v>That such damn'd Raking pleas'd the Devil,</v>
+     <v>Our love-lockt Goat wou'd wink in Scorn</v>
+     <v>And vow that he for this was born;</v>
+     <v>For sure, the only Joy he knew</v>
+     <v>Was of the <emphasis>Cyprian</emphasis> and the Stew,</v>
+     <v>Whilst he wou'd rather far be dead</v>
+     <v>Than out of some loose Mopsy's Bed.</v>
+     <v>Of Husbands WILL was much in Awe,</v>
+     <v>And smil'd the more, the less he saw;</v>
+     <v>But <emphasis>Cupid</emphasis> oft will craft provide,</v>
+     <v>So WILDRAKE early learn'd to hide.</v>
+     <v>Now all went well, till one sad Day</v>
+     <v>WILL'S Nose beam'd out with redder Ray,</v>
+     <v>And powder's Leeches cry'd that sure</v>
+     <v>He must depart to take the Cure.</v>
+     <v>Not once but often did they force</v>
+     <v>The rake-hell Blade to change his Course,</v>
+     <v>Yet spyte of all the poor Wretch grows</v>
+     <v>Pain'd pox'd, and putrid with his Woes.</v>
+     <v>The years as well their Tribute claim,</v>
+     <v>They seam his Face and bend his Frame,</v>
+     <v>Till ere his Mind his State can see,</v>
+     <v>He finds no Joy in Venerie.</v>
+     <v>The Ladies flee as he draws near,</v>
+     <v>And ev'ry Strumpet costs him dear,</v>
+     <v>And what is worse, each bawdy Fling,</v>
+     <v>No spark of Pleasure now can bring.</v>
+     <v>Bred up to live on Lust alone,</v>
+     <v>A Courtier by <emphasis>Priapus'</emphasis> Throne,</v>
+     <v>He sees ahead a weary Waste</v>
+     <v>Whose Bliss he never learn'd to taste.</v>
+     <v>"Alas!" he whines, "had I but thought</v>
+     <v>"Of what vast Ills by Love are wrought!</v>
+     <v>"Had I but train'd my mind to glimpse</v>
+     <v>"Some Goal above my Whores and Pimps!</v>
+     <v>"Fifty and feeble, I must crave</v>
+     <v>"And ogle vainly to my Grave,</v>
+     <v>"Whilst even then (if Crones err not)</v>
+     <v>"My itching Ghost will haunt the Spot!"</v>
+     <v>But one last Joy our WILDRAKE learns,</v>
+     <v>The while in pox'd old Age he burns;</v>
+     <v>For tho' the Flame of Love be low,</v>
+     <v>In Godliness new Beauties glow.</v>
+     <v>The Rake, his genial Ardour spent,</v>
+     <v>Turns pious, proud, and penitent;</v>
+     <v>Dons sober grey; trys Church each Week</v>
+     <v>To doze, or hear the Parson speak;</v>
+     <v>Too old to whore, the Rip grows chaste,</v>
+     <v>And damns the Bliss he once embrac'd.</v>
+     <v>Resolv'd to wed, he seeks a Maid</v>
+     <v>Of Age and Chancres unafraid;</v>
+     <v>An ugly Chit, tho' young and sound,</v>
+     <v>And bred on her ancestral Ground;</v>
+     <v>Nor (save for Errours with a Groom)</v>
+     <v>Devoid of Dian's virgin Bloom.</v>
+     <v>With this sweet Nymph the Rake essays</v>
+     <v>In rustick Peace to end his Days;</v>
+     <v>Trades Bawdry for a Patriot's Fire,</v>
+     <v>And turns a stolid country Squire.</v>
+     <v>Three infant Forms the Household bless,</v>
+     <v>Entrancing in their Loveliness;</v>
+     <v>⎧An idiot Girl, a weakling Boy,</v>
+     <v>⎨And one small Saint, his Mother's Joy,</v>
+     <v>⎩Whose Groom-like looks his lover's Sire annoy.</v>
+     <v>So ends poor WILL, whom Parents praise</v>
+     <v>For prudish Tongue and virtuous Ways;</v>
+     <v>First to reprove a lick'rish Air,</v>
+     <v>And first to stone with erring Fair.</v>
+     <v>⎧'Tis he that rails with righteous Zest</v>
+     <v>⎨At Modern Nymphs in Style undrest'd</v>
+     <v>⎩With shrinking Petticoat and naked Breast.</v>
+     <v>His Merits all the Country fill,</v>
+     <v>And Heirs adore him for his Will;</v>
+    </stanza>
+    <stanza>
+     <v>No one (aloud) can think with Ease</v>
+     <v>That Death so good a Man will seize.</v>
+     <v>Nagg'd, cuckolded by doltish Wife,</v>
+     <v>The Hypocrite concludes his Life;</v>
+     <v>Once hot for <emphasis>Cupid's</emphasis> Pleasures only</v>
+     <v>He pines—dull, rotten, lewd, and lonely!</v>
+    </stanza>
+   </poem>
+   <empty-line/>
+   <p>Yr. obt: ancestor, H. P.</p>
+  </section>
 
 
-
-161. TO FRANK BELKNAP LONG
-Young Man with Spectacles:-
-7 Feby. 1924
-But about Weird Tales-bless me, I've been getting so many inside glimpses into that of late, that I feel as though I own'd it! When I answer the letters in question, I will show them to you....
-... One is from Baird, ... but the main one... is from Hen- neberger, who it turns out is... the actual owner of the magazine.
-... He... proposes. . . installing Farnsworth Wright (a mediocre Chicago author) ... as editor.... Henneberger has lost $51,000.00 on his two magazines, and is planning a big reorganization. He will intro- duce a column by the magician Houdini, and wants to cut down the fiction to one novel and two or three short stories per issue, filling the rest of the space with written-up morbid crimes of real life. . . .
-He flattered me outrageously, calling my Rats in the Walls the best story Weird Tales has ever secured.... But one thing interests me-Henneberger wants a novel or a novelette from me-something unspeakably terrible, and over 25,000 words in length. I think I shall comply with his request, developing a monstrous and nocious idea which has for some time been simmering unwholesomely in my con- sciousness a ghastly thing to be intitul'd The House of the Worm....
-And your Grandpa hath read The Terror! Child, 'tis monstrous well done, with an horror that gathers each moment to the imminence of catsatrophic evil. No one can so well as Mr. Machen suggest dim re- gions of terror whose very existence is an affront to creation. This tale I conceive to be inferior to The Three Impostors, not only because of the excessive looseness of the author's later style, but because of the la- borious explanation at the end. One shou'd never state an horror when it can be suggested....
-As to pornography-no Child, I don't believe you enjoy it! You've
+   
+blo ods - p 314
 
 
-heard all the big boys praising it, and you think it's awfully grown-up and everything... but I don't believe you like it for yourself any more than I used to like the tobacco I so assiduously smoked for effect before I put on long trousers. There's nothing beautiful or artistick about it, any more than the idealisation of certain ultimate digestive processes would be; and its only value is extrinsick-as a necessity in the detail'd and realistick depiction of mankind in psychological fiction. I am un- dogmatick enough to affirm that it hath no interest in itself, and that its apparent interest amongst the young is wholly factitious, and deriv'd from that curiosity which false education and unwise reticence impart. When I was six or seven I was of course curious about the allusions which I did not understand in adult books, and about the prohibitions imposed by elders upon my conversation. Being of a scientifick and in- vestigative cast, I naturally followed up the mysteries step by step in encyclopedias and other books-for with my temper no one dared seri- ously restrict my reading. Ending with the medical books of my physi- cian-uncle, I knew everything there is to be known about the anatomy and physiology of reproduction in both sexes before I was eight years old; after which curiosity was of course impossible. The entire subject had become merely a tedious detail of animal biology, without interest for one whose tastes led him to faery gardens and golden cities glorified by exotick sunsets. Curiosity, the one impelling motive, had been satisfied in this field, and thenceforward drove me into other fields apart from mankind-the fields of chemistry, and the ultimate composition of matter; astronomy, and the utimate nature of the uni- verse; legendry, and the ultimate possibilities of the imagination. ... Whether or not this element, or "humanness" of any kind, has a true and intrinsick place in aestheticks, I am neither dogmatick nor interested enough to dispute seriously. It may, though personally I don't believe it. I must have told you long ago that I consider anything con- nected with man as sadly cramped and wanting in universality. . . . I think anything based on low instinct necessarily tawdry, local and limited to a vast degree. Freedom-the lofty freedom that puts a great imagina- tion outside mankind, outside the world, outside the universe-that I take to be the true godlike inspiration. Man is a brood of detestable vermin-a curse upon this planet, or at least a trivial incident of no ultimate significance. I respect only such minds as ignore or minimise him-such minds as that of the early Dunsany, who dreampt of Pegana's gods and of the unsubstantial visions of their sleep, which are the worlds.
+     
 
-
-Of course I may be wrong.. probably I am... but nothing in the cosmos is of the least importance, so I am not in the least concern'd whether I be right or wrong. I know what interests and pleases me, and what wearies and bores me. That criterion is sufficient for me. Keep your Thomas a Kempis, and I will take my Machen!... I... writ a piece in the manner of Dean Swift wherein the true grossness of the subject might appear, and the true vileness of immorality might vividly be display'd. If the rough draught be yet in my files I will here copy it for you I writ it some three years gone, and with a carelessness which must excuse its many asperities of style.-Yes-here it is:
-THE PATHETICK HISTORY OF SIR WILFUL WILDRAKE: By L. Theobald, Jun.
-Dedicated to the Rt. Hon. Reinhardt Kleiner, Gent. In elder Days, when ruttish Rips Were always pardon'd for their Slips; When CHARLES (as if to set the Pace) With Doxies swell'd our British Race, There liv'd a Rake of antient Name Whose Sires had known a martial Fame; But who, indiff'rent to the Sword, Fought softer Fights, and gayly whor'd. This Brat, of rampant Squire begot, Was sure design'd for Lecher's Lot: At Birth he had a roving Eye That winkt at wenches passing by, And ere he cou'd in Speech converse He got a Bastard on his Nurse.
-When ten the Boy had known with Pride Each Trollop of the Countryside, And pass'd so ably did he whore 'em, The old Jus Trium Liberorum! His Father, liking not to fee So swift a Growth of Peasantry, (Or yet a Rival quite so bold as he) Ere long the little Satyr sent To travel on the Continent; But many a Tale his Tutor told
-
-
-
-That prov'd the Stripling still more bold. He charm'd the easie Gallick Jades, And Bitches of Italia's Shades- God help us all if Years ahead
-Our Sons must fight the Troops he bred! (Myself, I think it downright Treason To wench abroad in any Season.)
-But in due Time young WILDRAKE came Back to our Isle to vaunt his Fame, And gain the Prize our King design'd For Merit of a gallant Kind.
-Behold him now at ev'ry Ball
-That frets the Peace of Windsor Hall; A Maccaronie of Renown
-With ev'ry Baggage of the Town; Bold with the Trulls, and quick to boast Of Vict'ries o'er each reigning Toast, Nor slow to hint he hath been rash With Lady Blank, or Countess Dash! One idle Day a Nymph he knew Prov'd pleasing to the Royal View, Whereat our crafty riggish Imp To serve his Fortune turn'd a Pimp: The Fray was won the Maiden blighted- And WILL, to pay his Virtue, knighted. (I need but add, the Drab was made A Duchess, grand in red Brocade.) Whene'er some pious Fool wou'd snivel That such damn'd Raking pleas'd the Devil, Our love-lockt Goat wou'd wink in Scorn And vow that he for this was born; For sure, the only Joy he knew Was of the Cyprian and the Stew, Whilst he wou'd rather far be dead Than out of some loose Mopsy's Bed. Of Husbands WILL was much in Awe, And smil'd the more, the less he saw; But Cupid oft will craft provide,
-blo ods
-
-
-So WILDRAKE early learn'd to hide. Now all went well, till one sad Day WILL'S Nose beam'd out with redder Ray, And powder's Leeches cry'd that sure He must depart to take the Cure.
-Not once but often did they force The rake-hell Blade to change his Course, Yet spyte of all the poor Wretch grows Pain'd pox'd, and putrid with his Woes. The years as well their Tribute claim, They seam his Face and bend his Frame, Till ere his Mind his State can see, He finds no Joy in Venerie.
-The Ladies flee as he draws near, And ev'ry Strumpet costs him dear, And what is worse, each bawdy Fling, No spark of Pleasure now can bring. Bred up to live on Lust alone, A Courtier by Priapus' Throne, He sees ahead a weary Waste Whose Bliss he never learn'd to taste. "Alas!" he whines, "had I but thought "Of what vast Ills by Love are wrought! "Had I but train'd my mind to glimpse "Some Goal above my Whores and Pimps! "Fifty and feeble, I must crave "And ogle vainly to my Grave, "Whilst even then (if Crones err not) "My itching Ghost will haunt the Spot!" But one last Joy our WILDRAKE learns, The while in pox'd old Age he burns; For tho' the Flame of Love be low, In Godliness new Beauties glow. The Rake, his genial Ardour spent, Turns pious, proud, and penitent; Dons sober grey; trys Church each Week To doze, or hear the Parson speak; Too old to whore, the Rip grows chaste,
-
-
-
-And damns the Bliss he once embrac'd. Resolv'd to wed, he seeks a Maid Of Age and Chancres unafraid; An ugly Chit, tho' young and sound, And bred on her ancestral Ground; Nor (save for Errours with a Groom) Devoid of Dian's virgin Bloom. With this sweet Nymph the Rake essays In rustick Peace to end his Days; Trades Bawdry for a Patriot's Fire, And turns a stolid country Squire. Three infant Forms the Household bless, Entrancing in their Loveliness;
-An idiot Girl, a weakling Boy,
-And one small Saint, his Mother's Joy, Whose Groom-like looks his lover's Sire annoy. So ends poor WILL, whom Parents praise For prudish Tongue and virtuous Ways; First to reprove a lick'rish Air,
-And first to stone with erring Fair. "Tis he that rails with righteous Zest At Modern Nymphs in Style undrest'd With shrinking Petticoat and naked Breast. His Merits all the Country fill,
-And Heirs adore him for his Will;
-No one (aloud) can think with Ease That Death so good a Man will seize. Nagg'd, cuckolded by doltish Wife, The Hypocrite concludes his Life; Once hot for Cupid's Pleasures only He pines dull, rotten, lewd, and lonely!
-Yr. obt: ancestor, H. P.
 
 
 
