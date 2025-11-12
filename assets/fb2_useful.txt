@@ -59,6 +59,7 @@ ancient ancestor - дряхлый предок
 ë - eng
 ā Ā ("A with macron")
 Ī, ī - I with macron
+Í, í (i-acute)
 é
 ö
 
