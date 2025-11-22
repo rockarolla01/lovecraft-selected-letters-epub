@@ -52,6 +52,8 @@ NOTES:
 blo ods - p 314
 song - p 332
 
+Lo - hello ?
+
 ancient ancestor - дряхлый предок
 
 — long dash - Alt + 0151

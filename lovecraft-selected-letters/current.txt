@@ -1488,22 +1488,6 @@
   </section>
   <section>
    <title>
-    <p></p>
-   </title>
-   <p>date</p>
-   <p></p>
-   <p></p>
-   <empty-line/>
-   <p>My dear:—</p>
-   <empty-line/>
-   <p>a</p>
-   <p></p>
-   <empty-line/>
-   <p>I remain</p>
-   <p></p>
-  </section>
-  <section>
-   <title>
     <p>94. TO REINHARDT KLEINER</p>
    </title>
    <p>598 Angell</p>
