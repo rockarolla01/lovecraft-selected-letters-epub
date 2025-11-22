@@ -48,6 +48,22 @@
    <empty-line/>
 
 
+  <section>
+   <title>
+    <p>Illustrations</p>
+   </title>
+  </section>
+  
+  <section>
+   <title>
+    <p>Illustrations</p>
+   </title>
+   <image l:href="#letter591.jpg"/>
+   <p>Specimen pages of Lovecraft letters</p>
+   <empty-line/>
+   <image l:href="#letter592.jpg"/>
+  </section>
+
 NOTES:
 blo ods - p 314
 song - p 332
@@ -85,6 +101,9 @@ Pics:
 <image />
 <p>optional caption</p>
 </empty-line>
+
+   <image l:href="#H._P._Lovecraft_Portrait_June_1934.png"/>
+   <p><emphasis>H. P. Lovecraft</emphasis></p>
 
 ----
 
