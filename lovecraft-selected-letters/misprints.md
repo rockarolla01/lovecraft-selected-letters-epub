@@ -1,0 +1,16 @@
+- 3:
+  - over pat **granduer** -> grandeur
+  - TODO: reread 3, snippet with coffin's corner
+- 4:
+  - H. P. Lovecraft, *a comma after the signature* -> . (might not be a mispring, just bad scan)
+- 9:
+  - some **artifically** thinking radical -> artificially
+- 12:
+  - and has an **entreé** to the best magazines -> entrée
+  - and find dying animal to be a snowy-white, **ape-lie**, thing -> ape-like
+- 16:
+  - may not all mankind be a mistake—an abnormal growth—a disease **is** the system of Nature -> in
+  - How arrogant of **use**, creatures of the moment -> us
+  
+  
+- *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
