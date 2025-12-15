@@ -1,3 +1,5 @@
+errata list ?
+
 - 3:
   - over pat **granduer** -> grandeur
   - TODO: reread 3, snippet with coffin's corner
@@ -11,6 +13,10 @@
 - 16:
   - may not all mankind be a mistake—an abnormal growth—a disease **is** the system of Nature -> in
   - How arrogant of **use**, creatures of the moment -> us
+- 19:
+  - My taste in the drama was vastly improved in **1887** -> 1897
+- 21:
+  - can never **by** predicted -> be
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
