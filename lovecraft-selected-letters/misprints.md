@@ -20,3 +20,5 @@
 Not fixed:
 - 18
   - milenniums
+19:
+  - physican
