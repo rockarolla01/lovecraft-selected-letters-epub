@@ -14,3 +14,9 @@
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
+
+
+
+Not fixed:
+- 18
+  - milenniums
