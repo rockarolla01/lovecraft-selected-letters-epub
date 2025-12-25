@@ -17,7 +17,8 @@ errata list ?
   - My taste in the drama was vastly improved in **1887** -> 1897
 - 21:
   - can never **by** predicted -> be
-  
+- 30:
+  - **Liddel** and Scott's Greek Lexicon -> Liddell
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
 
@@ -28,3 +29,7 @@ Not fixed:
   - milenniums
 19:
   - physican
+- 29:
+  - loath to consign one of my **condition** -> conditions
+  - millenium -> millennium
+  - What **has** thou wrought -> hast
