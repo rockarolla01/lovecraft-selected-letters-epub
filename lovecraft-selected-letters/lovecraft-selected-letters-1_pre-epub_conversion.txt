@@ -891,55 +891,55 @@
     <p><i>A Mississippi Autumn</i> (versified from prose by Mrs. Renshaw)—<i>Ole Miss.,</i> Dec.</p>
    <empty-line/>
    <subtitle>1916</subtitle>
-    <p><i>A Rural Summer Eve—Trail</i>, January.</p>
-    <p><i>On Receiving a Picture of Swans—Conservative</i>, January.</p>
-    <p><i>An American to Mother England—Poesy</i>, January.</p>
-    <p><i>The Bookstall—United Official Quarterly</i>, January.</p>
-    <p><i>The Teuton's Battle-Song—United, Amateur</i>, February.</p>
-    <p><i>To the Late J. H. Fowler, Esq.—Scot.</i>, March.</p>
-    <p><i>Temperance Song—Dixie Booster</i>, Spring.</p>
-    <p><i>The Power of Wine—Tryout</i>, April.</p>
-    <p><i>R. Kleiner, Laureatus, in Heliconem—Conservative</i>, April.</p>
-    <p><i>Content—United Amateur</i>, June.</p>
-    <p><i>The Beauties of Peace—Prov. News</i>, June 27.</p>
-    <p><i>Respite—Conservative</i>, October.</p>
-    <p><i>The Rose of England—Scot</i>, October.</p>
-    <p><i>Brumalia—Tryout</i>, December.</p>
-    <p>    By Lewis Theoball, Jun.</p>
-    <p><i>The Bride of the Sea—Providence Amateur</i>, February.</p>
-    <p><i>Ye Ballade of Patrick von Flynn—Conservative</i>, April.</p>
-    <p><i>Inspiration—Conservative</i>, October.</p>
-    <p><i>Brotherhood—Tryout</i>, December.</p>
+      <p><i>A Rural Summer Eve—Trail</i>, January.</p>
+      <p><i>On Receiving a Picture of Swans—Conservative</i>, January.</p>
+      <p><i>An American to Mother England—Poesy</i>, January.</p>
+      <p><i>The Bookstall—United Official Quarterly</i>, January.</p>
+      <p><i>The Teuton's Battle-Song—United, Amateur</i>, February.</p>
+      <p><i>To the Late J. H. Fowler, Esq.—Scot.</i>, March.</p>
+      <p><i>Temperance Song—Dixie Booster</i>, Spring.</p>
+      <p><i>The Power of Wine—Tryout</i>, April.</p>
+      <p><i>R. Kleiner, Laureatus, in Heliconem—Conservative</i>, April.</p>
+      <p><i>Content—United Amateur</i>, June.</p>
+      <p><i>The Beauties of Peace—Prov. News</i>, June 27.</p>
+      <p><i>Respite—Conservative</i>, October.</p>
+      <p><i>The Rose of England—Scot</i>, October.</p>
+      <p><i>Brumalia—Tryout</i>, December.</p>
+      <p>    By Lewis Theoball, Jun.</p>
+      <p><i>The Bride of the Sea—Providence Amateur</i>, February.</p>
+      <p><i>Ye Ballade of Patrick von Flynn—Conservative</i>, April.</p>
+      <p><i>Inspiration—Conservative</i>, October.</p>
+      <p><i>Brotherhood—Tryout</i>, December.</p>
    <empty-line/>
    <subtitle>Anonymously Published</subtitle>
     <p><i>To Charlie of the Comics—Providence Amateur</i>, February.</p>
    <empty-line/>
    <subtitle>1917</subtitle>
-    <p><i>Elegy on Phillips Gamwell, Esq.—Prov. News</i>, Jan. 5.</p>
-    <p><i>On Genl. Robert Edward Lee-Coyote</i>, January.</p>
-    <p><i>Futurist Art—Conservative</i>, January.</p>
-    <p><i>Fact and Fancy—Tryout</i>, February.</p>
-    <p><i>On Receiving a Picture of the Marshes at Ipswich—Merry Minutes</i>, March.</p>
-    <p><i>Percival Lowell—Excelsior</i>, March.</p>
-    <p><i>To A. F. Lockhart—Tryout</i>, March.</p>
-    <p><i>Britannia Victura—Inspiration</i>, April.</p>
-    <p><i>Iterum Conjunctae—Tryout</i>, May.</p>
-    <p><i>To Templeton and Mount Monadnock—Vagrant</i>, June.</p>
-    <p><i>Prologue</i> (to Mr. Hoag's poem)<i>—Tryout</i>, July.</p>
-    <p><i>Ode for July 4, 1917—United Amateur</i>, July.</p>
-    <p><i>On the Death of a Rhyming Critic—Toledo Amateur</i>, July.</p>
-    <p><i>The Smile—Little Budget</i>, September.</p>
-    <p><i>Autumn—Tryout</i>, November.</p>
-    <p><i>To Greece—Vagrant</i>, November.</p>
-    <p><i>An American to the British Flag—Little Budget</i>, December.</p>
-    <p><i>25th Anniv. Evening News—Tryout</i>, December.</p>
+      <p><i>Elegy on Phillips Gamwell, Esq.—Prov. News</i>, Jan. 5.</p>
+      <p><i>On Genl. Robert Edward Lee-Coyote</i>, January.</p>
+      <p><i>Futurist Art—Conservative</i>, January.</p>
+      <p><i>Fact and Fancy—Tryout</i>, February.</p>
+      <p><i>On Receiving a Picture of the Marshes at Ipswich—Merry Minutes</i>, March.</p>
+      <p><i>Percival Lowell—Excelsior</i>, March.</p>
+      <p><i>To A. F. Lockhart—Tryout</i>, March.</p>
+      <p><i>Britannia Victura—Inspiration</i>, April.</p>
+      <p><i>Iterum Conjunctae—Tryout</i>, May.</p>
+      <p><i>To Templeton and Mount Monadnock—Vagrant</i>, June.</p>
+      <p><i>Prologue</i> (to Mr. Hoag's poem)<i>—Tryout</i>, July.</p>
+      <p><i>Ode for July 4, 1917—United Amateur</i>, July.</p>
+      <p><i>On the Death of a Rhyming Critic—Toledo Amateur</i>, July.</p>
+      <p><i>The Smile—Little Budget</i>, September.</p>
+      <p><i>Autumn—Tryout</i>, November.</p>
+      <p><i>To Greece—Vagrant</i>, November.</p>
+      <p><i>An American to the British Flag—Little Budget</i>, December.</p>
+      <p><i>25th Anniv. Evening News—Tryout</i>, December.</p>
    <empty-line/>
    <subtitle>by Lewis Theobald, Jun</subtitle>
-    <p><i>The Rutted Road—Tryout</i>, January.</p>
-    <p><i>The Nymph's Reply—Tryout</i>, February.</p>
-    <p><i>Pacifist War Song—Tryout</i>, March.</p>
-    <p><i>The Poet of Passion—Tryout</i>, June.</p>
-    <p><i>Sunset—Tryout</i>, December.</p>
+      <p><i>The Rutted Road—Tryout</i>, January.</p>
+      <p><i>The Nymph's Reply—Tryout</i>, February.</p>
+      <p><i>Pacifist War Song—Tryout</i>, March.</p>
+      <p><i>The Poet of Passion—Tryout</i>, June.</p>
+      <p><i>Sunset—Tryout</i>, December.</p>
    <empty-line/>
    <subtitle>ascribed to the traitor John T. Dunn</subtitle>
     <p><i>On Graduation from R. I. Hospital School of Nurses—Tryout</i>, February.</p>
@@ -949,15 +949,15 @@
     <p><i>To the Nurses of The Red Cross</i>—unpublished.</p>
    <empty-line/>
    <subtitle>1918</subtitle>
-    <p><i>The Volunteer—Prov. News</i>, Feby. 1.</p>
-    <p><i>A Winter Wish—Tryout</i>, February.</p>
-    <p><i>To Jonathan Hoag, Esq.—Eurus</i>, February.</p>
-    <p><i>April—Tryout</i>, March.</p>
-    <p><i>Ver Rusticum—Vagrant</i>, to appear soon.</p>
-    <p><i>A Garden—Vagrant</i>, to appear soon.</p>
-    <p><i>Nemesis—Vagrant</i>—to appear soon.</p>
-    <p><i>The Poe-et's Nightmare—Vagrant</i>, to appear soon (written 1916).</p>
-    <p><i>Ad Britannas, 1918—Little Budget</i>, to appear soon.</p>
+      <p><i>The Volunteer—Prov. News</i>, Feby. 1.</p>
+      <p><i>A Winter Wish—Tryout</i>, February.</p>
+      <p><i>To Jonathan Hoag, Esq.—Eurus</i>, February.</p>
+      <p><i>April—Tryout</i>, March.</p>
+      <p><i>Ver Rusticum—Vagrant</i>, to appear soon.</p>
+      <p><i>A Garden—Vagrant</i>, to appear soon.</p>
+      <p><i>Nemesis—Vagrant</i>—to appear soon.</p>
+      <p><i>The Poe-et's Nightmare—Vagrant</i>, to appear soon (written 1916).</p>
+      <p><i>Ad Britannas, 1918—Little Budget</i>, to appear soon.</p>
    <empty-line/>
    <subtitle>By Ward Phillips</subtitle>
     <p><i>Astrophobas—United Amateur</i>, January.</p>

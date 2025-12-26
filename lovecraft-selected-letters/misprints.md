@@ -19,6 +19,17 @@ errata list ?
   - can never **by** predicted -> be
 - 30:
   - **Liddel** and Scott's Greek Lexicon -> Liddell
+- 33:
+  - Brumalia—Tryout, December. By Lewis **Theoball**, Jun. -> Theobald
+  - **Astrophobas**—United Amateur -> Astrophobos
+  - By Ames Dorrance **Rersley** -> Rowley
+- 34:
+  - to be **combatent** -> combated
+  - No matter **now** white a lie may be -> how
+  
+  
+  
+  
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
 
@@ -33,3 +44,6 @@ Not fixed:
   - loath to consign one of my **condition** -> conditions
   - millenium -> millennium
   - What **has** thou wrought -> hast
+- 32:
+  - So here I **set** scribbling -> sit?
+  
