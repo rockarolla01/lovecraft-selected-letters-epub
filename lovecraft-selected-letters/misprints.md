@@ -26,8 +26,11 @@ errata list ?
 - 34:
   - to be **combatent** -> combated
   - No matter **now** white a lie may be -> how
-  
-  
+- 39:
+  - I do not feel very wicked or abnormal when I **saw** that I would give my life -> say
+- 40:
+  - I was forced to **relinguish** -> relinquish
+  - partically -> partially (but might be *practically*)
   
   
   
@@ -46,4 +49,10 @@ Not fixed:
   - What **has** thou wrought -> hast
 - 32:
   - So here I **set** scribbling -> sit?
-  
+- 36:
+  - L. **Theobold** - seems like Lovecraft used it occasionally along with Theobald
+- 37:
+  - Ludovius Theobaldus **Secundas** -> Secundus?
+- 40:
+  - Latinty -> Latinity
+
