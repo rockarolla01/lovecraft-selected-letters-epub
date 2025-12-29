@@ -55,4 +55,6 @@ Not fixed:
   - Ludovius Theobaldus **Secundas** -> Secundus?
 - 40:
   - Latinty -> Latinity
+- 45:
+  - I beg **to** honour to subscribe myself as your -> the?
 
