@@ -39,6 +39,8 @@ errata list ?
 
 
 Not fixed:
+- 3:
+  - Castillian - > Castilian
 - 18
   - milenniums
 19:
