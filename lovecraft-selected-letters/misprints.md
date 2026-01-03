@@ -31,7 +31,12 @@ errata list ?
 - 40:
   - I was forced to **relinguish** -> relinquish
   - partically -> partially (but might be *practically*)
-  
+- 56:
+  - his **celebreated** quill -> celebrated
+- 59:
+  - Then **you** friend from Paris noticed -> your
+  - Vancluse -> Vaucluse
+  - curcifix -> crucifix
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
