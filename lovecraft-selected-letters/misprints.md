@@ -37,6 +37,18 @@ errata list ?
   - Then **you** friend from Paris noticed -> your
   - Vancluse -> Vaucluse
   - curcifix -> crucifix
+- 60:
+  - became **know** to me through the boys' book -> known
+- 61:
+  - **renumerative** -> remunerative
+- 66:
+  - giddy exhilaration in looking **beyoud** the known world -> beyond
+- 67:
+  - gradual unfolding **or** reality from ideality -> of
+  - **Dissillusionment's** only pang -> disillusionment's
+  - if I was annoyed, **It** was only -> it
+  
+  
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
@@ -64,4 +76,10 @@ Not fixed:
   - Latinty -> Latinity
 - 45:
   - I beg **to** honour to subscribe myself as your -> the?
-
+- 62:
+  - The house **next us** caught fire -> next to us
+- 66:
+  - R. St. **Joh** - John?
+  - about an eighth of a mile south **on** Angell Street - of
+  - avernus -> Avernus
+  
