@@ -47,6 +47,24 @@ errata list ?
   - gradual unfolding **or** reality from ideality -> of
   - **Dissillusionment's** only pang -> disillusionment's
   - if I was annoyed, **It** was only -> it
+- 70:
+  - Pope, was tiny -> Pope was tiny
+  - Nyarlathtep -> Nyarlathotep
+  - phrase -> phrase
+  - psyeudonym -> pseudonym
+- 71:
+  - **589** Angell St. -> 598
+- 72:
+  - Moom-Bog -> Moon-Bog
+- 73:
+  - Such, **is** brief, were the bases -> in
+- 74:
+  - renumeration -> remuneration
+- 75:
+  - when **you'were** pious -> you were
+  - If an act **correspond** with our wish -> corresponds
+- 77:
+  - for his own province -> for his own province.
   
   
   
@@ -82,4 +100,12 @@ Not fixed:
   - R. St. **Joh** - John?
   - about an eighth of a mile south **on** Angell Street - of
   - avernus -> Avernus
+- 67:
+  - Africannus -> Africanus
+
+
+
+TO CHECK:
+- 79:
+  and had Theobaldian proofs and Mss. all around.
   
