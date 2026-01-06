@@ -66,6 +66,10 @@ errata list ?
 - 77:
   - for his own province -> for his own province.
   
+- 81:
+  - concertrate -> concentrate
+- 82:
+  - scintallant - scintillant
   
   
   
@@ -102,7 +106,10 @@ Not fixed:
   - avernus -> Avernus
 - 67:
   - Africannus -> Africanus
-
+- 82:
+  - Portugese -> Portuguese
+- 83:
+  - Portugese -> Portuguese
 
 
 TO CHECK:
