@@ -114,7 +114,9 @@ Pics:
 
 Meroë
 ö
-
+v̇
+&#729; - standalone above dot
+&#775; - dot above
 
 How to proofread:
 - Check original for </emphasis>

@@ -70,11 +70,19 @@ errata list ?
   - concertrate -> concentrate
 - 82:
   - scintallant - scintillant
-  
+- 94:
+  - the actual sensation of the presence of the **hideout** unknown -> hideous 
+- 97:
+  - Rue d' Auseil -> Rue d'Auseil
+- 99:
+  - Wesnesday -> Wednesday
+
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
-
+also: throughout the whole book:
+- a. m. -> a.m.
+- p. m. -> p.m.
 
 
 Not fixed:
@@ -110,7 +118,8 @@ Not fixed:
   - Portugese -> Portuguese
 - 83:
   - Portugese -> Portuguese
-
+- 95:
+  - When winds of myrrh from **Tempë's Cake** -> Tempe's Lake ?
 
 TO CHECK:
 - 79:
