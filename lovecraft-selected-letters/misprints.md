@@ -86,8 +86,12 @@ errata list ?
   - **Arernian** caves -> Avernian
   - N. P. University -> N. Y. University
   - N. Y. N. H. S. H. ->  N. Y. N. H. & H.
-  
-  
+- 105:
+  - orthopeic - orthoepic  
+  - for in **soorth** -> for in sooth
+  - Gene is James **O'Neills's** son -> O'Neill's
+  - protrayal -> portrayal
+  - Dave **wante** to dine -> wanted
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
 also: throughout the whole book:
@@ -130,6 +134,9 @@ Not fixed:
   - Portugese -> Portuguese
 - 95:
   - When winds of myrrh from **Tempë's Cake** -> Tempe's Lake ?
+- 105:
+  - Shakespearian -> Shakespearean ?
+
 
 TO CHECK:
 - 79:
