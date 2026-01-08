@@ -76,7 +76,17 @@ errata list ?
   - Rue d' Auseil -> Rue d'Auseil
 - 99:
   - Wesnesday -> Wednesday
-
+- 102:
+  - montonous -> monotonous
+  - we dined **twiced** -> twice
+- 103:
+  - magnificant -> magnificent
+  - A kind word is balm to him, and a cruel **work** crushes him wholly -> word
+  - except that **it's** trolley was -> its
+  - **Arernian** caves -> Avernian
+  - N. P. University -> N. Y. University
+  - N. Y. N. H. S. H. ->  N. Y. N. H. & H.
+  
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
