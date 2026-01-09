@@ -92,6 +92,16 @@ errata list ?
   - Gene is James **O'Neills's** son -> O'Neill's
   - protrayal -> portrayal
   - Dave **wante** to dine -> wanted
+- 107:
+  - About **helf** way down town -> half
+  - I had no sunshade of **me** own -> my
+  - **begining** with -> beginning
+- 108:
+  I bought some *some collars* -> I bought *some collars*
+  
+
+
+
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
 also: throughout the whole book:
@@ -136,6 +146,8 @@ Not fixed:
   - When winds of myrrh from **Tempë's Cake** -> Tempe's Lake ?
 - 105:
   - Shakespearian -> Shakespearean ?
+- 180:
+  - ecstacy -> ecstasy
 
 
 TO CHECK:
