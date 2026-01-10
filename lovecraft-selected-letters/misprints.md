@@ -98,7 +98,20 @@ errata list ?
   - **begining** with -> beginning
 - 108:
   I bought some *some collars* -> I bought *some collars*
-  
+- 113:
+  - Around the **oil pile** is a hoary churchyard -> old pile
+  - vengeance for his **descrated** tomb -> desecrated
+- 116:
+  - Beirce -> Bierce
+  - let **my** pray for more leniency -> me
+  - either to Loveman **of** Galpin -> or
+- 117:
+  - he age of Cromwell's treason, the **area** of the glorious Restoration -> aera
+
+
+
+
+
 
 
 
@@ -144,10 +157,20 @@ Not fixed:
   - Portugese -> Portuguese
 - 95:
   - When winds of myrrh from **Tempë's Cake** -> Tempe's Lake ?
+- 103:
+  - HIHITA Б А Д IEB
 - 105:
   - Shakespearian -> Shakespearean ?
 - 180:
   - ecstacy -> ecstasy
+- 113:
+  - epitaphs in the Dutch language—beginning with the characteristic **"Hier lygen"**
+- 117:
+  - historicall
+  - phantasticall
+  - Nurenburg -> Nurenberg
+
+
 
 
 TO CHECK:
