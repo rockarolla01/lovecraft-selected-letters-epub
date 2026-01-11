@@ -126,7 +126,11 @@ errata list ?
   - dissillusion -> disillusion
 - 127:
   - Still—it is better **then** the almshouse -> than
-  
+  - in a hoarse **rattleing** voice -> rattling
+  - halted by a curious **gutteral** impediment -> guttural
+129:
+  - I **neeed** the money badly -> need
+  - ROMAN **prepraetor** of Britannia Secunda -> propraetor
 
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
@@ -184,6 +188,11 @@ Not fixed:
   - Nurenburg -> Nurenberg
 - 119:
   everyman -> every man?
+- 122:
+  - θεοβάλδος -> Θεοβάλδος
+- 128:
+  - θεοβάλδος -> Θεοβάλδος
+
 
 
 
