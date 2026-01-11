@@ -107,13 +107,26 @@ errata list ?
   - either to Loveman **of** Galpin -> or
 - 117:
   - he age of Cromwell's treason, the **area** of the glorious Restoration -> aera
-
-
-
-
-
-
-
+- 119:
+  - **resposeful** art and music -> reposeful
+  - **If** is for us to safeguard and preserve -> It
+  - **taken** them away and we have nothing -> take
+  - this **rotton** age -> rotten
+  - **primoridal** nothingness -> primordial
+- 122:
+  - homiletick **associatins** -> associations
+  - **Hanghton** rhinoceros -> Haughton
+- 123:
+  - **comtemporary** psychology -> contemporary
+  - What clammy blossoms, **blanch's** & cavern-grown -> blanch'd
+  - a **Bardon** instrument with 3″ object-glass -> Bardou
+  - all of **Hoffman** is still ahead of me -> Hoffmann
+- 126:
+  - "Gorgeous be they brother -> \[add a closing quote\]
+  - dissillusion -> disillusion
+- 127:
+  - Still—it is better **then** the almshouse -> than
+  
 
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
@@ -169,7 +182,8 @@ Not fixed:
   - historicall
   - phantasticall
   - Nurenburg -> Nurenberg
-
+- 119:
+  everyman -> every man?
 
 
 
