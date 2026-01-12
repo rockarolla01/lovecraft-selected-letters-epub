@@ -128,10 +128,19 @@ errata list ?
   - Still—it is better **then** the almshouse -> than
   - in a hoarse **rattleing** voice -> rattling
   - halted by a curious **gutteral** impediment -> guttural
-129:
+- 129:
   - I **neeed** the money badly -> need
   - ROMAN **prepraetor** of Britannia Secunda -> propraetor
-
+- 135:
+  - **sumputous** carvings -> sumptuous
+  - this part being **situate** on the hill -> situated
+  - realized **haw** sadly I overdid -> how
+  - staircases of **unhewnstone** -> unhewn stone
+  
+  
+  
+  
+  
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
 also: throughout the whole book:
@@ -192,7 +201,10 @@ Not fixed:
   - θεοβάλδος -> Θεοβάλδος
 - 128:
   - θεοβάλδος -> Θεοβάλδος
-
+- 132:
+  - θεοβάλδος -> Θεοβάλδος
+- 135:
+  - Aratex - ???
 
 
 
