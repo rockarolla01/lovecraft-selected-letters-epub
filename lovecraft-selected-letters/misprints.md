@@ -136,8 +136,9 @@ errata list ?
   - this part being **situate** on the hill -> situated
   - realized **haw** sadly I overdid -> how
   - staircases of **unhewnstone** -> unhewn stone
-  
-  
+- 138:
+  - in **Rupell** Street, Covent-Garden -> Russell
+  - return'd to 598 to sink back **into on** Hibernation of Colonial Dream -> into
   
   
   
@@ -205,8 +206,12 @@ Not fixed:
   - θεοβάλδος -> Θεοβάλδος
 - 135:
   - Aratex - ???
-
-
+- 138:
+  - dream for a **boarish** Publick -> boorish?
+  - climacticall
+- 140:
+  - θεοβάλδος -> Θεοβάλδος
+  
 
 TO CHECK:
 - 79:
