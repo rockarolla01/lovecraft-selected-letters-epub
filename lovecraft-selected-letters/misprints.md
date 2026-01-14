@@ -139,8 +139,16 @@ errata list ?
 - 138:
   - in **Rupell** Street, Covent-Garden -> Russell
   - return'd to 598 to sink back **into on** Hibernation of Colonial Dream -> into
-  
-  
+- 142:
+  - **Moffat**-Ladd house -> Moffatt
+  - **Gardener**-Wentworth house -> Gardner
+  - **graden** of Phyllion -> garden
+  - lavendar -> lavender
+  - thread of lucent **selmite** -> selenite
+- 143:
+  - Safety reaching our goal -> Safely
+- 144:
+  the **assult** on Durfee Hill -> assault
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
@@ -205,13 +213,18 @@ Not fixed:
 - 132:
   - θεοβάλδος -> Θεοβάλδος
 - 135:
-  - Aratex - ???
+  - Aratex - ???, probably Arctic?
 - 138:
   - dream for a **boarish** Publick -> boorish?
   - climacticall
 - 140:
   - θεοβάλδος -> Θεοβάλδος
-  
+- 143:
+  - I purchas'd a costly **sett** of pictures -> probably an archaic form of **set**
+  - the plots we **discust** last fall - archaic form, probably made up
+- 144:
+  - any unusual **dulness** - archaic form
+
 
 TO CHECK:
 - 79:
