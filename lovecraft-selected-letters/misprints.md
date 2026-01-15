@@ -152,6 +152,13 @@ errata list ?
 - 146:
   - Dial, **Brown, Rhythm** -> Broom, Rhythm
   - I deem it more beatiful -> beautiful
+- 149:
+  - resurrected in **amatuer** print -> amateur
+  - **arbitary** network of illusions -> arbitrary
+  - **Nentaconhant** Hill -> Neutaconkanut
+  - From **Nentaconhant** we rambled -> Neutaconkanut
+  - lordly **Nentaconhant** -> Neutaconkanut
+  - to violet AEther fade -> Æther
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
@@ -233,7 +240,6 @@ Not fixed:
 - 148:
   - I am grateful, as before, **of** the charity -> to
   - necrophily
-  
 
 
 TO CHECK:
