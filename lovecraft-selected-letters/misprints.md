@@ -149,6 +149,9 @@ errata list ?
   - Safety reaching our goal -> Safely
 - 144:
   the **assult** on Durfee Hill -> assault
+- 146:
+  - Dial, **Brown, Rhythm** -> Broom, Rhythm
+  - I deem it more beatiful -> beautiful
   
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
@@ -224,6 +227,13 @@ Not fixed:
   - the plots we **discust** last fall - archaic form, probably made up
 - 144:
   - any unusual **dulness** - archaic form
+- 146:
+  - **potassic** cyanide -> potassium
+  - it **jambles** the mind -> jumbles
+- 148:
+  - I am grateful, as before, **of** the charity -> to
+  - necrophily
+  
 
 
 TO CHECK:
