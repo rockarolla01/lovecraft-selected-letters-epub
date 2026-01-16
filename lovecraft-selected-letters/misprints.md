@@ -159,7 +159,18 @@ errata list ?
   - From **Nentaconhant** we rambled -> Neutaconkanut
   - lordly **Nentaconhant** -> Neutaconkanut
   - to violet AEther fade -> Æther
-  
+- 151:
+  - **On** thro' the fog we went -> on
+- 152:
+  - printing my name **of** a line of sickly texaco -> on
+- 153:
+  - the gold-**an**-blue scheme -> and
+  - wonderful **then** aught -> than
+  - walls of the **Colisseum** -> Coliseum - an archaic spelling of Colosseum
+  - **anabled** the modern world to share -> enabled
+- 154:
+  - we dispos'd of **Mortonious'** valise -> Mortonius - it's the only place where such spelling appears
+  - Bowan-Street -> Bowen-Street
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
 also: throughout the whole book:
@@ -242,7 +253,12 @@ Not fixed:
   - necrophily
 
 
+
+
+
+
 TO CHECK:
 - 79:
-  and had Theobaldian proofs and Mss. all around.
-  
+  - and had Theobaldian proofs and Mss. all around.
+- 154:
+  - Gaol-Lane
