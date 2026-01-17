@@ -182,6 +182,12 @@ errata list ?
   - Porstmouth N. H. -> Portsmouth
 - 159:
   - the **New York** which rears -> New-York
+- 160:
+  - **use** to complain -> used
+  - Une vie **celebrale** -> cerebrale - seems to be editor's error; https://www.hplhs.org/transcripts/Voluminous22.txt - here is correct
+  - dryads and **satrys** -> satyrs
+  - **Poematha** Minora -> Poemata Minora
+  - as symbols **as** gentility -> of
   
   
   
