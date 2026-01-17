@@ -171,6 +171,23 @@ errata list ?
 - 154:
   - we dispos'd of **Mortonious'** valise -> Mortonius - it's the only place where such spelling appears
   - Bowan-Street -> Bowen-Street
+- 156:
+  - and it **use** to be amusing -> used
+  - all **by** best friends -> my
+- 157:
+  - sending out **offshots** -> offshoots
+- 158:
+  - Carnavon -> Carnarvon
+  - In **nothern** Massachusetts -> northern
+  - Porstmouth N. H. -> Portsmouth
+- 159:
+  - the **New York** which rears -> New-York
+  
+  
+  
+  
+  
+  
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
 also: throughout the whole book:
@@ -187,7 +204,7 @@ Not fixed:
   - physican
 - 29:
   - loath to consign one of my **condition** -> conditions
-  - millenium -> millennium
+  - millenium -> seems to be a rare archaic form; usually **millennium**
   - What **has** thou wrought -> hast
 - 32:
   - So here I **set** scribbling -> sit?
@@ -251,8 +268,11 @@ Not fixed:
 - 148:
   - I am grateful, as before, **of** the charity -> to
   - necrophily
-
-
+- 156:
+  - Grandpa **gived** him - gave
+  - tiresome **varses** -> verses
+- 158:
+  - many **millenia** old -> seems to be a rare archaic form. Usually **millennia**.
 
 
 
