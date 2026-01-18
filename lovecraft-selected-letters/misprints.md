@@ -188,9 +188,22 @@ errata list ?
   - dryads and **satrys** -> satyrs
   - **Poematha** Minora -> Poemata Minora
   - as symbols **as** gentility -> of
-  
-  
-  
+- 161:
+  - **nocious** idea -> noctious
+  - **catsatrophic** evil -> catastrophic
+  - the **utimate** nature of the universe -> ultimate
+  - Pain'd pox'd -> Pain'd, pox'd,
+  - **trys** Church each Week -> tries
+  - in Style **undrest'd** -> undress'd
+- 163:
+  - find the real **exist** -> exit
+  - tries to pass **of** these Munchausens -> off
+- 164:
+  - anticent necropolis -> antient
+- 165:
+   - when **beatuy** had any place -> beauty
+  - if I **every** was young -> ever
+  - **multitudious** colour -> multitudinous
   
   
   
@@ -279,7 +292,8 @@ Not fixed:
   - tiresome **varses** -> verses
 - 158:
   - many **millenia** old -> seems to be a rare archaic form. Usually **millennia**.
-
+- 161:
+  - dreampt -> might be a rare archaic variant of *dreamt*
 
 
 
