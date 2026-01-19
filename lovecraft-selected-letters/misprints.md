@@ -204,6 +204,13 @@ errata list ?
    - when **beatuy** had any place -> beauty
   - if I **every** was young -> ever
   - **multitudious** colour -> multitudinous
+- 166:
+  - penumonia -> pneumonia
+- 167:
+  - archous -> archons
+- 168:
+  - sheer **eunni** grow too much -> ennui
+  
   
   
   
@@ -294,7 +301,10 @@ Not fixed:
   - many **millenia** old -> seems to be a rare archaic form. Usually **millennia**.
 - 161:
   - dreampt -> might be a rare archaic variant of *dreamt*
-
+- 169:
+  - lawst farewell -> last?
+- 170:
+  - MDCCCCXXIV -> MDCCXXIV? MCMXXIV?
 
 
 TO CHECK:
@@ -302,3 +312,4 @@ TO CHECK:
   - and had Theobaldian proofs and Mss. all around.
 - 154:
   - Gaol-Lane
+- 161: poem non-closed quotes
