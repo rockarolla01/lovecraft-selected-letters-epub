@@ -305,6 +305,8 @@ Not fixed:
   - lawst farewell -> last?
 - 170:
   - MDCCCCXXIV -> MDCCXXIV? MCMXXIV?
+- 172:
+  - the Old Gentleman - Gentleman 
 
 
 TO CHECK:
