@@ -210,8 +210,18 @@ errata list ?
   - archous -> archons
 - 168:
   - sheer **eunni** grow too much -> ennui
-  
-  
+- 172:
+  - Meanwhil the Old Genteleman - Gentleman
+- 174:
+  Well, **ta. ta**! -> ta-ta
+- 175:
+  - salesmen's meeting **Satuday** morning -> Saturday
+  - easier than **whosesalers** -> wholesalers
+  - **initimated** the likelihood -> intimated
+  - Obt. **Sert.** -> Servt.
+- 176:
+  - sight of a **magnificient** -> magnificent
+  - our protray'd host -> portray'd
   
   
   
@@ -305,8 +315,11 @@ Not fixed:
   - lawst farewell -> last?
 - 170:
   - MDCCCCXXIV -> MDCCXXIV? MCMXXIV?
-- 172:
-  - the Old Gentleman - Gentleman 
+- 175:
+  - epistolarly
+  - develope
+  - somthing
+  
 
 
 TO CHECK:
