@@ -221,9 +221,16 @@ errata list ?
   - Obt. **Sert.** -> Servt.
 - 176:
   - sight of a **magnificient** -> magnificent
-  - our protray'd host -> portray'd
-  
-  
+  - our **protray'd** host -> portray'd
+  - Yr. Most aff: **Nphew** and obt. Servt. -> Nephew - most likely a misprint since there are no other usages of such abbreviation in the book
+- 177:
+  - charge of **Lovemen** -> Loveman
+  - After **Sanuelus**' departure -> Samuelus
+  - picked up my **Herodutus** -> Herodotus
+  - **magnificient** colonial section
+  - **evenings's** trip to colonial -> evening's
+- 178:
+  - his lofty **abole** -> abode
   
 - *plus a couple I forgot to write down, but they're obvious misprints, i.e. words with wrong letters.*
 also: throughout the whole book:
@@ -328,3 +335,4 @@ TO CHECK:
 - 154:
   - Gaol-Lane
 - 161: poem non-closed quotes
+- 177: charge of Lovemen - re-read the letter; maybe there were many Lovemen?
