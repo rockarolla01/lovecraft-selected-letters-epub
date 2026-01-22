@@ -1,0 +1,426 @@
+/*title page*/
+@font-face {
+  font-family: 'BODIDLYbold';
+  src: url('../Fonts/bodidlybold.otf');
+}
+
+@font-face {
+  font-family: 'Hoefler Text';
+  src: url('../Fonts/hoeflertext.otf');
+}
+
+@font-face {
+  font-family: 'Scala';
+  src: url('../Fonts/Scala.otf');
+}
+@font-face {
+  font-family: 'GeorgiaPro';
+  src: url('../Fonts/GeorgiaPro-Regular.ttf');
+}
+
+@font-face {
+  font-family: "Bookerly";
+  src: url('../Fonts/Bookerly.ttf');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+    font-family: "Bookerly";
+    src: url('../Fonts/Bookerly Bold.ttf');
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+  font-family: "Bookerly";
+  src: url('../Fonts/Bookerly Italic.ttf');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Bookerly";
+  src: url('../Fonts/Bookerly Bold Italic.ttf');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "AGaramond";
+  src: url('../Fonts/AGaramond-Regular.otf');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+    font-family: "AGaramond";
+    src: url('../Fonts/AGaramond-Bold.otf');
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+  font-family: "AGaramond";
+  src: url('../Fonts/AGaramond-Italic.otf');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "AGaramond";
+  src: url('../Fonts/AGaramond-BoldItalic.otf');
+  font-weight: 700;
+  font-style: italic;
+}
+
+div.titleBlock {
+  padding: 2em;
+  font-family: BODIDLYbold;
+}
+.titleBlock p {
+  font-family: inherit
+}
+p.subTitle {
+  text-align: end;
+  margin-bottom: 2em;
+  font-size: 1.5em;
+  letter-spacing: 0.15ch;
+  word-spacing: 0.3em;
+}
+p.mainTitle {
+  text-align: end;
+  margin-bottom: 0.3em;
+  font-size: 2em;
+  letter-spacing: 0.15ch;
+  word-spacing: 0.3em;
+}
+p.halfTitle {
+  text-align: end;
+  margin-top: 5em;
+  font-size: 2em;
+  letter-spacing: 0.15ch;
+  word-spacing: 0.3em;
+}
+p.smallTitle {
+  text-align: center;
+  font-size: 1.0em; 
+}
+p.footerTitle {
+  font-size: 1.2em; 
+  margin-bottom: 0.5em;
+  word-spacing: 0.3em;
+}
+p.colophon {
+  margin-top: 4em;
+  margin-bottom: 4em;
+  text-align: center;
+}
+/*main text*/
+h1.prefaceFont {
+  font-family: BODIDLYbold;
+  text-indent: 0;
+  text-align: start;
+  font-size: 2em;
+  letter-spacing: 0.15ch;
+  word-spacing: 0.3em;
+  margin-bottom: 5em;
+}
+.initial {
+  font-family: BODIDLYbold;
+  font-size: 1.2em;
+  margin: 0;
+}
+div.textBody {
+  text-indent: 1.2em;
+ /* font-variant-numeric1: oldstyle-nums;*/
+  font-feature-settings: "onum" 1;
+/*  font-size-adjust: 0.5;*/
+  /*margin: 0.5em; page margins are defined by the reader device*/
+  line-height: 1.4;
+  text-align: justify;
+  widows: 2;
+  orphans: 2;
+}
+div.letterCitationNoRightMargin {
+  margin-left: 1.4em;
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+div.letterCitation {
+  margin-left: 1.2em;
+  margin-right: 1.2em;
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+p, li {
+  margin: 0;
+  font-family: Georgia, Bookerly, Times, serif;
+}
+.orderedList {
+  text-indent: 0;
+  list-style-position: outside;
+}
+.orderedList > li {
+  padding-left: 0.5em;
+}
+
+.noIndent {
+  text-indent: 0;
+}
+.singleIndent {
+  text-indent: 1.2em;
+}
+.doubleIndent {
+  text-indent: 2.4em;
+}
+.hangingDoubleIndent {
+  padding-left: 2.4em;
+  text-indent: -2.4em;
+}
+.noPadding {
+  padding: 0;
+}
+.hidden {
+  display: none;
+}
+/*various book sections*/
+div.illustration {
+  margin-top: 1em;
+  text-indent: 0;
+  text-align: center;
+}
+.illustrationCaption {
+  margin-top: 0.6em;
+  text-indent: 0;
+  text-align: center;
+  font-variant: small-caps;
+}
+p.dustJacketAnnotation {
+  margin-bottom: 1em;
+  text-indent: 1.2em;
+}
+/*margins*/
+.topMargin {
+  margin-top: 0.6em;
+}
+.bottomMargin {
+  margin-bottom: 0.6em;
+}
+.bottomMarginBig {
+  margin-bottom: 1em;
+}
+.noMargin {
+  margin: 0;
+}
+.alignCenter {
+  display: block;
+  text-align: center;
+}
+.alignRight {
+  display: block;
+  text-align: end;
+}
+.svgCenter {
+  display: block;
+  margin: auto;
+}
+.centerBlock {
+  text-align: center;
+  text-indent: 0;
+  /*width: 70%;
+  margin-left: auto;
+  margin-right: auto;*/
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+.centerNoMargins { /*used in poem only, letter 49*/
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.tabularNums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+.dinkus {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 1em;
+  margin-bottom: 0.6em;
+}
+/*letter headers*/
+div.letterHeadingsBlock {
+  margin-bottom: 0.8em;
+}
+.letterTitle {
+  text-indent: 0;
+  margin-top: 0;
+  margin-bottom: 0.3em;
+  font-size: 1em;
+  font-weight: normal;
+  line-height: inherit;
+  font-family: Georgia, Bookerly, Times, serif;
+}
+p.letterSalutation {
+  text-indent: 0;
+}
+p.letterHeading {
+  text-indent: 0;
+  margin-left: 60%;
+}
+p.letterHeadingMid {
+  text-indent: 0;
+  margin-left: 45%;
+}
+p.letterHeadingLong {
+  text-indent: 0;
+  margin-left: 30%;
+}
+/*signatures*/
+div.signature {
+  text-indent: 0;
+  margin-top: 0.8em;
+  text-align: start;
+}
+p.letterSignature3 {
+  text-indent: 0;
+  margin-right: 5em;
+  text-align: end;
+}
+p.letterSignature3rightIndented {
+  text-indent: 1.2em;
+}
+p.letterSignature3center {
+  text-indent: 0em;
+  text-align: center;
+}
+p.letterSignature3centerIndent {
+  text-indent: 1.2em;
+  text-align: center;
+}
+p.letterSignature3centerRight {
+  text-indent:0;
+  margin-left: 6em;
+  text-align: center;
+}
+p.letterSignature2 {
+  text-indent:0;
+  margin-right: 2em;
+  text-align: end;
+}
+p.letterSignature1 {
+  text-indent:0;
+  text-align: end;
+}
+p.letterSignatureLeftmost {
+  text-indent:0;
+  text-align: start;
+}
+p.letterSignatureAlignedLeft {
+  text-indent:0;
+  text-align: start;
+  margin-left: 55%;
+}
+p.letterSignatureParagraph {
+  text-indent: 1.2em;
+  margin-left: 1.2em;
+}
+
+p.signatureDate {
+  text-indent:0;
+  text-align: start;
+  font-style: italic;
+}
+div.poemDefault {
+  text-indent:0;
+  display: block;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  text-align: start;
+}
+div.poemLeft {
+  text-indent:0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  width: 75%;
+  text-align: start;
+}
+div.poemLeftWide {
+  text-indent:0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  width: 85%;
+  text-align: start;
+}
+.poemTitleLeftItalic {
+  text-indent:0;
+  margin-top: 1em;
+  margin-bottom: 0.6em;
+  text-align: center;
+  font-style: italic;
+}
+.poemTitleNormalLine1 {
+  text-indent:0;
+  margin-top: 1em;
+  text-align: center;
+}
+.poemTitleNormalLine2 {
+  text-indent:0;
+  margin-top: 0.2em;
+  margin-bottom: 0.6em;
+  text-align: center;
+}
+.poemAuthor {
+  text-indent:0;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  text-align: end;
+}
+.poemNewStanza {
+  margin-top: 0.6em;
+}
+
+/* for letter 178 only*/
+.bookList {
+  text-indent: 0;
+  margin-left: 1.5em;
+  margin-top: 0.8em;
+  padding-left: 0em;
+  list-style: none;
+}
+.bookListHeader {
+  margin-left: 2em;
+}
+.bookMarker {
+  display: inline-block;
+  width: 1.3em;
+  margin-left: -1.5em;
+  margin-right: 0.2em;
+  text-align: end;
+}
+
+
+.brace-container {
+  display: flex;
+  align-items: center; /* Vertically centers the brace */
+  gap: 10px;
+  font-family: sans-serif;
+  position: relative;
+  width: fit-content;
+}
+.text-block {
+  line-height: 1.5;
+}
+.brace-container::after {
+  content: "}";
+  font-size: 1.5rem; /* Adjust based on your text height */
+  font-weight: 100;  /* Thinner weight often looks better for large braces */
+  line-height: 0.3;
+  display: inline-block;
+  transform: scaleY(3); /* Stretches the brace vertically */
+
+  padding-left: 1em;
+  position: relative;
+  top: -0.25em;
+}
