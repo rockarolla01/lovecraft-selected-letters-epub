@@ -68,6 +68,7 @@
   font-style: italic;
 }
 
+/* title page */
 div.titleBlock {
   padding: 2em;
   font-family: BODIDLYbold;
@@ -105,11 +106,18 @@ p.footerTitle {
   margin-bottom: 0.5em;
   word-spacing: 0.3em;
 }
-p.colophon {
+p.colophonLogo {
   margin-top: 4em;
   margin-bottom: 4em;
   text-align: center;
 }
+.colophonNote {
+  margin-left: 3em;
+  margin-right: 4em;
+  margin-top: 10em;
+  text-align: justify;
+}
+
 /*main text*/
 h1.prefaceFont {
   font-family: BODIDLYbold;
@@ -204,6 +212,10 @@ p.dustJacketAnnotation {
 .bottomMarginBig {
   margin-bottom: 1em;
 }
+.bottomMarginBiger {
+  margin-bottom: 5em;
+}
+
 .noMargin {
   margin: 0;
 }
@@ -320,12 +332,12 @@ p.letterSignatureParagraph {
   text-indent: 1.2em;
   margin-left: 1.2em;
 }
-
 p.signatureDate {
   text-indent:0;
   text-align: start;
   font-style: italic;
 }
+/* poems */
 div.poemDefault {
   text-indent:0;
   display: block;
@@ -381,7 +393,30 @@ div.poemLeftWide {
   margin-top: 0.6em;
 }
 
-/* for letter 178 only*/
+/* for letter 161 only - support of a big 3-line curly brace */
+.poemTabularBlock {
+  display: table;
+  width1: 100%;
+  border-collapse: collapse;
+}
+.poemTabularBlockRow {
+  display: table-row;
+}
+.poemTabularBlockCell {
+  display: table-cell;
+  paddint: 0em;
+  vertical-align: middle;
+}
+.threeLineCurlyBracket {
+  padding-left: 0.5rem;
+  font-size: 360%;
+  top: -0.1rem;
+  position1: relative;
+  line-height: 1;
+  font-weight: 100;
+}
+
+/* for letter 178 only */
 .bookList {
   text-indent: 0;
   margin-left: 1.5em;
@@ -400,27 +435,3 @@ div.poemLeftWide {
   text-align: end;
 }
 
-
-.brace-container {
-  display: flex;
-  align-items: center; /* Vertically centers the brace */
-  gap: 10px;
-  font-family: sans-serif;
-  position: relative;
-  width: fit-content;
-}
-.text-block {
-  line-height: 1.5;
-}
-.brace-container::after {
-  content: "}";
-  font-size: 1.5rem; /* Adjust based on your text height */
-  font-weight: 100;  /* Thinner weight often looks better for large braces */
-  line-height: 0.3;
-  display: inline-block;
-  transform: scaleY(3); /* Stretches the brace vertically */
-
-  padding-left: 1em;
-  position: relative;
-  top: -0.25em;
-}
