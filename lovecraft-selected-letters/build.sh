@@ -10,7 +10,7 @@ set -euo pipefail
 # CONFIGURATION
 # =============================================
 
-EPUB_NAME="my-book.epub"
+EPUB_NAME="lovecraft_selected_letters_1.epub"
 EPUB_NAME_REL="../$EPUB_NAME"
 SRC_FOLDER="lovecraft_selected_letters_1"
 

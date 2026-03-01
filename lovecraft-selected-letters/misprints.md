@@ -64,7 +64,7 @@ errata list ?
   - when **you'were** pious -> you were
   - If an act **correspond** with our wish -> corresponds
 - 77:
-  - for his own province -> for his own province.
+  - for his own province -> for his own province. (missing period)
   
 - 81:
   - concertrate -> concentrate
@@ -146,12 +146,13 @@ errata list ?
   - lavendar -> lavender
   - thread of lucent **selmite** -> selenite
 - 143:
-  - Safety reaching our goal -> Safely
+  - **Safety** reaching our goal -> Safely
+  - the lordly Moffat-Whipple-Ladd house -> Moffatt
 - 144:
   the **assult** on Durfee Hill -> assault
 - 146:
   - Dial, **Brown, Rhythm** -> Broom, Rhythm
-  - I deem it more beatiful -> beautiful
+  - I deem it more **beatiful** -> beautiful
 - 149:
   - resurrected in **amatuer** print -> amateur
   - **arbitary** network of illusions -> arbitrary
@@ -184,7 +185,7 @@ errata list ?
   - the **New York** which rears -> New-York
 - 160:
   - **use** to complain -> used
-  - Une vie **celebrale** -> cerebrale - seems to be editor's error; https://www.hplhs.org/transcripts/Voluminous22.txt - here is correct
+  - Une vie **celebrale** -> cerebrale - seems to be an editor's error; https://www.hplhs.org/transcripts/Voluminous22.txt - here it is correct
   - dryads and **satrys** -> satyrs
   - **Poematha** Minora -> Poemata Minora
   - as symbols **as** gentility -> of
@@ -199,7 +200,7 @@ errata list ?
   - find the real **exist** -> exit
   - tries to pass **of** these Munchausens -> off
 - 164:
-  - anticent necropolis -> antient
+  - **anticent** necropolis -> antient
 - 165:
    - when **beatuy** had any place -> beauty
   - if I **every** was young -> ever
@@ -211,7 +212,7 @@ errata list ?
 - 168:
   - sheer **eunni** grow too much -> ennui
 - 172:
-  - Meanwhil the Old Genteleman - Gentleman
+  - Meanwhil the Old **Genteleman** - Gentleman
 - 174:
   Well, **ta. ta**! -> ta-ta
 - 175:
