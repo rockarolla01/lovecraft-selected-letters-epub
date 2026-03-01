@@ -50,7 +50,7 @@ errata list ?
 - 70:
   - Pope, was tiny -> Pope was tiny
   - Nyarlathtep -> Nyarlathotep
-  - phrase -> phrase
+  - pharse -> phrase
   - psyeudonym -> pseudonym
 - 71:
   - **589** Angell St. -> 598
