@@ -1,0 +1,19 @@
+- OCR a chapger
+- run it throug ChatGPT for proof-reading
+- write down misprints in errata-list.md
+- Put links to pages
+
+
+Final check:
+- Search misprints from errata-list - maybe some of them were forgotten
+- Сheck that all page links are present
+- tidy up css styles
+- Check formatting of every page in a reader
+  - Signatures
+  - Images and description
+  - add cover image to metadata?
+  - all images must be in the manifest - content.opf
+  - tidy up the manifest
+  - Content table
+  - check epub book has all necessary metadata
+  - run through epub-validator tool
