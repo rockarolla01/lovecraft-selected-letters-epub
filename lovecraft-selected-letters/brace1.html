@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
+<head>
+  <title></title>
+  <link rel="stylesheet" href="../Styles/stylesheet.css" type="text/css"/>
+</head>
+<body>
+  <!-- <a id="page"></a> -->
+  <div>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 100" width="100" height="90">
+    <text x="50%" y="50%" font-size="320%" text-anchor="middle" dominant-baseline="central" font-family="Georgia">}</text>
+  </svg>
+  </div>
+  <br/>
+  <style>
+    p {
+      margin: 0;
+      font-family: Georgia, Bookerly, Times, serif;
+    }
+    
+    .outerContainer {
+      display: table;
+      width1: 100%;
+      table-layout: fixed;           /* helps with equal widths */
+    
+    }
+    
+    .lines, .bracketContainer {
+      display: table-cell;
+      vertical-align: top;           /* blocks align at top */
+      width1: 30%;                    /* adjust e.g. 55% / 45% */
+      padding: 0px;
+      box-sizing: border-box;
+      border: 0;
+    }
+    .bracketContainer {
+      width: 10%;
+      vertical-align: middle;
+    }
+    .bracket {
+
+    }
+    .bigBracket {
+      position: relative;
+      /*font-size: 3.3rem;*/
+      font-size: 330%;
+      padding-left: 0.3rem;
+      top: -0.05em;
+      vertical-align: text-bottom;
+    }
+    
+    
+.brace-svg {
+  display: inline-block;
+  vertical-align: bottom;       /* SVG bottom to text baseline */
+  position: relative;
+  top: 0.1em;                   /* micro-adjust */
+}
+  </style>
+  
+  <!-- The x and y attributes place the center of the glyph within the SVG -->
+  <text x="50%" y="50%" class="brace">}</text>
+  <br/>
+  <br/>
+  
+  <div class="textBody">
+  <p>The old <i>Jus Trium Liberorum!</i></p>
+    <div class="outerContainer">
+      <div class="lines">
+        <p>His Father, liking not to fee</p>
+        <p>So swift a Growth of Peasantry,</p>
+        <p>(Or yet a Rival quite so bold as he)</p>
+      </div>
+      <div class="bracketContainer">
+       <svg xmlns="http://www.w3.org/2000/svg"  width="100%" height="100%">
+         <text x="50%" y="50%" font-size="3rem" text-anchor="middle" dominant-baseline="central" font-family="Georgia">}</text>
+       </svg>
+       <p class="bigBracket1">
+
+       </p>
+      
+      </div>
+    </div>
+  <p>Ere long the little Satyr sent</p>
+
+
+<span class="brace-svg">
+  <svg viewBox="0 0 100 200" width="30" height="60">
+    <path d="M10 0 Q 50 100 10 200 L 20 200 Q 60 100 20 0 Z" fill="none" stroke="#4682b4" stroke-width="8"/>
+    <!-- Bottom at y=200 (baseline level) -->
+  </svg>
+</span>
+
+      <p>&#160;</p>
+<p>&#160;</p>
+  </div>
+</body>
+</html>

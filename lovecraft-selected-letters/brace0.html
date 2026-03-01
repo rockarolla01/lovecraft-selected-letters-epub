@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
+<head>
+  <title></title>
+  <link rel="stylesheet" href="../Styles/stylesheet.css" type="text/css"/>
+</head>
+<body>
+  <!-- <a id="page"></a> -->
+  <div>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+    <text x="50%" y="50%" font-size="100" text-anchor="middle" dominant-baseline="central" font-family="Arial">}</text>
+  </svg>
+  </div>
+  <br/>
+  <style>
+    .brace {
+      /* Specify a system font that is likely to be available */
+      font-family: "Courier New", monospace; 
+      font-size: 150px; 
+      fill: black;
+      /* Align the text vertically */
+      dominant-baseline: middle; 
+      text-anchor: middle;
+    }
+    p {
+      margin: 0;
+      font-family: Georgia, Bookerly, Times, serif;
+    }
+    
+    
+    .lines, .bracketContainer {
+      display: inline-block;          /* key property: side-by-side + block-like behavior */
+                  /* aligns tops perfectly, prevents baseline shift */
+      width: 30%;                     /* adjust as needed, e.g. 45% or 50% */
+      box-sizing: border-box;         /* so padding/border doesn't add extra width */
+      padding: 0px;
+      margin-right: 1em;;                 /* space between blocks */
+      background-color: #f0f8ff;
+      border: 2px solid #4682b4;
+      border-radius: 8px;
+    }
+    .bracketContainer {
+      width: 10%;
+      justify-content: center;
+    }
+    .bracket {
+      
+      padding: 0;
+      display: table-cell;
+      vertical-align: middle;
+    }
+    
+  </style>
+  
+  <!-- The x and y attributes place the center of the glyph within the SVG -->
+  <text x="50%" y="50%" class="brace">}</text>
+  <br/>
+  <br/>
+  
+  <div class="textBody">
+  <p>The old <i>Jus Trium Liberorum!</i></p>
+    <div class="lines">
+      <p>His Father, liking not to fee</p>
+      <p>So swift a Growth of Peasantry,</p>
+      <p>(Or yet a Rival quite so bold as he)</p>
+    </div>
+    <div class="bracketContainer">
+    <div class="bracket">
+      }
+    </div>
+    </div>
+  <p>Ere long the little Satyr sent</p>
+
+
+  </div>
+</body>
+</html>
