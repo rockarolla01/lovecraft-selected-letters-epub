@@ -4,7 +4,7 @@
     <dc:identifier id="BookId">urn:uuid:faa90d1f-c054-4331-a42d-e5cf288dd7ec</dc:identifier>
     <dc:language>en</dc:language>
     <dc:title>[Main title here]</dc:title>
-    <meta property="dcterms:modified">2026-01-26T23:59:48Z</meta>
+    <meta property="dcterms:modified">2026-03-23T22:34:16Z</meta>
     <meta name="Sigil version" content="2.7.0"/>
     <meta name="cover" content="x01_cover.jpg"/>
   </metadata>
