@@ -6,18 +6,53 @@
     <meta property="dcterms:modified">2026-03-23T23:38:46Z</meta>
     <dc:identifier id="BookId">urn:uuid:faa90d1f-c054-4331-a42d-e5cf288dd7ec</dc:identifier>
     <meta name="Sigil version" content="2.7.0"/>
-    <meta name="cover" content="x01_cover.jpg"/>
+    <meta name="cover" content="01_cover.jpg"/>
   </metadata>
   <manifest>
-    <item id="sgc-nav.css" href="Styles/sgc-nav.css" media-type="text/css"/>
     <item id="nav.xhtml" href="Text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
-    <item id="x01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <!-- styles -->
+    <item id="sgc-nav.css" href="Styles/sgc-nav.css" media-type="text/css"/>
     <item id="Style0001.css" href="Styles/stylesheet.css" media-type="text/css"/>
+    <!-- fonts -->
+    <item id="GeorgiaPro-Regular.ttf" href="Fonts/GeorgiaPro-Regular.ttf" media-type="font/ttf"/>
+    <item id="bodidlybold.otf" href="Fonts/bodidlybold.otf" media-type="font/otf"/>
+    <item id="Bookerly_Bold_Italic.ttf" href="Fonts/Bookerly-Bold-Italic.ttf" media-type="font/ttf"/>
+    <item id="Bookerly_Bold.ttf" href="Fonts/Bookerly-Bold.ttf" media-type="font/ttf"/>
+    <item id="Bookerly_Italic.ttf" href="Fonts/Bookerly-Italic.ttf" media-type="font/ttf"/>
+    <item id="Bookerly.ttf" href="Fonts/Bookerly.ttf" media-type="font/ttf"/>
+    <item id="hoeflertext.otf" href="Fonts/hoeflertext.otf" media-type="font/otf"/>
+    <item id="Scala.otf" href="Fonts/Scala.otf" media-type="font/otf"/>
+    <item id="AGaramond-Bold.otf" href="Fonts/AGaramond-Bold.otf" media-type="font/otf"/>
+    <item id="AGaramond-BoldItalic.otf" href="Fonts/AGaramond-BoldItalic.otf" media-type="font/otf"/>
+    <item id="AGaramond-Italic.otf" href="Fonts/AGaramond-Italic.otf" media-type="font/otf"/>
+    <item id="AGaramond-Regular.otf" href="Fonts/AGaramond-Regular.otf" media-type="font/otf"/>
+    <!-- images -->
+    <item id="jpg01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="jpg02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
+    <item id="jpg03_frontispiece_hp_lovecraft.jpg" href="Images/03_frontispiece_hp_lovecraft.jpg" media-type="image/jpeg"/>
+    <item id="jpg04_letter_specimen1.jpg" href="Images/04_letter_specimen1.jpg" media-type="image/jpeg"/>
+    <item id="jpg05_letter_specimen2.jpg" href="Images/05_letter_specimen2.jpg" media-type="image/jpeg"/>
+    <item id="jpg06_letter_specimen3.jpg" href="Images/06_letter_specimen3.jpg" media-type="image/jpeg"/>
+    <item id="jpg07_alfred_galpin.jpg" href="Images/07_alfred_galpin.jpg" media-type="image/jpeg"/>
+    <item id="jpg08_lovecraft_in_boston.jpg" href="Images/08_lovecraft_in_boston.jpg" media-type="image/jpeg"/>
+    <item id="jpg09_lovecraft_silhouette.jpg" href="Images/09_lovecraft_silhouette.jpg" media-type="image/jpeg"/>
+    <item id="jpg10_letter166_symbols.jpg" href="Images/10_letter166_symbols.jpg" media-type="image/jpeg"/>
+    <item id="jpg11_back_cover.jpg" href="Images/11_back_cover.jpg" media-type="image/jpeg"/>
+    <item id="svg01_line1.svg" href="Images/svg01_line1.svg" media-type="image/svg+xml"/>
+    <item id="svg02_line2.svg" href="Images/svg02_line2.svg" media-type="image/svg+xml"/>
+    <item id="svg03_line3.svg" href="Images/svg03_line3.svg" media-type="image/svg+xml"/>
+    <item id="svg04_circled_line1.svg" href="Images/svg04_circled_line1.svg" media-type="image/svg+xml"/>
+    <item id="svg05_circled_line2.svg" href="Images/svg05_circled_line2.svg" media-type="image/svg+xml"/>
+    <!-- pages -->
     <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
-    <item id="Section0002.xhtml" href="Text/FrontFlap.xhtml" media-type="application/xhtml+xml"/>
-    <item id="x02fa6a56-5eec-4417-b0d8-dd45719bd3e6" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="FrontFlap.xhtml" href="Text/FrontFlap.xhtml" media-type="application/xhtml+xml"/>
+    <item id="TitlePage.xhtml" href="Text/TitlePage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Preface.xhtml" href="Text/Preface.xhtml" media-type="application/xhtml+xml"/>
+    <item id="HalfTitle.xhtml" href="Text/HalfTitle.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Frontispiece.xhtml" href="Text/Frontispiece.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0002.xhtml" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
-    <item id="xd05d29e9-78d7-416b-920a-f7fe525bae8a" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0003.xhtml" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0004.xhtml" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0005.xhtml" href="Text/Section0005.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0006.xhtml" href="Text/Section0006.xhtml" media-type="application/xhtml+xml"/>
@@ -25,14 +60,7 @@
     <item id="Section0008.xhtml" href="Text/Section0008.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0009.xhtml" href="Text/Section0009.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0010.xhtml" href="Text/Section0010.xhtml" media-type="application/xhtml+xml"/>
-    <item id="Section0011.xhtml" href="Text/TitlePage.xhtml" media-type="application/xhtml+xml"/>
-    <item id="bodidlybold.otf" href="Fonts/bodidlybold.otf" media-type="font/otf"/>
-    <item id="x02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
-    <item id="xaea00a78-8691-448a-b63e-b83d4b2f805f" href="Text/Preface.xhtml" media-type="application/xhtml+xml"/>
-    <item id="x6b2b5b84-d574-4482-9d0a-c375187358e1" href="Text/HalfTitle.xhtml" media-type="application/xhtml+xml"/>
-    <item id="xfde15ca6-98c2-4032-9ce0-d606d360a47e" href="Text/Frontispiece.xhtml" media-type="application/xhtml+xml"/>
-    <item id="x03_frontispiece_hp_lovecraft.jpg" href="Images/03_frontispiece_hp_lovecraft.jpg" media-type="image/jpeg"/>
-    <item id="x68b2b53d-39de-474d-90ba-f1f1fc5b269b" href="Text/Section0011.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0011.xhtml" href="Text/Section0011.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0012.xhtml" href="Text/Section0012.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0013.xhtml" href="Text/Section0013.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0014.xhtml" href="Text/Section0014.xhtml" media-type="application/xhtml+xml"/>
@@ -48,17 +76,6 @@
     <item id="Section0024.xhtml" href="Text/Section0024.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0025.xhtml" href="Text/Section0025.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0026.xhtml" href="Text/Section0026.xhtml" media-type="application/xhtml+xml"/>
-    <item id="GeorgiaPro-Regular.ttf" href="Fonts/GeorgiaPro-Regular.ttf" media-type="font/ttf"/>
-    <item id="Bookerly_Bold_Italic.ttf" href="Fonts/Bookerly%20Bold%20Italic.ttf" media-type="font/ttf"/>
-    <item id="Bookerly_Bold.ttf" href="Fonts/Bookerly%20Bold.ttf" media-type="font/ttf"/>
-    <item id="Bookerly_Italic.ttf" href="Fonts/Bookerly%20Italic.ttf" media-type="font/ttf"/>
-    <item id="Bookerly.ttf" href="Fonts/Bookerly.ttf" media-type="font/ttf"/>
-    <item id="hoeflertext.otf" href="Fonts/hoeflertext.otf" media-type="font/otf"/>
-    <item id="Scala.otf" href="Fonts/Scala.otf" media-type="font/otf"/>
-    <item id="AGaramond-Bold.otf" href="Fonts/AGaramond-Bold.otf" media-type="font/otf"/>
-    <item id="AGaramond-BoldItalic.otf" href="Fonts/AGaramond-BoldItalic.otf" media-type="font/otf"/>
-    <item id="AGaramond-Italic.otf" href="Fonts/AGaramond-Italic.otf" media-type="font/otf"/>
-    <item id="AGaramond-Regular.otf" href="Fonts/AGaramond-Regular.otf" media-type="font/otf"/>
     <item id="Section0027.xhtml" href="Text/Section0027.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0028.xhtml" href="Text/Section0028.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0029.xhtml" href="Text/Section0029.xhtml" media-type="application/xhtml+xml"/>
@@ -92,15 +109,8 @@
     <item id="Section0057.xhtml" href="Text/Section0057.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0058.xhtml" href="Text/Section0058.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0059.xhtml" href="Text/Section0059.xhtml" media-type="application/xhtml+xml"/>
-    <item id="Section0060.xhtml" href="Text/PicSpecimenOfLetters1.xhtml" media-type="application/xhtml+xml"/>
-    <item id="letter59-1.jpg" href="Images/04_letter_specimen1.jpg" media-type="image/jpeg"/>
-    <item id="letter59-2.jpg" href="Images/05_letter_specimen2.jpg" media-type="image/jpeg"/>
-    <item id="xed4318ed-00f5-43b0-b877-56366ffbdf3c" href="Text/Section0060.xhtml" media-type="application/xhtml+xml"/>
-    <item id="Image0001.svg" href="Images/svg01_line1.svg" media-type="image/svg+xml"/>
-    <item id="x3ecf9e4b-5d9a-4ca5-89c0-e152cc07e8cd" href="Images/svg02_line2.svg" media-type="image/svg+xml"/>
-    <item id="xdd3911bd-28fc-4b47-a950-b2eb8ccb26e0" href="Images/svg03_line3.svg" media-type="image/svg+xml"/>
-    <item id="x1c9ad829-cb7f-400a-b928-d038afdab141" href="Images/svg04_circled_line1.svg" media-type="image/svg+xml"/>
-    <item id="x55a1890a-d3ef-48f5-ae0c-b9ad2668cb3f" href="Images/svg05_circled_line2.svg" media-type="image/svg+xml"/>
+    <item id="PicSpecimenOfLetters1.xhtml" href="Text/PicSpecimenOfLetters1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0060.xhtml" href="Text/Section0060.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0061.xhtml" href="Text/Section0061.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0062.xhtml" href="Text/Section0062.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0063.xhtml" href="Text/Section0063.xhtml" media-type="application/xhtml+xml"/>
@@ -153,8 +163,6 @@
     <item id="Section0110.xhtml" href="Text/Section0110.xhtml" media-type="application/xhtml+xml"/>
     <item id="PicSpecimenOfLetters2.xhtml" href="Text/PicSpecimenOfLetters2.xhtml" media-type="application/xhtml+xml"/>
     <item id="PicAlfredGalpin.xhtml" href="Text/PicAlfredGalpin.xhtml" media-type="application/xhtml+xml"/>
-    <item id="x06_letter_specimen3.jpg" href="Images/06_letter_specimen3.jpg" media-type="image/jpeg"/>
-    <item id="x07_alfred_galpin.jpg" href="Images/07_alfred_galpin.jpg" media-type="image/jpeg"/>
     <item id="Section0111.xhtml" href="Text/Section0111.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0112.xhtml" href="Text/Section0112.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0113.xhtml" href="Text/Section0113.xhtml" media-type="application/xhtml+xml"/>
@@ -205,8 +213,6 @@
     <item id="Section0158.xhtml" href="Text/Section0158.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0159.xhtml" href="Text/Section0159.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0160.xhtml" href="Text/Section0160.xhtml" media-type="application/xhtml+xml"/>
-    <item id="x08_lovecraft_in_boston.jpg" href="Images/08_lovecraft_in_boston.jpg" media-type="image/jpeg"/>
-    <item id="x09_lovecraft_silhouette.jpg" href="Images/09_lovecraft_silhouette.jpg" media-type="image/jpeg"/>
     <item id="PicLovecraftInBoston.xhtml" href="Text/PicLovecraftInBoston.xhtml" media-type="application/xhtml+xml"/>
     <item id="PicLovecraftSilhouette.xhtml" href="Text/PicLovecraftSilhouette.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0161.xhtml" href="Text/Section0161.xhtml" media-type="application/xhtml+xml"/>
@@ -215,7 +221,6 @@
     <item id="Section0164.xhtml" href="Text/Section0164.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0165.xhtml" href="Text/Section0165.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0166.xhtml" href="Text/Section0166.xhtml" media-type="application/xhtml+xml"/>
-    <item id="letter166_2_smaller.jpg" href="Images/10_letter166_symbols.jpg" media-type="image/jpeg"/>
     <item id="Section0167.xhtml" href="Text/Section0167.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0168.xhtml" href="Text/Section0168.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0169.xhtml" href="Text/Section0169.xhtml" media-type="application/xhtml+xml"/>
@@ -228,22 +233,21 @@
     <item id="Section0176.xhtml" href="Text/Section0176.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0177.xhtml" href="Text/Section0177.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0178.xhtml" href="Text/Section0178.xhtml" media-type="application/xhtml+xml"/>
-    <item id="Section0179.xhtml" href="Text/Colophon.xhtml" media-type="application/xhtml+xml"/>
-    <item id="xc6e2b448-4c01-4ce3-89c0-197b95e87097" href="Text/BackFlap.xhtml" media-type="application/xhtml+xml"/>
-    <item id="Section0180.xhtml" href="Text/BackCoverAnnotation.xhtml" media-type="application/xhtml+xml"/>
-    <item id="back_cover.jpg" href="Images/11_back_cover.jpg" media-type="image/jpeg"/>
-    <item id="x31c42327-88b9-40d5-bafa-63dbead6aa51" href="Text/BackCover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Colophon.xhtml" href="Text/Colophon.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackFlap.xhtml" href="Text/BackFlap.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackCoverAnnotation.xhtml" href="Text/BackCoverAnnotation.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackCover.xhtml" href="Text/BackCover.xhtml" media-type="application/xhtml+xml"/>
   </manifest>
   <spine>
     <itemref idref="cover.xhtml"/>
-    <itemref idref="Section0002.xhtml"/>
-    <itemref idref="Section0011.xhtml"/>
-    <itemref idref="xaea00a78-8691-448a-b63e-b83d4b2f805f"/>
-    <itemref idref="x6b2b5b84-d574-4482-9d0a-c375187358e1"/>
-    <itemref idref="xfde15ca6-98c2-4032-9ce0-d606d360a47e"/>
+    <itemref idref="FrontFlap.xhtml"/>
+    <itemref idref="TitlePage.xhtml"/>
+    <itemref idref="Preface.xhtml"/>
+    <itemref idref="HalfTitle.xhtml"/>
+    <itemref idref="Frontispiece.xhtml"/>
     <itemref idref="Section0001.xhtml"/>
-    <itemref idref="x02fa6a56-5eec-4417-b0d8-dd45719bd3e6"/>
-    <itemref idref="xd05d29e9-78d7-416b-920a-f7fe525bae8a"/>
+    <itemref idref="Section0002.xhtml"/>
+    <itemref idref="Section0003.xhtml"/>
     <itemref idref="Section0004.xhtml"/>
     <itemref idref="Section0005.xhtml"/>
     <itemref idref="Section0006.xhtml"/>
@@ -251,7 +255,7 @@
     <itemref idref="Section0008.xhtml"/>
     <itemref idref="Section0009.xhtml"/>
     <itemref idref="Section0010.xhtml"/>
-    <itemref idref="x68b2b53d-39de-474d-90ba-f1f1fc5b269b"/>
+    <itemref idref="Section0011.xhtml"/>
     <itemref idref="Section0012.xhtml"/>
     <itemref idref="Section0013.xhtml"/>
     <itemref idref="Section0014.xhtml"/>
@@ -300,8 +304,8 @@
     <itemref idref="Section0057.xhtml"/>
     <itemref idref="Section0058.xhtml"/>
     <itemref idref="Section0059.xhtml"/>
+    <itemref idref="PicSpecimenOfLetters1.xhtml"/>
     <itemref idref="Section0060.xhtml"/>
-    <itemref idref="xed4318ed-00f5-43b0-b877-56366ffbdf3c"/>
     <itemref idref="Section0061.xhtml"/>
     <itemref idref="Section0062.xhtml"/>
     <itemref idref="Section0063.xhtml"/>
@@ -424,10 +428,10 @@
     <itemref idref="Section0176.xhtml"/>
     <itemref idref="Section0177.xhtml"/>
     <itemref idref="Section0178.xhtml"/>
-    <itemref idref="Section0179.xhtml"/>
-    <itemref idref="xc6e2b448-4c01-4ce3-89c0-197b95e87097"/>
-    <itemref idref="Section0180.xhtml"/>
-    <itemref idref="x31c42327-88b9-40d5-bafa-63dbead6aa51"/>
+    <itemref idref="Colophon.xhtml"/>
+    <itemref idref="BackFlap.xhtml"/>
+    <itemref idref="BackCoverAnnotation.xhtml"/>
+    <itemref idref="BackCover.xhtml"/>
     <itemref idref="nav.xhtml" linear="no"/>
   </spine>
 </package>

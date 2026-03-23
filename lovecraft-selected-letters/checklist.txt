@@ -1,4 +1,4 @@
-- OCR a chapger
+- OCR a chapter
 - run it throug ChatGPT for proof-reading
 - write down misprints in errata-list.md
 - Put links to pages
