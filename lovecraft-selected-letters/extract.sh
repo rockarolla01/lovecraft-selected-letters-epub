@@ -1,7 +1,9 @@
 #! /bin/bash
 
-FOLDER_NAME=`echo "$1" | awk -F".epub" '{print $1}'`
+EPUB_FILE=${1:-"lovecraft_selected_letters_1.epub"}
+
+FOLDER_NAME=`echo "${EPUB_FILE}" | awk -F".epub" '{print $1}'`
 
 rm -rf $FOLDER_NAME
 
-unzip -d "$FOLDER_NAME" -q "$1"
+unzip -d "$FOLDER_NAME" -q "${EPUB_FILE}"

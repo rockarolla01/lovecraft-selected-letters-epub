@@ -135,10 +135,7 @@ h1.prefaceFont {
 }
 div.textBody {
   text-indent: 1.2em;
- /* font-variant-numeric1: oldstyle-nums;*/
   font-feature-settings: "onum" 1;
-/*  font-size-adjust: 0.5;*/
-  /*margin: 0.5em; page margins are defined by the reader device*/
   line-height: 1.4;
   text-align: justify;
   widows: 2;
@@ -190,13 +187,17 @@ p, li {
 div.illustration {
   margin-top: 1em;
   text-indent: 0;
+  width: 100%;
   text-align: center;
+  display: inline-block;
+  page-break-inside: avoid; /* Keeps image and caption together */
 }
 .illustrationCaption {
   margin-top: 0.6em;
   text-indent: 0;
   text-align: center;
   font-variant: small-caps;
+  font-family: Georgia, Bookerly, Times, serif;
 }
 p.dustJacketAnnotation {
   margin-bottom: 1em;

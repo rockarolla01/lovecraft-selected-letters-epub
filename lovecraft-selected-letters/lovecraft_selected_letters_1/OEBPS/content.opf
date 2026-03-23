@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <package version="3.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
-    <dc:identifier id="BookId">urn:uuid:faa90d1f-c054-4331-a42d-e5cf288dd7ec</dc:identifier>
     <dc:language>en</dc:language>
-    <dc:title>[Main title here]</dc:title>
-    <meta property="dcterms:modified">2026-03-23T22:34:16Z</meta>
+    <dc:title>Selected Letters I, 1911-1924</dc:title>
+    <meta property="dcterms:modified">2026-03-23T23:38:46Z</meta>
+    <dc:identifier id="BookId">urn:uuid:faa90d1f-c054-4331-a42d-e5cf288dd7ec</dc:identifier>
     <meta name="Sigil version" content="2.7.0"/>
     <meta name="cover" content="x01_cover.jpg"/>
   </metadata>
@@ -16,7 +16,6 @@
     <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="Section0002.xhtml" href="Text/FrontFlap.xhtml" media-type="application/xhtml+xml"/>
     <item id="x02fa6a56-5eec-4417-b0d8-dd45719bd3e6" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
-    <item id="Section0003.xhtml" href="Text/Section0000.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
     <item id="xd05d29e9-78d7-416b-920a-f7fe525bae8a" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0004.xhtml" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
@@ -232,6 +231,8 @@
     <item id="Section0179.xhtml" href="Text/Colophon.xhtml" media-type="application/xhtml+xml"/>
     <item id="xc6e2b448-4c01-4ce3-89c0-197b95e87097" href="Text/BackFlap.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0180.xhtml" href="Text/BackCoverAnnotation.xhtml" media-type="application/xhtml+xml"/>
+    <item id="back_cover.jpg" href="Images/11_back_cover.jpg" media-type="image/jpeg"/>
+    <item id="x31c42327-88b9-40d5-bafa-63dbead6aa51" href="Text/BackCover.xhtml" media-type="application/xhtml+xml"/>
   </manifest>
   <spine>
     <itemref idref="cover.xhtml"/>
@@ -426,7 +427,7 @@
     <itemref idref="Section0179.xhtml"/>
     <itemref idref="xc6e2b448-4c01-4ce3-89c0-197b95e87097"/>
     <itemref idref="Section0180.xhtml"/>
+    <itemref idref="x31c42327-88b9-40d5-bafa-63dbead6aa51"/>
     <itemref idref="nav.xhtml" linear="no"/>
-    <itemref idref="Section0003.xhtml"/>
   </spine>
 </package>

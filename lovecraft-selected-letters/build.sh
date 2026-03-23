@@ -215,6 +215,7 @@ declare -a FILE_ORDER=(
     "OEBPS/Text/Colophon.xhtml"
     "OEBPS/Text/BackFlap.xhtml"
     "OEBPS/Text/BackCoverAnnotation.xhtml"
+    "OEBPS/Text/BackCover.xhtml"
     "OEBPS/Text/nav.xhtml"
     "OEBPS/Images/"
     "OEBPS/Styles/"
