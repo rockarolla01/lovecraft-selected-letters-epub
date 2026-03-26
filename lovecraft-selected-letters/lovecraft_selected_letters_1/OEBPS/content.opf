@@ -3,17 +3,15 @@
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
     <dc:language>en</dc:language>
     <dc:title>Selected Letters I, 1911-1924</dc:title>
-    <meta property="dcterms:modified">2026-03-23T23:38:46Z</meta>
+    <meta property="dcterms:modified">2026-03-27T00:01:36Z</meta>
     <dc:identifier id="BookId">urn:uuid:faa90d1f-c054-4331-a42d-e5cf288dd7ec</dc:identifier>
     <meta name="Sigil version" content="2.7.0"/>
     <meta name="cover" content="01_cover.jpg"/>
   </metadata>
   <manifest>
     <item id="nav.xhtml" href="Text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
-    <!-- styles -->
     <item id="sgc-nav.css" href="Styles/sgc-nav.css" media-type="text/css"/>
     <item id="Style0001.css" href="Styles/stylesheet.css" media-type="text/css"/>
-    <!-- fonts -->
     <item id="GeorgiaPro-Regular.ttf" href="Fonts/GeorgiaPro-Regular.ttf" media-type="font/ttf"/>
     <item id="bodidlybold.otf" href="Fonts/bodidlybold.otf" media-type="font/otf"/>
     <item id="Bookerly_Bold_Italic.ttf" href="Fonts/Bookerly-Bold-Italic.ttf" media-type="font/ttf"/>
@@ -26,7 +24,6 @@
     <item id="AGaramond-BoldItalic.otf" href="Fonts/AGaramond-BoldItalic.otf" media-type="font/otf"/>
     <item id="AGaramond-Italic.otf" href="Fonts/AGaramond-Italic.otf" media-type="font/otf"/>
     <item id="AGaramond-Regular.otf" href="Fonts/AGaramond-Regular.otf" media-type="font/otf"/>
-    <!-- images -->
     <item id="jpg01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
     <item id="jpg02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
     <item id="jpg03_frontispiece_hp_lovecraft.jpg" href="Images/03_frontispiece_hp_lovecraft.jpg" media-type="image/jpeg"/>
@@ -43,10 +40,10 @@
     <item id="svg03_line3.svg" href="Images/svg03_line3.svg" media-type="image/svg+xml"/>
     <item id="svg04_circled_line1.svg" href="Images/svg04_circled_line1.svg" media-type="image/svg+xml"/>
     <item id="svg05_circled_line2.svg" href="Images/svg05_circled_line2.svg" media-type="image/svg+xml"/>
-    <!-- pages -->
     <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="FrontFlap.xhtml" href="Text/FrontFlap.xhtml" media-type="application/xhtml+xml"/>
     <item id="TitlePage.xhtml" href="Text/TitlePage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Contents.xhtml" href="Text/Contents.xhtml" media-type="application/xhtml+xml"/>
     <item id="Preface.xhtml" href="Text/Preface.xhtml" media-type="application/xhtml+xml"/>
     <item id="HalfTitle.xhtml" href="Text/HalfTitle.xhtml" media-type="application/xhtml+xml"/>
     <item id="Frontispiece.xhtml" href="Text/Frontispiece.xhtml" media-type="application/xhtml+xml"/>
@@ -242,6 +239,7 @@
     <itemref idref="cover.xhtml"/>
     <itemref idref="FrontFlap.xhtml"/>
     <itemref idref="TitlePage.xhtml"/>
+    <itemref idref="Contents.xhtml"/>
     <itemref idref="Preface.xhtml"/>
     <itemref idref="HalfTitle.xhtml"/>
     <itemref idref="Frontispiece.xhtml"/>

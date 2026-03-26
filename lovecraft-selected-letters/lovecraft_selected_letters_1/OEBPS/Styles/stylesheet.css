@@ -1,4 +1,4 @@
-/*title page*/
+/* fonts */
 @font-face {
   font-family: 'BODIDLYbold';
   src: url('../Fonts/bodidlybold.otf');
@@ -117,8 +117,36 @@ p.colophonLogo {
   margin-top: 10em;
   text-align: justify;
 }
+/* contents page */
+ol.contentLettersList {
+  margin-top: 0em;
+  list-style-position: outside;
+}
+ol.contentLettersList > li {
+  padding-left: 0.5em;
+  width: 98%;
+}
+.contentLetterTitle {
+  text-indent: 0;
+  width: 90%;
+}
+.contentLetterDescr {
+  margin-left: 1em;
+}
+.contentLetterDescrLine {
+  width: 80%;
+}
+.contentLetterDescrLastLine {
+  display: inline-block;
+  width: 80%;
+}
+.contentLetterDescrPage {
+  display: inline-block;
+  width: 10%;
+  text-align: right;
+}
 
-/*main text*/
+/* main text */
 h1.prefaceFont {
   font-family: BODIDLYbold;
   text-indent: 0;
@@ -130,11 +158,21 @@ h1.prefaceFont {
 }
 .initial {
   font-family: BODIDLYbold;
-  font-size: 1.2em;
   margin: 0;
+}
+.increasedFont {
+  font-size: 125%;
 }
 div.textBody {
   text-indent: 1.2em;
+  font-feature-settings: "onum" 1;
+  line-height: 1.4;
+  text-align: justify;
+  widows: 2;
+  orphans: 2;
+}
+div.textBodyNoIndent {
+  text-indent: 0em;
   font-feature-settings: "onum" 1;
   line-height: 1.4;
   text-align: justify;
