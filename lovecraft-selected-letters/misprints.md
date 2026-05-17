@@ -1,5 +1,11 @@
 errata list ?
-
+- vii:
+  - Editorpha -> Etidorpha (though, shouldn't it be *Etidorhpa*?)
+- x:
+  - with whom explored childhood neighborhoods -> with whom **he** explored childhood neighborhoods
+  - of Kant, Schopenhauer, **Nietzche** -> Nietzsche
+- xi:
+  - origin of **Celaphais** -> Celephais
 - 3:
   - over pat **granduer** -> grandeur
   - TODO: reread 3, snippet with coffin's corner
@@ -250,6 +256,8 @@ Not fixed:
   - loath to consign one of my **condition** -> conditions
   - millenium -> seems to be a rare archaic form; usually **millennium**
   - What **has** thou wrought -> hast
+- 30:
+  - Etidorpha -> Etidorhpa?
 - 32:
   - So here I **set** scribbling -> sit?
 - 36:
