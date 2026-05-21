@@ -1,9 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <package version="3.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
-    <dc:language>en</dc:language>
+    <dc:identifier>urn:isbn:0870540343</dc:identifier>
+    <dc:subject>Letters</dc:subject>
+    <dc:subject>Letter Collection</dc:subject>
+    <dc:subject>Non Fiction</dc:subject>
+    <dc:rights>Originally published by Arkham House in 1965.</dc:rights>
+    <meta property="belongs-to-collection" id="num">Selected Letters</meta>
+    <meta refines="#num" property="collection-type">series</meta>
+    <meta refines="#num" property="group-position">1</meta>
+    <dc:description>HOWARD PHILLIPS LOVECRAFT (1890-1937) belongs among America's most distinguished writers in the domain of the macabre. His letters reveal him to have been one of the nation's most interesting epistolarians.
+
+This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21, and ends in 1924, at the time of the dissolution of his brief marriage.</dc:description>
+    <dc:publisher>Arkham House</dc:publisher>
+    <dc:creator id="cre">H. P. Lovecraft</dc:creator>
+    <meta refines="#cre" property="file-as">Lovecraft, H. P.</meta>
+    <meta refines="#cre" property="role" scheme="H. P. Lovecraft">aut</meta>
+    <dc:contributor id="con">August Derleth</dc:contributor>
+    <meta refines="#con" property="file-as">Derleth, August</meta>
+    <meta refines="#con" property="role" scheme="marc:relators">edt</meta>
+    <dc:contributor id="con001">Donald Wandrei</dc:contributor>
+    <meta refines="#con001" property="file-as">Wandrei, Donald</meta>
+    <meta refines="#con001" property="role" scheme="marc:relators">edt</meta>
     <dc:title>Selected Letters I, 1911-1924</dc:title>
-    <meta property="dcterms:modified">2026-05-17T23:51:07Z</meta>
+    <dc:language>en</dc:language>
+    <meta property="dcterms:modified">2026-05-21T08:46:40Z</meta>
     <dc:identifier id="BookId">urn:uuid:faa90d1f-c054-4331-a42d-e5cf288dd7ec</dc:identifier>
     <meta name="Sigil version" content="2.7.0"/>
     <meta name="cover" content="01_cover.jpg"/>
