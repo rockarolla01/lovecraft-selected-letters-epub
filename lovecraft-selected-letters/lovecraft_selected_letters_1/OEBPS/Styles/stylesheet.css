@@ -5,20 +5,6 @@
 }
 
 @font-face {
-  font-family: 'Hoefler Text';
-  src: url('../Fonts/hoeflertext.otf');
-}
-
-@font-face {
-  font-family: 'Scala';
-  src: url('../Fonts/Scala.otf');
-}
-@font-face {
-  font-family: 'GeorgiaPro';
-  src: url('../Fonts/GeorgiaPro-Regular.ttf');
-}
-
-@font-face {
   font-family: "Bookerly";
   src: url('../Fonts/Bookerly.ttf');
   font-weight: 400;
@@ -42,32 +28,6 @@
   font-weight: 700;
   font-style: italic;
 }
-
-@font-face {
-  font-family: "AGaramond";
-  src: url('../Fonts/AGaramond-Regular.otf');
-  font-weight: 400;
-  font-style: normal;
-}
-@font-face {
-    font-family: "AGaramond";
-    src: url('../Fonts/AGaramond-Bold.otf');
-    font-weight: 700;
-    font-style: normal;
-}
-@font-face {
-  font-family: "AGaramond";
-  src: url('../Fonts/AGaramond-Italic.otf');
-  font-weight: 400;
-  font-style: italic;
-}
-@font-face {
-  font-family: "AGaramond";
-  src: url('../Fonts/AGaramond-BoldItalic.otf');
-  font-weight: 700;
-  font-style: italic;
-}
-
 /* title page */
 div.titleBlock {
   padding: 2em;
@@ -132,9 +92,6 @@ ol.contentLettersList > li {
 }
 .contentLetterDescr {
   margin-left: 1em;
-}
-.contentLetterDescrLine {
-  width: 80%;
 }
 .contentLetterDescrLastLine {
   display: inline-block;
@@ -215,9 +172,6 @@ p, li {
   padding-left: 2.4em;
   text-indent: -2.4em;
 }
-.noPadding {
-  padding: 0;
-}
 .hidden {
   display: none;
 }
@@ -251,7 +205,7 @@ p.dustJacketAnnotation {
 .bottomMarginBig {
   margin-bottom: 1em;
 }
-.bottomMarginBiger {
+.bottomMarginBigger {
   margin-bottom: 5em;
 }
 
@@ -273,9 +227,6 @@ p.dustJacketAnnotation {
 .centerBlock {
   text-align: center;
   text-indent: 0;
-  /*width: 70%;
-  margin-left: auto;
-  margin-right: auto;*/
   margin-top: 0.6em;
   margin-bottom: 0.6em;
 }
@@ -342,11 +293,6 @@ p.letterSignature3center {
 }
 p.letterSignature3centerIndent {
   text-indent: 1.2em;
-  text-align: center;
-}
-p.letterSignature3centerRight {
-  text-indent:0;
-  margin-left: 6em;
   text-align: center;
 }
 p.letterSignature2 {
