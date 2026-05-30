@@ -419,4 +419,22 @@ div.poemLeftWide {
   margin-right: 0.2em;
   text-align: end;
 }
-
+/*errata list*/
+.errataListContainer {
+  font-family: Georgia, Bookerly, Times, serif;
+}
+div.errataGroup {
+  margin-bottom: 0.4em;
+}
+.errataHeader {
+  font-weight: bold;
+}
+ul.errataItem {
+  margin-top: 0;
+  margin-bottom: 0;
+  margin: 0;
+}
+span.errataPage {
+  font-style: italic;
+  font-weight: bold;
+}

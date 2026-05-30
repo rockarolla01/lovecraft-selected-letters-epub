@@ -1,14 +1,11 @@
 errata list ?
-- vii:
-  - Editorpha -> Etidorpha (though, shouldn't it be *Etidorhpa*?)
 - x:
   - with whom explored childhood neighborhoods -> with whom **he** explored childhood neighborhoods
   - of Kant, Schopenhauer, **Nietzche** -> Nietzsche
 - xi:
   - origin of **Celaphais** -> Celephais
 - 3:
-  - over pat **granduer** -> grandeur
-  - TODO: reread 3, snippet with coffin's corner
+  - over past **granduer** -> grandeur
 - 4:
   - H. P. Lovecraft, *a comma after the signature* -> . (might not be a mispring, just bad scan)
 - 9:
@@ -72,7 +69,7 @@ errata list ?
 - 77:
   - for his own province -> for his own province. (missing period)
   
-- 81:
+- 80:
   - concertrate -> concentrate
 - 82:
   - scintallant - scintillant
@@ -246,8 +243,12 @@ also: throughout the whole book:
 
 
 Not fixed:
+- vii:
+  - Editorpha -> Etidorpha (though, shouldn't it be *Etidorhpa*?)
+
 - 3:
   - Castillian - > Castilian
+  - TODO: reread 3, snippet with coffin's corner - It was formerly "Coffin's Corner". - known as?
 - 18
   - milenniums
 19:

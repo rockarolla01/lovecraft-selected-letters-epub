@@ -23,7 +23,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <dc:subject>Letter Collection</dc:subject>
     <dc:subject>Non Fiction</dc:subject>
     <dc:language>en</dc:language>
-    <meta property="dcterms:modified">2026-05-30T14:50:05Z</meta>
+    <meta property="dcterms:modified">2026-05-30T18:58:18Z</meta>
     <dc:rights>Originally published by Arkham House in 1965.</dc:rights>
     <dc:identifier id="BookId">urn:uuid:faa90d1f-c054-4331-a42d-e5cf288dd7ec</dc:identifier>
     <meta name="Sigil version" content="2.7.0"/>
@@ -256,6 +256,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="BackCover.xhtml" href="Text/BackCover.xhtml" media-type="application/xhtml+xml"/>
     <item id="Contents.xhtml" href="Text/Contents.xhtml" media-type="application/xhtml+xml"/>
     <item id="ncx" href="ncx/toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="ErrataList.xhtml" href="Text/ErrataList.xhtml" media-type="application/xhtml+xml"/>
   </manifest>
   <spine toc="ncx">
     <itemref idref="cover.xhtml"/>
@@ -453,6 +454,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <itemref idref="BackCoverAnnotation.xhtml"/>
     <itemref idref="BackCover.xhtml"/>
     <itemref idref="nav.xhtml" linear="no"/>
+    <itemref idref="ErrataList.xhtml"/>
   </spine>
   <guide>
     <reference type="toc" title="Table of Contents" href="Text/nav.xhtml#toc"/>
