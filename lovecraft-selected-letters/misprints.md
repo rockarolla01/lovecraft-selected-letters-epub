@@ -162,7 +162,6 @@ errata list ?
   - **Nentaconhant** Hill -> Neutaconkanut
   - From **Nentaconhant** we rambled -> Neutaconkanut
   - lordly **Nentaconhant** -> Neutaconkanut
-  - to violet AEther fade -> Æther
 - 151:
   - **On** thro' the fog we went -> on
 - 152:
@@ -205,7 +204,7 @@ errata list ?
 - 164:
   - **anticent** necropolis -> antient
 - 165:
-   - when **beatuy** had any place -> beauty
+  - when **beatuy** had any place -> beauty
   - if I **every** was young -> ever
   - **multitudious** colour -> multitudinous
 - 166:
@@ -215,7 +214,7 @@ errata list ?
 - 168:
   - sheer **eunni** grow too much -> ennui
 - 172:
-  - Meanwhil the Old **Genteleman** - Gentleman
+  - Meanwhile the Old **Genteleman** - Gentleman
 - 174:
   Well, **ta. ta**! -> ta-ta
 - 175:
@@ -231,7 +230,7 @@ errata list ?
   - charge of **Lovemen** -> Loveman
   - After **Sanuelus**' departure -> Samuelus
   - picked up my **Herodutus** -> Herodotus
-  - **magnificient** colonial section
+  - **magnificient** colonial section -> magnificent
   - **evenings's** trip to colonial -> evening's
 - 178:
   - his lofty **abole** -> abode
@@ -321,6 +320,8 @@ Not fixed:
 - 148:
   - I am grateful, as before, **of** the charity -> to
   - necrophily
+- 149:
+  - to violet AEther fade -> Æther
 - 156:
   - Grandpa **gived** him - gave
   - tiresome **varses** -> verses
