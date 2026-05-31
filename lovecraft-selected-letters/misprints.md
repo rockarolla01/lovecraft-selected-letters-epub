@@ -16,12 +16,19 @@ errata list ?
 - 16:
   - may not all mankind be a mistake—an abnormal growth—a disease **is** the system of Nature -> in
   - How arrogant of **use**, creatures of the moment -> us
+- 18
+  - for two milenniums -> millenniums
 - 19:
+  - Our physican, knowing my temperament -> physician
   - My taste in the drama was vastly improved in **1887** -> 1897
 - 21:
   - can never **by** predicted -> be
+- 29:
+  - What **has** thou wrought -> hast
 - 30:
   - **Liddel** and Scott's Greek Lexicon -> Liddell
+- 32:
+  - So here I **set** scribbling -> sit?
 - 33:
   - Brumalia—Tryout, December. By Lewis **Theoball**, Jun. -> Theobald
   - **Astrophobas**—United Amateur -> Astrophobos
@@ -248,18 +255,13 @@ Not fixed:
 - 3:
   - Castillian - > Castilian
   - TODO: reread 3, snippet with coffin's corner - It was formerly "Coffin's Corner". - known as?
-- 18
-  - milenniums
-19:
-  - physican
+
 - 29:
-  - loath to consign one of my **condition** -> conditions
+  - loath to consign one of my **condition** -> conditions <== not a misprint, "one in my condition"
   - millenium -> seems to be a rare archaic form; usually **millennium**
-  - What **has** thou wrought -> hast
+
 - 30:
   - Etidorpha -> Etidorhpa?
-- 32:
-  - So here I **set** scribbling -> sit?
 - 36:
   - L. **Theobold** - seems like Lovecraft used it occasionally along with Theobald
 - 37:

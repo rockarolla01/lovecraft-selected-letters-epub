@@ -195,7 +195,8 @@ OEBPS/Text/Colophon.xhtml
 OEBPS/Text/BackFlap.xhtml
 OEBPS/Text/BackCoverAnnotation.xhtml
 OEBPS/Text/BackCover.xhtml
-OEBPS/Text/ErrataList.xhtml
+OEBPS/Text/ErrataCorrected.xhtml
+OEBPS/Text/ErrataUncorrected.xhtml
 OEBPS/Text/nav.xhtml
 OEBPS/Images/
 OEBPS/Styles/sgc-nav.css
