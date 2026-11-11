@@ -1,0 +1,121 @@
+# Procedure plan and status
+
+The goal is a repeatable procedure: **scanned PDF → OCR → suspect detection → human review → EPUB**,
+reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and VPSs are available).
+
+## Status (last updated 2026-11-11)
+
+| Phase | Step | State |
+|---|---|---|
+| 0. Vol. 1 polish | 1. Code-only CSS/structure cleanup | **done** (fb2-books commit `14d89b3`, imported here) |
+| | 2. Automated structure check | **done**: `pipeline/check_epub.py` |
+| | 3a. Find misprints the user corrected silently (not yet in errata) | todo; needs OCR of the Vol. 1 scans |
+| | 3b. Find misprints still uncorrected in Vol. 1 | todo; can start now on the existing text |
+| | 4. OCR both Vol. 1 scans, diff against the epub (accuracy + leftover typos) | todo |
+| 1. Page prep | split spreads, de-warp, deskew (Vol. 1 only; Vol. 2 is flat) | todo |
+| 2. OCR | two engines with per-word boxes and confidences | todo |
+| 3. Text rebuild | paragraphs, de-hyphenation, page anchors, letter structure | todo |
+| 4. Suspect detection | layered detectors (below) | todo |
+| 5. Review UI | local web page with scan crops | todo |
+| 6. EPUB generation | templates from Vol. 1, errata pages, nav/ncx | todo (check/build/ncx tools exist) |
+
+**Agreed order of work:**
+1. Vol. 1 cleanup ✔
+2. Page prep + OCR, matching pages across both Vol. 1 scans
+3. Diff the OCR against the Vol. 1 epub (step 3a/4)
+4. Detectors, tested on Vol. 1
+5. Review UI
+6. Text rebuild + templates
+7. Full Vol. 2
+
+### Open questions and pending decisions
+- Whether to merge similar CSS classes (`letterSignature1/2/3/3center/…`): the user decides after
+  testing on PocketBook and Onyx.
+- Sections 0113, 0144 and 0155: signature lines had undefined classes (`letterSignature3Right/right/left`),
+  which were removed with no visual change. The user should check whether another alignment was intended.
+- VPS specs (GPU or not), which matter only for running a larger LLM.
+- Roman page anchors xix–xx are absent in Vol. 1, presumably blank pages (a `check_epub.py` WARN).
+- The `volumes/volN` layout from the README is not applied yet.
+
+## Pipeline design
+
+### Git and data
+- Commit only text: the EPUB source, `config.yaml` per volume (with PDF checksums), per-page OCR text,
+  `decisions.yaml`, and shared word lists. PDFs, images and caches are ignored.
+- Review decisions are keyed by page + word position, not line number, so re-running OCR or
+  detection keeps them.
+- Generated XHTML must be deterministic and diff-friendly.
+
+### 1. Page prep (only for scans that need it)
+- **ScanTailor Advanced** (free GUI, batch mode): splits spreads, de-warps curved pages, deskews,
+  sets margins. Scripted fallback: `page-dewarp`.
+- Output: 400–600 dpi grayscale TIFFs, plus crops of illustrations.
+- Vol. 2 pages are flat and clean: render them straight from the PDF at 300–400 dpi
+  (many pages have no image, only vector glyphs; see `sources.md`).
+
+### 2. OCR
+- **Tesseract 5** (hOCR: word boxes and confidences) plus a second, different engine on the GPU
+  (**docTR** or **Surya**). Engine disagreement and low confidence mark a suspect.
+- Two scans of the same page (Vol. 1) give up to 4 readings, plus the PDFs' poor existing
+  text layer as a weak vote:
+  - **readings disagree** → probably an OCR error (majority vote);
+  - **all agree on an odd word** → printed that way, so a misprint or a genuine rare word: the user decides.
+- Italics: free engines don't detect them reliably. Plan: measure glyph slant per word box and send
+  uncertain cases to review.
+
+### 3. Text rebuild
+- Drop running heads and folios; insert `<a id="pageN"></a>` where each page starts.
+- Paragraphs from first-line indentation; centered or odd indentation → verse / address / signature candidates.
+- **De-hyphenation:** a word split at a line end (also across a page break) is joined if the
+  joined form is in the dictionary or book vocabulary. The hyphen is kept if the hyphenated form
+  occurs elsewhere (`ape-like`, `knee-breeches`). Otherwise it goes to review.
+- Letter boundaries: `^\d+\. TO …`; heading (address/date), salutation and signature from layout.
+- Footnotes are rare (Vol. 1 has one): flag small-print blocks at the page bottom and confirm manually.
+- The intermediate result is a lightly marked-up text file the user can hand-edit before conversion.
+
+### 4. Suspect detection (layered; each suspect gets a category: likely OCR error / likely misprint / probably fine)
+- **Lexicon:** English dictionaries (US + UK) + `custom.dic` + all Vol. 1 words + public-domain
+  Lovecraft texts (Gutenberg, Wikisource) + names from his circle and fiction.
+- **OCR-confusion candidates** (`rn/m, l/1/I, cl/d, li/h, e/c`): an unknown word whose swap gives
+  a known word gets a suggestion.
+- **Masked language model** (RoBERTa/DeBERTa, GPU): flags real-word misprints where a one-letter
+  change is much more likely.
+- **Local LLM** (Ollama, Qwen 2.5 7B or Llama 3.1 8B, quantized; fits in 6 GB), instructed not to
+  modernise spelling. Accept only small edits to text that is actually there.
+- **Consistency:** the same name spelled two ways within or across volumes → flag the rarer spelling.
+- **Typography:** unbalanced quotes/brackets, missing final period, space before punctuation,
+  implausible dates, unclosed `<i>`.
+- **Web evidence:** only for unknown words that survive the above. Self-hosted **SearXNG**
+  (`"word" Lovecraft`), Wiktionary/Wikipedia APIs, Google Books Ngram. Results are cached, shown as
+  evidence, and never applied automatically.
+- **Test set:** Vol. 1's `misprints.md` is labelled data; measure detector recall on it.
+
+### 5. Review UI
+- A local web page (Flask or static HTML + JSON) showing the scan crop(s), each engine's reading,
+  suggestions and evidence.
+- Actions: **OCR error → fix** · **misprint → fix + ErrataCorrected** · **misprint → keep +
+  ErrataUncorrected (with note)** · **correct → keep + add to dictionary** · **custom edit**.
+- Keyboard-driven, sorted by confidence. Decisions go to `decisions.yaml` in git.
+
+### 6. EPUB generation
+- Jinja2 templates reproducing Vol. 1 (`docs/epub-conventions.md`): one `SectionNNNN.xhtml` per
+  letter, Contents page, errata pages generated from decisions, `nav.xhtml` → `gen_ncx.py`,
+  `content.opf`, illustration pages. Reuse `stylesheet.css` and fonts.
+- Then `check_epub.py --first-letter N`, `build_epub.py`, epubcheck.
+- Front/back matter, special symbols (Vol. 1 uses SVGs) and complex verse stay manual; the generator flags them.
+
+### Phase 0, step 3a in detail (silently corrected misprints in Vol. 1)
+1. **Printed text vs. epub (main source).** Where the scans and engines agree with each other but
+   the epub differs, it's either a correction the user made (printed `granduer` → epub `grandeur`) or
+   a leftover transcription error. Classify each one; ignore quote/dash/punctuation-only differences.
+2. **Git history (supporting).** Word-level changes to `Section*.xhtml`. Tracking starts 2026-01-22
+   ("add sources"); e.g. `fix misprint` and the commit that edited Sections 18/19/29/32.
+3. **Older drafts (supporting).** Word diffs of `lovecraft-selected-letters-1.fb2` /
+   `*_pre-epub_conversion.txt` against the current epub.
+4. Remove anything already in `misprints.md` / `ErrataCorrected` / `ErrataUncorrected`.
+5. The user reviews each item: corrected-errata / uncorrected-errata / revert (transcription error) / ignore.
+   Then regenerate the errata pages.
+
+## Hardware placement
+- **Laptop** (GTX 1660 Ti, 6 GB): ScanTailor, Tesseract, docTR/Surya, RoBERTa, a 7–8B LLM.
+- **VPS (Docker):** SearXNG (always on, cached), optionally overnight OCR batches; a 14–32B LLM only if it has a GPU.
