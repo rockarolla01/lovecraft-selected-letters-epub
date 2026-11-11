@@ -1,0 +1,162 @@
+  <section>
+   <title>
+    <p></p>
+   </title>
+   <p>date</p>
+   <p></p>
+   <p></p>
+   <empty-line/>
+   <p>My dear:—</p>
+   <empty-line/>
+   <p>a</p>
+   <p></p>
+   <empty-line/>
+   <p>I remain</p>
+   <p></p>
+  </section>
+
+   <p>POEM NAME</p>
+   <p>by AUTHOR</p>
+   <empty-line/>
+   <poem>
+    <stanza>
+     <v></v>
+     <v></v>
+     <v></v>
+     <v></v>
+     <v></v>
+     <v></v>
+     <v></v>
+     <v></v>
+    </stanza>
+   </poem>
+   <empty-line>
+
+   <cite>
+    <p></p>
+    <p></p>
+    <p></p>
+   </cite>
+   <empty-line/>
+
+<emphasis>
+<subtitle>
+<sup>
+
+   <empty-line/>
+   <p>* * * * *</p>
+   <empty-line/>
+
+
+  <section>
+   <title>
+    <p>Illustrations</p>
+   </title>
+  </section>
+  
+  <section>
+   <title>
+    <p>Illustrations</p>
+   </title>
+   <image l:href="#letter591.jpg"/>
+   <p>Specimen pages of Lovecraft letters</p>
+   <empty-line/>
+   <image l:href="#letter592.jpg"/>
+  </section>
+
+NOTES:
+blo ods - p 314
+song - p 332
+
+Lo - hello ?
+
+ancient ancestor - дряхлый предок
+
+— long dash - Alt + 0151
+' ' - nbsp
+ë - eng
+ā Ā ("A with macron")
+Ī, ī - I with macron
+Í, í (i-acute)
+é
+ö
+
+½
+¼
+⅛
+×
+
+- remove nbsp
+- remove double space
+- poems with title? - no titles for poems
+- text-author has a date - date supported for poems only
+- no empty line after the poem
+
+&#769; - accent (after the letter) - бо́льшую
+
+----
+Pics:
+
+</empty-line>
+<image />
+<p>optional caption</p>
+</empty-line>
+
+   <image l:href="#H._P._Lovecraft_Portrait_June_1934.png"/>
+   <p><emphasis>H. P. Lovecraft</emphasis></p>
+
+----
+
+
+
+αταραχια
+Α α, Β β, Γ γ, Δ δ, Ε ε, Ζ ζ, Η η, Θ θ, Ι ι, Κ κ, Λ λ, Μ μ, Ν ν, Ξ ξ, Ο ο, Π π, Ρ ρ, Σ σ ς, Τ τ, Υ υ, Φ φ, Χ χ, Ψ ψ, Ω ω
+
+Meroë
+ö
+v̇
+&#729; - standalone above dot
+&#775; - dot above
+
+How to proofread:
+- Check original for </emphasis>
+- Check original for long dashes
+- Check that formats is consistent (same pattern of empty lines, etc)
+
+__PIC__
+
+
+----
+103 - форматирование текстовый блоков по центру
+(напр: FRANK BELKNAP LONG, JR. и звездочки тоже)
+   <empty-line/>
+   <p>GOD SAVE THE KING</p>
+   <empty-line/>
+
+
+
+---
+ 
+  
+ 
+-
+
+
+
+  [a-zA-Z0-9]
+  [а-яА-Я0-9]
+
+.  
+,  
+:  
+;  
+?  
+!  
+–  
+-  
+"T - 'T
+ —
+— 
+<p></p>
+><
+не ставить пробелы в многоточиях?

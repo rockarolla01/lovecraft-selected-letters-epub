@@ -1,0 +1,7 @@
+# python environment for the OCR/epub pipeline
+.venv/
+__pycache__/
+
+# large binary sources and regenerable intermediates (kept out of git)
+pdf_source/
+*.pdf

@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="3.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:identifier>urn:isbn:0870540343</dc:identifier>
+    <dc:description>HOWARD PHILLIPS LOVECRAFT (1890-1937) belongs among America's most distinguished writers in the domain of the macabre. His letters reveal him to have been one of the nation's most interesting epistolarians.
+
+This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21, and ends in 1924, at the time of the dissolution of his brief marriage.</dc:description>
+    <dc:publisher>Arkham House</dc:publisher>
+    <dc:creator id="cre">H. P. Lovecraft</dc:creator>
+    <meta refines="#cre" property="file-as">Lovecraft, H. P.</meta>
+    <meta refines="#cre" property="role" scheme="marc:relators">aut</meta>
+    <dc:contributor id="con">August Derleth</dc:contributor>
+    <meta refines="#con" property="file-as">Derleth, August</meta>
+    <meta refines="#con" property="role" scheme="marc:relators">edt</meta>
+    <dc:contributor id="con001">Donald Wandrei</dc:contributor>
+    <meta refines="#con001" property="file-as">Wandrei, Donald</meta>
+    <meta refines="#con001" property="role" scheme="marc:relators">edt</meta>
+    <dc:title>Selected Letters I, 1911-1924</dc:title>
+    <meta property="belongs-to-collection" id="num">Selected Letters</meta>
+    <meta refines="#num" property="collection-type">series</meta>
+    <meta refines="#num" property="group-position">1</meta>
+    <dc:subject>Letters</dc:subject>
+    <dc:subject>Letter Collection</dc:subject>
+    <dc:subject>Non Fiction</dc:subject>
+    <dc:language>en</dc:language>
+    <meta property="dcterms:modified">2026-05-31T21:03:23Z</meta>
+    <dc:rights>Originally published by Arkham House in 1965.</dc:rights>
+    <dc:identifier id="BookId">urn:uuid:faa90d1f-c054-4331-a42d-e5cf288dd7ec</dc:identifier>
+    <meta name="Sigil version" content="2.7.0"/>
+    <meta name="cover" content="01_cover.jpg"/>
+  </metadata>
+  <manifest>
+    <item id="nav.xhtml" href="Text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="sgc-nav.css" href="Styles/sgc-nav.css" media-type="text/css"/>
+    <item id="Style0001.css" href="Styles/stylesheet.css" media-type="text/css"/>
+    <item id="bodidlybold.otf" href="Fonts/bodidlybold.otf" media-type="font/otf"/>
+    <item id="Bookerly_Bold_Italic.ttf" href="Fonts/Bookerly-Bold-Italic.ttf" media-type="font/ttf"/>
+    <item id="Bookerly_Bold.ttf" href="Fonts/Bookerly-Bold.ttf" media-type="font/ttf"/>
+    <item id="Bookerly_Italic.ttf" href="Fonts/Bookerly-Italic.ttf" media-type="font/ttf"/>
+    <item id="Bookerly.ttf" href="Fonts/Bookerly.ttf" media-type="font/ttf"/>
+    <item id="jpg01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="jpg02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
+    <item id="jpg03_frontispiece_hp_lovecraft.jpg" href="Images/03_frontispiece_hp_lovecraft.jpg" media-type="image/jpeg"/>
+    <item id="jpg04_letter_specimen1.jpg" href="Images/04_letter_specimen1.jpg" media-type="image/jpeg"/>
+    <item id="jpg05_letter_specimen2.jpg" href="Images/05_letter_specimen2.jpg" media-type="image/jpeg"/>
+    <item id="jpg06_letter_specimen3.jpg" href="Images/06_letter_specimen3.jpg" media-type="image/jpeg"/>
+    <item id="jpg07_alfred_galpin.jpg" href="Images/07_alfred_galpin.jpg" media-type="image/jpeg"/>
+    <item id="jpg08_lovecraft_in_boston.jpg" href="Images/08_lovecraft_in_boston.jpg" media-type="image/jpeg"/>
+    <item id="jpg09_lovecraft_silhouette.jpg" href="Images/09_lovecraft_silhouette.jpg" media-type="image/jpeg"/>
+    <item id="jpg10_letter166_symbols.jpg" href="Images/10_letter166_symbols.jpg" media-type="image/jpeg"/>
+    <item id="jpg11_back_cover.jpg" href="Images/11_back_cover.jpg" media-type="image/jpeg"/>
+    <item id="svg01_line1.svg" href="Images/svg01_line1.svg" media-type="image/svg+xml"/>
+    <item id="svg02_line2.svg" href="Images/svg02_line2.svg" media-type="image/svg+xml"/>
+    <item id="svg03_line3.svg" href="Images/svg03_line3.svg" media-type="image/svg+xml"/>
+    <item id="svg04_circled_line1.svg" href="Images/svg04_circled_line1.svg" media-type="image/svg+xml"/>
+    <item id="svg05_circled_line2.svg" href="Images/svg05_circled_line2.svg" media-type="image/svg+xml"/>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="FrontFlap.xhtml" href="Text/FrontFlap.xhtml" media-type="application/xhtml+xml"/>
+    <item id="TitlePage.xhtml" href="Text/TitlePage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Preface.xhtml" href="Text/Preface.xhtml" media-type="application/xhtml+xml"/>
+    <item id="HalfTitle.xhtml" href="Text/HalfTitle.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Frontispiece.xhtml" href="Text/Frontispiece.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0002.xhtml" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0003.xhtml" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0004.xhtml" href="Text/Section0004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0005.xhtml" href="Text/Section0005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0006.xhtml" href="Text/Section0006.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0007.xhtml" href="Text/Section0007.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0008.xhtml" href="Text/Section0008.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0009.xhtml" href="Text/Section0009.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0010.xhtml" href="Text/Section0010.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0011.xhtml" href="Text/Section0011.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0012.xhtml" href="Text/Section0012.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0013.xhtml" href="Text/Section0013.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0014.xhtml" href="Text/Section0014.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0015.xhtml" href="Text/Section0015.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0016.xhtml" href="Text/Section0016.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0017.xhtml" href="Text/Section0017.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0018.xhtml" href="Text/Section0018.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0019.xhtml" href="Text/Section0019.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0020.xhtml" href="Text/Section0020.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0021.xhtml" href="Text/Section0021.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0022.xhtml" href="Text/Section0022.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0023.xhtml" href="Text/Section0023.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0024.xhtml" href="Text/Section0024.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0025.xhtml" href="Text/Section0025.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0026.xhtml" href="Text/Section0026.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0027.xhtml" href="Text/Section0027.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0028.xhtml" href="Text/Section0028.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0029.xhtml" href="Text/Section0029.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0030.xhtml" href="Text/Section0030.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0031.xhtml" href="Text/Section0031.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0032.xhtml" href="Text/Section0032.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0033.xhtml" href="Text/Section0033.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0034.xhtml" href="Text/Section0034.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0035.xhtml" href="Text/Section0035.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0036.xhtml" href="Text/Section0036.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0037.xhtml" href="Text/Section0037.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0038.xhtml" href="Text/Section0038.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0039.xhtml" href="Text/Section0039.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0040.xhtml" href="Text/Section0040.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0041.xhtml" href="Text/Section0041.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0042.xhtml" href="Text/Section0042.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0043.xhtml" href="Text/Section0043.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0044.xhtml" href="Text/Section0044.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0045.xhtml" href="Text/Section0045.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0046.xhtml" href="Text/Section0046.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0047.xhtml" href="Text/Section0047.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0048.xhtml" href="Text/Section0048.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0049.xhtml" href="Text/Section0049.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0050.xhtml" href="Text/Section0050.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0051.xhtml" href="Text/Section0051.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0052.xhtml" href="Text/Section0052.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0053.xhtml" href="Text/Section0053.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0054.xhtml" href="Text/Section0054.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0055.xhtml" href="Text/Section0055.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0056.xhtml" href="Text/Section0056.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0057.xhtml" href="Text/Section0057.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0058.xhtml" href="Text/Section0058.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0059.xhtml" href="Text/Section0059.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicSpecimenOfLetters1.xhtml" href="Text/PicSpecimenOfLetters1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0060.xhtml" href="Text/Section0060.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0061.xhtml" href="Text/Section0061.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0062.xhtml" href="Text/Section0062.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0063.xhtml" href="Text/Section0063.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0064.xhtml" href="Text/Section0064.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0065.xhtml" href="Text/Section0065.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0066.xhtml" href="Text/Section0066.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0067.xhtml" href="Text/Section0067.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0068.xhtml" href="Text/Section0068.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0069.xhtml" href="Text/Section0069.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0070.xhtml" href="Text/Section0070.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0071.xhtml" href="Text/Section0071.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0072.xhtml" href="Text/Section0072.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0073.xhtml" href="Text/Section0073.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0074.xhtml" href="Text/Section0074.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0075.xhtml" href="Text/Section0075.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0076.xhtml" href="Text/Section0076.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0077.xhtml" href="Text/Section0077.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0078.xhtml" href="Text/Section0078.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0079.xhtml" href="Text/Section0079.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0080.xhtml" href="Text/Section0080.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0081.xhtml" href="Text/Section0081.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0082.xhtml" href="Text/Section0082.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0083.xhtml" href="Text/Section0083.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0084.xhtml" href="Text/Section0084.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0085.xhtml" href="Text/Section0085.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0086.xhtml" href="Text/Section0086.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0087.xhtml" href="Text/Section0087.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0088.xhtml" href="Text/Section0088.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0089.xhtml" href="Text/Section0089.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0090.xhtml" href="Text/Section0090.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0091.xhtml" href="Text/Section0091.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0092.xhtml" href="Text/Section0092.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0093.xhtml" href="Text/Section0093.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0094.xhtml" href="Text/Section0094.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0095.xhtml" href="Text/Section0095.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0096.xhtml" href="Text/Section0096.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0097.xhtml" href="Text/Section0097.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0098.xhtml" href="Text/Section0098.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0099.xhtml" href="Text/Section0099.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0100.xhtml" href="Text/Section0100.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0101.xhtml" href="Text/Section0101.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0102.xhtml" href="Text/Section0102.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0103.xhtml" href="Text/Section0103.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0104.xhtml" href="Text/Section0104.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0105.xhtml" href="Text/Section0105.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0106.xhtml" href="Text/Section0106.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0107.xhtml" href="Text/Section0107.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0108.xhtml" href="Text/Section0108.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0109.xhtml" href="Text/Section0109.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0110.xhtml" href="Text/Section0110.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicSpecimenOfLetters2.xhtml" href="Text/PicSpecimenOfLetters2.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicAlfredGalpin.xhtml" href="Text/PicAlfredGalpin.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0111.xhtml" href="Text/Section0111.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0112.xhtml" href="Text/Section0112.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0113.xhtml" href="Text/Section0113.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0114.xhtml" href="Text/Section0114.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0115.xhtml" href="Text/Section0115.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0116.xhtml" href="Text/Section0116.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0117.xhtml" href="Text/Section0117.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0118.xhtml" href="Text/Section0118.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0119.xhtml" href="Text/Section0119.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0120.xhtml" href="Text/Section0120.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0121.xhtml" href="Text/Section0121.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0122.xhtml" href="Text/Section0122.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0123.xhtml" href="Text/Section0123.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0124.xhtml" href="Text/Section0124.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0125.xhtml" href="Text/Section0125.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0126.xhtml" href="Text/Section0126.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0127.xhtml" href="Text/Section0127.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0128.xhtml" href="Text/Section0128.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0129.xhtml" href="Text/Section0129.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0130.xhtml" href="Text/Section0130.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0131.xhtml" href="Text/Section0131.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0132.xhtml" href="Text/Section0132.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0133.xhtml" href="Text/Section0133.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0134.xhtml" href="Text/Section0134.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0135.xhtml" href="Text/Section0135.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0136.xhtml" href="Text/Section0136.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0137.xhtml" href="Text/Section0137.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0138.xhtml" href="Text/Section0138.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0139.xhtml" href="Text/Section0139.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0140.xhtml" href="Text/Section0140.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0141.xhtml" href="Text/Section0141.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0142.xhtml" href="Text/Section0142.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0143.xhtml" href="Text/Section0143.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0144.xhtml" href="Text/Section0144.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0145.xhtml" href="Text/Section0145.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0146.xhtml" href="Text/Section0146.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0147.xhtml" href="Text/Section0147.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0148.xhtml" href="Text/Section0148.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0149.xhtml" href="Text/Section0149.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0150.xhtml" href="Text/Section0150.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0151.xhtml" href="Text/Section0151.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0152.xhtml" href="Text/Section0152.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0153.xhtml" href="Text/Section0153.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0154.xhtml" href="Text/Section0154.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0155.xhtml" href="Text/Section0155.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0156.xhtml" href="Text/Section0156.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0157.xhtml" href="Text/Section0157.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0158.xhtml" href="Text/Section0158.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0159.xhtml" href="Text/Section0159.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0160.xhtml" href="Text/Section0160.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicLovecraftInBoston.xhtml" href="Text/PicLovecraftInBoston.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicLovecraftSilhouette.xhtml" href="Text/PicLovecraftSilhouette.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0161.xhtml" href="Text/Section0161.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0162.xhtml" href="Text/Section0162.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0163.xhtml" href="Text/Section0163.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0164.xhtml" href="Text/Section0164.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0165.xhtml" href="Text/Section0165.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0166.xhtml" href="Text/Section0166.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0167.xhtml" href="Text/Section0167.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0168.xhtml" href="Text/Section0168.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0169.xhtml" href="Text/Section0169.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0170.xhtml" href="Text/Section0170.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0171.xhtml" href="Text/Section0171.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0172.xhtml" href="Text/Section0172.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0173.xhtml" href="Text/Section0173.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0174.xhtml" href="Text/Section0174.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0175.xhtml" href="Text/Section0175.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0176.xhtml" href="Text/Section0176.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0177.xhtml" href="Text/Section0177.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0178.xhtml" href="Text/Section0178.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Colophon.xhtml" href="Text/Colophon.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackFlap.xhtml" href="Text/BackFlap.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackCoverAnnotation.xhtml" href="Text/BackCoverAnnotation.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackCover.xhtml" href="Text/BackCover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Contents.xhtml" href="Text/Contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="ncx/toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="ErrataList.xhtml" href="Text/ErrataCorrected.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Section0179.xhtml" href="Text/ErrataUncorrected.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="FrontFlap.xhtml"/>
+    <itemref idref="TitlePage.xhtml"/>
+    <itemref idref="Contents.xhtml"/>
+    <itemref idref="Preface.xhtml"/>
+    <itemref idref="HalfTitle.xhtml"/>
+    <itemref idref="Frontispiece.xhtml"/>
+    <itemref idref="Section0001.xhtml"/>
+    <itemref idref="Section0002.xhtml"/>
+    <itemref idref="Section0003.xhtml"/>
+    <itemref idref="Section0004.xhtml"/>
+    <itemref idref="Section0005.xhtml"/>
+    <itemref idref="Section0006.xhtml"/>
+    <itemref idref="Section0007.xhtml"/>
+    <itemref idref="Section0008.xhtml"/>
+    <itemref idref="Section0009.xhtml"/>
+    <itemref idref="Section0010.xhtml"/>
+    <itemref idref="Section0011.xhtml"/>
+    <itemref idref="Section0012.xhtml"/>
+    <itemref idref="Section0013.xhtml"/>
+    <itemref idref="Section0014.xhtml"/>
+    <itemref idref="Section0015.xhtml"/>
+    <itemref idref="Section0016.xhtml"/>
+    <itemref idref="Section0017.xhtml"/>
+    <itemref idref="Section0018.xhtml"/>
+    <itemref idref="Section0019.xhtml"/>
+    <itemref idref="Section0020.xhtml"/>
+    <itemref idref="Section0021.xhtml"/>
+    <itemref idref="Section0022.xhtml"/>
+    <itemref idref="Section0023.xhtml"/>
+    <itemref idref="Section0024.xhtml"/>
+    <itemref idref="Section0025.xhtml"/>
+    <itemref idref="Section0026.xhtml"/>
+    <itemref idref="Section0027.xhtml"/>
+    <itemref idref="Section0028.xhtml"/>
+    <itemref idref="Section0029.xhtml"/>
+    <itemref idref="Section0030.xhtml"/>
+    <itemref idref="Section0031.xhtml"/>
+    <itemref idref="Section0032.xhtml"/>
+    <itemref idref="Section0033.xhtml"/>
+    <itemref idref="Section0034.xhtml"/>
+    <itemref idref="Section0035.xhtml"/>
+    <itemref idref="Section0036.xhtml"/>
+    <itemref idref="Section0037.xhtml"/>
+    <itemref idref="Section0038.xhtml"/>
+    <itemref idref="Section0039.xhtml"/>
+    <itemref idref="Section0040.xhtml"/>
+    <itemref idref="Section0041.xhtml"/>
+    <itemref idref="Section0042.xhtml"/>
+    <itemref idref="Section0043.xhtml"/>
+    <itemref idref="Section0044.xhtml"/>
+    <itemref idref="Section0045.xhtml"/>
+    <itemref idref="Section0046.xhtml"/>
+    <itemref idref="Section0047.xhtml"/>
+    <itemref idref="Section0048.xhtml"/>
+    <itemref idref="Section0049.xhtml"/>
+    <itemref idref="Section0050.xhtml"/>
+    <itemref idref="Section0051.xhtml"/>
+    <itemref idref="Section0052.xhtml"/>
+    <itemref idref="Section0053.xhtml"/>
+    <itemref idref="Section0054.xhtml"/>
+    <itemref idref="Section0055.xhtml"/>
+    <itemref idref="Section0056.xhtml"/>
+    <itemref idref="Section0057.xhtml"/>
+    <itemref idref="Section0058.xhtml"/>
+    <itemref idref="Section0059.xhtml"/>
+    <itemref idref="PicSpecimenOfLetters1.xhtml"/>
+    <itemref idref="Section0060.xhtml"/>
+    <itemref idref="Section0061.xhtml"/>
+    <itemref idref="Section0062.xhtml"/>
+    <itemref idref="Section0063.xhtml"/>
+    <itemref idref="Section0064.xhtml"/>
+    <itemref idref="Section0065.xhtml"/>
+    <itemref idref="Section0066.xhtml"/>
+    <itemref idref="Section0067.xhtml"/>
+    <itemref idref="Section0068.xhtml"/>
+    <itemref idref="Section0069.xhtml"/>
+    <itemref idref="Section0070.xhtml"/>
+    <itemref idref="Section0071.xhtml"/>
+    <itemref idref="Section0072.xhtml"/>
+    <itemref idref="Section0073.xhtml"/>
+    <itemref idref="Section0074.xhtml"/>
+    <itemref idref="Section0075.xhtml"/>
+    <itemref idref="Section0076.xhtml"/>
+    <itemref idref="Section0077.xhtml"/>
+    <itemref idref="Section0078.xhtml"/>
+    <itemref idref="Section0079.xhtml"/>
+    <itemref idref="Section0080.xhtml"/>
+    <itemref idref="Section0081.xhtml"/>
+    <itemref idref="Section0082.xhtml"/>
+    <itemref idref="Section0083.xhtml"/>
+    <itemref idref="Section0084.xhtml"/>
+    <itemref idref="Section0085.xhtml"/>
+    <itemref idref="Section0086.xhtml"/>
+    <itemref idref="Section0087.xhtml"/>
+    <itemref idref="Section0088.xhtml"/>
+    <itemref idref="Section0089.xhtml"/>
+    <itemref idref="Section0090.xhtml"/>
+    <itemref idref="Section0091.xhtml"/>
+    <itemref idref="Section0092.xhtml"/>
+    <itemref idref="Section0093.xhtml"/>
+    <itemref idref="Section0094.xhtml"/>
+    <itemref idref="Section0095.xhtml"/>
+    <itemref idref="Section0096.xhtml"/>
+    <itemref idref="Section0097.xhtml"/>
+    <itemref idref="Section0098.xhtml"/>
+    <itemref idref="Section0099.xhtml"/>
+    <itemref idref="Section0100.xhtml"/>
+    <itemref idref="Section0101.xhtml"/>
+    <itemref idref="Section0102.xhtml"/>
+    <itemref idref="Section0103.xhtml"/>
+    <itemref idref="Section0104.xhtml"/>
+    <itemref idref="Section0105.xhtml"/>
+    <itemref idref="Section0106.xhtml"/>
+    <itemref idref="Section0107.xhtml"/>
+    <itemref idref="Section0108.xhtml"/>
+    <itemref idref="Section0109.xhtml"/>
+    <itemref idref="Section0110.xhtml"/>
+    <itemref idref="PicSpecimenOfLetters2.xhtml"/>
+    <itemref idref="PicAlfredGalpin.xhtml"/>
+    <itemref idref="Section0111.xhtml"/>
+    <itemref idref="Section0112.xhtml"/>
+    <itemref idref="Section0113.xhtml"/>
+    <itemref idref="Section0114.xhtml"/>
+    <itemref idref="Section0115.xhtml"/>
+    <itemref idref="Section0116.xhtml"/>
+    <itemref idref="Section0117.xhtml"/>
+    <itemref idref="Section0118.xhtml"/>
+    <itemref idref="Section0119.xhtml"/>
+    <itemref idref="Section0120.xhtml"/>
+    <itemref idref="Section0121.xhtml"/>
+    <itemref idref="Section0122.xhtml"/>
+    <itemref idref="Section0123.xhtml"/>
+    <itemref idref="Section0124.xhtml"/>
+    <itemref idref="Section0125.xhtml"/>
+    <itemref idref="Section0126.xhtml"/>
+    <itemref idref="Section0127.xhtml"/>
+    <itemref idref="Section0128.xhtml"/>
+    <itemref idref="Section0129.xhtml"/>
+    <itemref idref="Section0130.xhtml"/>
+    <itemref idref="Section0131.xhtml"/>
+    <itemref idref="Section0132.xhtml"/>
+    <itemref idref="Section0133.xhtml"/>
+    <itemref idref="Section0134.xhtml"/>
+    <itemref idref="Section0135.xhtml"/>
+    <itemref idref="Section0136.xhtml"/>
+    <itemref idref="Section0137.xhtml"/>
+    <itemref idref="Section0138.xhtml"/>
+    <itemref idref="Section0139.xhtml"/>
+    <itemref idref="Section0140.xhtml"/>
+    <itemref idref="Section0141.xhtml"/>
+    <itemref idref="Section0142.xhtml"/>
+    <itemref idref="Section0143.xhtml"/>
+    <itemref idref="Section0144.xhtml"/>
+    <itemref idref="Section0145.xhtml"/>
+    <itemref idref="Section0146.xhtml"/>
+    <itemref idref="Section0147.xhtml"/>
+    <itemref idref="Section0148.xhtml"/>
+    <itemref idref="Section0149.xhtml"/>
+    <itemref idref="Section0150.xhtml"/>
+    <itemref idref="Section0151.xhtml"/>
+    <itemref idref="Section0152.xhtml"/>
+    <itemref idref="Section0153.xhtml"/>
+    <itemref idref="Section0154.xhtml"/>
+    <itemref idref="Section0155.xhtml"/>
+    <itemref idref="Section0156.xhtml"/>
+    <itemref idref="Section0157.xhtml"/>
+    <itemref idref="Section0158.xhtml"/>
+    <itemref idref="Section0159.xhtml"/>
+    <itemref idref="Section0160.xhtml"/>
+    <itemref idref="PicLovecraftInBoston.xhtml"/>
+    <itemref idref="PicLovecraftSilhouette.xhtml"/>
+    <itemref idref="Section0161.xhtml"/>
+    <itemref idref="Section0162.xhtml"/>
+    <itemref idref="Section0163.xhtml"/>
+    <itemref idref="Section0164.xhtml"/>
+    <itemref idref="Section0165.xhtml"/>
+    <itemref idref="Section0166.xhtml"/>
+    <itemref idref="Section0167.xhtml"/>
+    <itemref idref="Section0168.xhtml"/>
+    <itemref idref="Section0169.xhtml"/>
+    <itemref idref="Section0170.xhtml"/>
+    <itemref idref="Section0171.xhtml"/>
+    <itemref idref="Section0172.xhtml"/>
+    <itemref idref="Section0173.xhtml"/>
+    <itemref idref="Section0174.xhtml"/>
+    <itemref idref="Section0175.xhtml"/>
+    <itemref idref="Section0176.xhtml"/>
+    <itemref idref="Section0177.xhtml"/>
+    <itemref idref="Section0178.xhtml"/>
+    <itemref idref="Colophon.xhtml"/>
+    <itemref idref="BackFlap.xhtml"/>
+    <itemref idref="BackCoverAnnotation.xhtml"/>
+    <itemref idref="BackCover.xhtml"/>
+    <itemref idref="nav.xhtml" linear="no"/>
+    <itemref idref="ErrataList.xhtml"/>
+    <itemref idref="Section0179.xhtml"/>
+  </spine>
+  <guide>
+    <reference type="toc" title="Table of Contents" href="Text/nav.xhtml#toc"/>
+    <reference type="cover" title="Cover" href="Text/cover.xhtml"/>
+  </guide>
+</package>
