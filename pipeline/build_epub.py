@@ -26,8 +26,9 @@ def main():
     )
     ordered = []
     if args.order:
-        for line in open(args.order, encoding="utf-8"):
-            e = line.strip()
+        with open(args.order, encoding="utf-8") as f:
+            entries = [line.strip() for line in f]
+        for e in entries:
             if not e or e == "mimetype":
                 continue
             match = [f for f in all_files if f.startswith(e)] if e.endswith("/") else [f for f in all_files if f == e]

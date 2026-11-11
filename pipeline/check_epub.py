@@ -59,7 +59,8 @@ class Report:
 
 
 def parse_css(path):
-    text = open(path, encoding="utf-8").read()
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
     text = re.sub(r"/\*.*?\*/", "", text, flags=re.S)
     classes, props = set(), []
     for sel, body in re.findall(r"([^{}]+)\{([^{}]*)\}", text):
