@@ -1,0 +1,61 @@
+# Lovecraft — Selected Letters → EPUB
+
+Builds proof-read EPUBs of H. P. Lovecraft, *Selected Letters* (Arkham House, vols. 1–5) from
+scanned PDFs. Vol. 1 was made by hand (Sigil) and is the **reference** for layout, CSS, structure
+and vocabulary. Vols. 2–5 are to be produced by a semi-automatic pipeline
+(OCR → suspect detection → human review → EPUB), still under development.
+
+Read before starting work:
+- @docs/plan.md: the agreed procedure, phases, and **current status / next steps**
+- @docs/sources.md: what each source PDF actually contains (resolution, curvature, quirks)
+- @docs/epub-conventions.md: the Vol. 1 EPUB structure every generated volume must follow
+
+## Repository layout
+
+```
+lovecraft-selected-letters-1/        Vol. 1 (letters 1–178)
+  lovecraft_selected_letters_1/      unpacked EPUB source (mimetype, META-INF/, OEBPS/), tracked in git
+  epub_files.txt                     zip order for the build
+  misprints.md                       working errata notes (source for the Errata*.xhtml pages)
+  custom.dic                         Lovecraft-specific words (spell-check whitelist)
+  *.fb2, *_pre-epub_conversion.txt   earlier drafts of the Vol. 1 text (FictionBook stage)
+  build.sh / extract.sh / merge.sh   original bash utilities (build.sh needs `zip`)
+  pdf_source/, epubcheck-5.3.0/, *.epub   NOT in git (ignored)
+lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
+  draft.txt                          hand-typed start of the Vol. 2 text
+  pdf_source/                        NOT in git
+pipeline/                            Python tools shared by all volumes (see below)
+assets/                              Sigil/epub tips (epub_tips.txt), Sigil section template
+```
+
+The README's "volumes/volN" layout is *planned*, not done. Don't restructure without asking.
+
+## Commands (run from the repo root; Windows, Git Bash)
+
+```bash
+.venv/Scripts/python -I pipeline/check_epub.py lovecraft-selected-letters-1/lovecraft_selected_letters_1 [--first-letter 179]
+.venv/Scripts/python -I pipeline/gen_ncx.py   lovecraft-selected-letters-1/lovecraft_selected_letters_1   # after nav.xhtml changes
+cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_epub.py \
+    lovecraft_selected_letters_1 lovecraft_selected_letters_1.epub --order epub_files.txt
+java -jar epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
+.venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
+```
+
+The `/epub-check-build` skill runs the whole check → build → epubcheck sequence.
+If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip install pymupdf`.
+
+## Environment
+
+- Windows 11, Python 3.13, Java 21, Calibre, WSL, Docker. GPU: GTX 1660 Ti, 6 GB.
+  The user also has VPSs (GPU availability unknown; ask before relying on one).
+- Not installed yet: Tesseract, ImageMagick, ScanTailor, Ollama, SearXNG.
+- **No `zip` in Git Bash**: use `pipeline/build_epub.py`, not `build.sh`. Running `build.sh` here
+  deletes the existing .epub before failing.
+- **`git push` fails with an SSL error** under the default openssl backend. Use
+  `git -c http.sslBackend=schannel push ...`.
+- `sed -i` in Git Bash rewrites CRLF files as LF. Git normalises them (autocrlf=input), so diffs
+  stay small, but use Python with `newline=""` when line endings matter (e.g. `epub_files.txt`).
+- Python stdout is cp1251 by default: `sys.stdout.reconfigure(encoding="utf-8")` when printing book text.
+- The Bash tool fails on commands containing Cyrillic file names. Use PowerShell for those.
+
+Rules that always apply are in `.claude/rules/` (proof-reading policy, git workflow, EPUB source editing).
