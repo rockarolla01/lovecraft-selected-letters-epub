@@ -209,9 +209,6 @@ p.dustJacketAnnotation {
   margin-bottom: 5em;
 }
 
-.noMargin {
-  margin: 0;
-}
 .alignCenter {
   display: block;
   text-align: center;
@@ -381,7 +378,6 @@ div.poemLeftWide {
 /* for letter 161 only - support of a big 3-line curly brace */
 .poemTabularBlock {
   display: table;
-  width1: 100%;
   border-collapse: collapse;
 }
 .poemTabularBlockRow {
@@ -389,14 +385,12 @@ div.poemLeftWide {
 }
 .poemTabularBlockCell {
   display: table-cell;
-  paddint: 0em;
   vertical-align: middle;
 }
 .threeLineCurlyBracket {
   padding-left: 0.5rem;
   font-size: 360%;
   top: -0.1rem;
-  position1: relative;
   line-height: 1;
   font-weight: 100;
 }
@@ -430,8 +424,6 @@ div.errataGroup {
   font-weight: bold;
 }
 ul.errataItem {
-  margin-top: 0;
-  margin-bottom: 0;
   margin: 0;
 }
 span.errataPage {

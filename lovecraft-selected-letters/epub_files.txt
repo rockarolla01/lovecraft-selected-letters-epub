@@ -198,6 +198,7 @@ OEBPS/Text/BackCover.xhtml
 OEBPS/Text/ErrataCorrected.xhtml
 OEBPS/Text/ErrataUncorrected.xhtml
 OEBPS/Text/nav.xhtml
+OEBPS/ncx/toc.ncx
 OEBPS/Images/
 OEBPS/Styles/sgc-nav.css
 OEBPS/Styles/stylesheet.css

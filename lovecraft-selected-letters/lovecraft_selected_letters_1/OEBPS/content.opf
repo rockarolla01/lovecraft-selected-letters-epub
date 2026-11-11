@@ -33,18 +33,11 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="nav.xhtml" href="Text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
     <item id="sgc-nav.css" href="Styles/sgc-nav.css" media-type="text/css"/>
     <item id="Style0001.css" href="Styles/stylesheet.css" media-type="text/css"/>
-    <item id="GeorgiaPro-Regular.ttf" href="Fonts/GeorgiaPro-Regular.ttf" media-type="font/ttf"/>
     <item id="bodidlybold.otf" href="Fonts/bodidlybold.otf" media-type="font/otf"/>
     <item id="Bookerly_Bold_Italic.ttf" href="Fonts/Bookerly-Bold-Italic.ttf" media-type="font/ttf"/>
     <item id="Bookerly_Bold.ttf" href="Fonts/Bookerly-Bold.ttf" media-type="font/ttf"/>
     <item id="Bookerly_Italic.ttf" href="Fonts/Bookerly-Italic.ttf" media-type="font/ttf"/>
     <item id="Bookerly.ttf" href="Fonts/Bookerly.ttf" media-type="font/ttf"/>
-    <item id="hoeflertext.otf" href="Fonts/hoeflertext.otf" media-type="font/otf"/>
-    <item id="Scala.otf" href="Fonts/Scala.otf" media-type="font/otf"/>
-    <item id="AGaramond-Bold.otf" href="Fonts/AGaramond-Bold.otf" media-type="font/otf"/>
-    <item id="AGaramond-BoldItalic.otf" href="Fonts/AGaramond-BoldItalic.otf" media-type="font/otf"/>
-    <item id="AGaramond-Italic.otf" href="Fonts/AGaramond-Italic.otf" media-type="font/otf"/>
-    <item id="AGaramond-Regular.otf" href="Fonts/AGaramond-Regular.otf" media-type="font/otf"/>
     <item id="jpg01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
     <item id="jpg02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
     <item id="jpg03_frontispiece_hp_lovecraft.jpg" href="Images/03_frontispiece_hp_lovecraft.jpg" media-type="image/jpeg"/>
