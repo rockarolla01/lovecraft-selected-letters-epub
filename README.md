@@ -1,0 +1,49 @@
+This is an ambitious project to create EPUB editions of Lovecraft's *Selected Letters*, volumes 1–5.
+
+Started around 2024 as a manual effort (it took over a year to produce the EPUB for Volume 1), I hope to give it a boost with the power of AI tools.
+
+This repository contains both the book generation automation scripts and the source files used to create the EPUB editions.
+
+Below is the AI-generated summary of the project.
+
+---
+
+# Lovecraft — Selected Letters: scans → EPUB
+
+A semi-automatic procedure that turns scanned PDFs of H. P. Lovecraft's *Selected Letters*
+(Arkham House, vols. 1–5) into proof-read EPUBs. Every doubtful spot — OCR error, original
+misprint, or just an unusual word — is decided by a human reviewer.
+
+## Pipeline
+
+1. **Prepare pages:** extract the scans, split spreads, de-warp and deskew (ScanTailor Advanced).
+2. **OCR:** two engines (Tesseract + docTR/Surya), keeping each word's position and confidence.
+3. **Rebuild text:** paragraphs, rejoined hyphenated words, page anchors, letter structure.
+4. **Detect suspects:** engine/scan disagreement, dictionaries plus Lovecraft vocabulary,
+   a context language model, a local LLM, consistency across volumes, web lookups (SearXNG).
+5. **Review:** a local web page shows the scan crop and suggestions. You choose: fix the
+   OCR error, list the misprint as corrected or uncorrected errata, keep it (and add the
+   word to the dictionary), or make a custom edit.
+6. **Build:** XHTML from Vol. 1 templates, errata pages, nav/NCX, then `epubcheck`.
+
+Vol. 1 (built by hand) is the reference for layout and vocabulary, and the test set for the pipeline.
+
+## Layout (planned)
+
+```
+pipeline/     shared scripts (check, build, OCR, review UI, templates)
+lexicon/      shared word lists, growing with each volume
+volumes/volN/ config.yaml, unpacked EPUB source, OCR text, decisions.yaml
+```
+
+PDFs, page images and OCR caches are kept out of git.
+
+## Tools
+
+Python 3.13 with PyMuPDF, Java and epubcheck 5.3.0. Optional: Docker for SearXNG and Ollama.
+All tools are free or self-hosted.
+
+## Notes
+
+- Letter numbering runs on across volumes (vol. 2 starts at letter 179).
+- Archaic and Lovecraftian spellings are never corrected automatically.
