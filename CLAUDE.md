@@ -25,7 +25,7 @@ lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
   draft.txt                          hand-typed start of the Vol. 2 text
   pdf_source/                        NOT in git
 pipeline/                            Python tools shared by all volumes (see below)
-assets/                              epub/fb2 notes, FictionBook XSDs, Sigil section template
+assets/                              Sigil/epub tips (epub_tips.txt), Sigil section template
 ```
 
 The README's "volumes/volN" layout is *planned*, not done. Don't restructure without asking.
@@ -56,5 +56,6 @@ If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip inst
 - `sed -i` in Git Bash rewrites CRLF files as LF. Git normalises them (autocrlf=input), so diffs
   stay small, but use Python with `newline=""` when line endings matter (e.g. `epub_files.txt`).
 - Python stdout is cp1251 by default: `sys.stdout.reconfigure(encoding="utf-8")` when printing book text.
+- The Bash tool fails on commands containing Cyrillic file names. Use PowerShell for those.
 
 Rules that always apply are in `.claude/rules/` (proof-reading policy, git workflow, EPUB source editing).
