@@ -1,0 +1,23 @@
+epub notes:
+- full-page images: style width 100%
+- tools -> generate table of contents 
+  edit table of contents
+- copy and paste section page - sigil will rename file automatically
+  - also: helps avoid copy-pasting style link
+- M button - metadata
+  - add metadata - author, isbn, contributor, etc
+tools -> well-formed check epub
+
+
+
+
+https://www.youtube.com/watch?v=PcDJTfOhaSc - children's book
+
+https://www.youtube.com/watch?v=EiUMb7bgYeQ
+
+https://www.youtube.com/watch?v=X25MO1ycP7w - mistakes
+
+
+best cover size: 548x800
+colophon?
+em dash?
