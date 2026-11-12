@@ -18,12 +18,13 @@ lovecraft-selected-letters-1/        Vol. 1 (letters 1–178)
   src/                               unpacked EPUB source (mimetype, META-INF/, OEBPS/), tracked in git
   epub_files.txt                     zip order for the build
   misprints.md                       working errata notes (source for the Errata*.xhtml pages)
-  custom.dic                         Lovecraft-specific words (spell-check whitelist)
   pdf_source/, *.epub                NOT in git (ignored)
 lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
   draft.txt                          hand-typed start of the Vol. 2 text
   pdf_source/                        NOT in git
 pipeline/                            Python tools shared by all volumes (see below)
+lexicon/custom.dic                   Lovecraft-specific words (spell-check whitelist), shared by all
+                                     volumes; master copy, import into Sigil's user dictionary
 tools/epubcheck-5.3.0/               EPUB validator shared by all volumes, NOT in git (ignored)
 assets/                              Sigil/epub tips (epub_tips.txt), Sigil section template
 ```
