@@ -111,7 +111,8 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 2. **Git history (supporting).** Word-level changes to `Section*.xhtml`. Tracking starts 2026-01-22
    ("add sources"); e.g. `fix misprint` and the commit that edited Sections 18/19/29/32.
 3. **Older drafts (supporting).** Word diffs of `lovecraft-selected-letters-1.fb2` /
-   `*_pre-epub_conversion.txt` against the current epub.
+   `*_pre-epub_conversion.txt` against the current epub. Both drafts
+   were removed from the tree; recover them from git history (`git show 492cca6:<path>`).
 4. Remove anything already in `misprints.md` / `ErrataCorrected` / `ErrataUncorrected`.
 5. The user reviews each item: corrected-errata / uncorrected-errata / revert (transcription error) / ignore.
    Then regenerate the errata pages.

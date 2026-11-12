@@ -18,8 +18,7 @@ lovecraft-selected-letters-1/        Vol. 1 (letters 1–178)
   epub_files.txt                     zip order for the build
   misprints.md                       working errata notes (source for the Errata*.xhtml pages)
   custom.dic                         Lovecraft-specific words (spell-check whitelist)
-  *.fb2, *_pre-epub_conversion.txt   earlier drafts of the Vol. 1 text (FictionBook stage)
-  build.sh / extract.sh / merge.sh   original bash utilities (build.sh needs `zip`)
+  extract.sh / merge.sh              original bash utilities
   pdf_source/, epubcheck-5.3.0/, *.epub   NOT in git (ignored)
 lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
   draft.txt                          hand-typed start of the Vol. 2 text
@@ -49,8 +48,7 @@ If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip inst
 - Windows 11, Python 3.13, Java 21, Calibre, WSL, Docker. GPU: GTX 1660 Ti, 6 GB.
   The user also has VPSs (GPU availability unknown; ask before relying on one).
 - Not installed yet: Tesseract, ImageMagick, ScanTailor, Ollama, SearXNG.
-- **No `zip` in Git Bash**: use `pipeline/build_epub.py`, not `build.sh`. Running `build.sh` here
-  deletes the existing .epub before failing.
+- **No `zip` in Git Bash**: build EPUBs with `pipeline/build_epub.py`.
 - **`git push` fails with an SSL error** under the default openssl backend. Use
   `git -c http.sslBackend=schannel push ...`.
 - `sed -i` in Git Bash rewrites CRLF files as LF. Git normalises them (autocrlf=input), so diffs

@@ -16,7 +16,7 @@ Run from the repo root in Git Bash:
 2. Structure check:
    `.venv/Scripts/python -I pipeline/check_epub.py lovecraft-selected-letters-<N>/lovecraft_selected_letters_<N> --first-letter <FIRST>`
    Stop and report if there are any ERROR lines. Known accepted WARN for Vol. 1: roman page gap xviii→xxi.
-3. Build (never use `build.sh`: there is no `zip` here, and it deletes the old epub first):
+3. Build:
    `cd lovecraft-selected-letters-<N> && ../.venv/Scripts/python -I ../pipeline/build_epub.py lovecraft_selected_letters_<N> lovecraft_selected_letters_<N>.epub --order epub_files.txt`
    Any "not in order list" or "listed but not found" warning means `epub_files.txt` needs updating;
    report it.
