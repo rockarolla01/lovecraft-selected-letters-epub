@@ -20,8 +20,9 @@ Run from the repo root in Git Bash:
    `cd lovecraft-selected-letters-<N> && ../.venv/Scripts/python -I ../pipeline/build_epub.py src lovecraft_selected_letters_<N>.epub --order epub_files.txt`
    Any "not in order list" or "listed but not found" warning means `epub_files.txt` needs updating;
    report it.
-4. Validate: `java -jar epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_<N>.epub`
-   (only `lovecraft-selected-letters-1/` has the epubcheck folder; use a relative path from other volumes).
+4. Validate (still inside the volume folder): `java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_<N>.epub`
+   (epubcheck is not in git; if `tools/epubcheck-5.3.0/` is missing, tell the user to download it from
+   https://github.com/w3c/epubcheck/releases and unpack it there).
    The expected result is `0 fatals / 0 errors / 0 warnings`.
 5. Report: errors and warnings from each step, the epub size, and the epub path. The built `.epub`
    is ignored by git, so don't commit it.

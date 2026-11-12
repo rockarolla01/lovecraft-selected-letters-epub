@@ -9,11 +9,12 @@ zip order in `epub_files.txt`. The commands below run from inside that folder in
 ```bash
 cd lovecraft-selected-letters-1
 ../.venv/Scripts/python -I ../pipeline/build_epub.py src lovecraft_selected_letters_1.epub --order epub_files.txt
-java -jar epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
+java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
 ```
 
 The `/epub-check-build` skill runs the structure check, this build and epubcheck in one go.
-The `.epub` is not tracked in git.
+The `.epub` is not tracked in git. Nor is epubcheck: if `tools/epubcheck-5.3.0/` is missing,
+download it from https://github.com/w3c/epubcheck/releases and unpack it there.
 
 ## Edit in Sigil and bring the changes back into `src/`
 

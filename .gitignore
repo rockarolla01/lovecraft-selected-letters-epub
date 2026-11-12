@@ -4,4 +4,5 @@ __pycache__/
 
 # large binary sources and regenerable intermediates (kept out of git)
 pdf_source/
+tools/epubcheck-*/
 *.pdf

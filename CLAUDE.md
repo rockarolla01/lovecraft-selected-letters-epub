@@ -19,11 +19,12 @@ lovecraft-selected-letters-1/        Vol. 1 (letters 1–178)
   epub_files.txt                     zip order for the build
   misprints.md                       working errata notes (source for the Errata*.xhtml pages)
   custom.dic                         Lovecraft-specific words (spell-check whitelist)
-  pdf_source/, epubcheck-5.3.0/, *.epub   NOT in git (ignored)
+  pdf_source/, *.epub                NOT in git (ignored)
 lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
   draft.txt                          hand-typed start of the Vol. 2 text
   pdf_source/                        NOT in git
 pipeline/                            Python tools shared by all volumes (see below)
+tools/epubcheck-5.3.0/               EPUB validator shared by all volumes, NOT in git (ignored)
 assets/                              Sigil/epub tips (epub_tips.txt), Sigil section template
 ```
 
@@ -36,7 +37,7 @@ The README's "volumes/volN" layout is *planned*, not done. Don't restructure wit
 .venv/Scripts/python -I pipeline/gen_ncx.py   lovecraft-selected-letters-1/src   # after nav.xhtml changes
 cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_epub.py \
     src lovecraft_selected_letters_1.epub --order epub_files.txt
-java -jar epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
+java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
 ../.venv/Scripts/python -I ../pipeline/extract_epub.py lovecraft_selected_letters_1.epub src   # after Sigil; REPLACES src/
 ../.venv/Scripts/python -I ../pipeline/merge_epub.py src merged_output.txt --order epub_files.txt
 .venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
@@ -49,6 +50,7 @@ If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip inst
 
 - Windows 11, Python 3.13, Java 21, Calibre, WSL, Docker. GPU: GTX 1660 Ti, 6 GB.
   The user also has VPSs (GPU availability unknown; ask before relying on one).
+- epubcheck 5.3.0 lives in `tools/epubcheck-5.3.0/` (download from https://github.com/w3c/epubcheck/releases if missing).
 - Not installed yet: Tesseract, ImageMagick, ScanTailor, Ollama, SearXNG.
 - **No `zip` in Git Bash**: build EPUBs with `pipeline/build_epub.py`.
 - **`git push` fails with an SSL error** under the default openssl backend. Use
