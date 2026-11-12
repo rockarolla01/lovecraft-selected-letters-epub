@@ -1,6 +1,6 @@
 This is an ambitious project to create EPUB editions of Lovecraft's *Selected Letters*, volumes 1–5.
 
-Started around 2024 as a manual effort (it took over a year to produce the EPUB for Volume 1), I hope to give it a boost with the power of AI tools.
+It started around 2024 as a manual effort (it took over a year to produce the EPUB for Volume 1), and I hope to give it a boost with the power of AI tools.
 
 This repository contains both the book generation automation scripts and the source files used to create the EPUB editions.
 
