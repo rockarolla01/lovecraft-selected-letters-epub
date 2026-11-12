@@ -6,6 +6,20 @@ zip order in `epub_files.txt`. The commands below run from inside that folder in
 
 ## Build the EPUB from `src/`
 
+Quickest way, from the repo root in PowerShell:
+
+```powershell
+.\build.ps1 1      # build Vol. 1; run without a number to be asked for one
+```
+
+It deletes the old `.epub`, rebuilds it, and waits for a key press before exiting (so a
+double-clicked window stays open). If Windows blocks the script, run
+`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, or start it with
+`powershell -ExecutionPolicy Bypass -File .\build.ps1 1`. It only builds; for the structure check
+and epubcheck use the commands below or the `/epub-check-build` skill.
+
+Or by hand, in Git Bash:
+
 ```bash
 cd lovecraft-selected-letters-1
 ../.venv/Scripts/python -I ../pipeline/build_epub.py src lovecraft_selected_letters_1.epub --order epub_files.txt
