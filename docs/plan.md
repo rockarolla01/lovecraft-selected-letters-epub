@@ -74,7 +74,7 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 - The intermediate result is a lightly marked-up text file the user can hand-edit before conversion.
 
 ### 4. Suspect detection (layered; each suspect gets a category: likely OCR error / likely misprint / probably fine)
-- **Lexicon:** English dictionaries (US + UK) + `custom.dic` + all Vol. 1 words + public-domain
+- **Lexicon:** English dictionaries (US + UK) + `lexicon/custom.dic` + all Vol. 1 words + public-domain
   Lovecraft texts (Gutenberg, Wikisource) + names from his circle and fiction.
 - **OCR-confusion candidates** (`rn/m, l/1/I, cl/d, li/h, e/c`): an unknown word whose swap gives
   a known word gets a suggestion.

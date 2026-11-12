@@ -6,7 +6,7 @@
 - **Never "fix" Lovecraft's spelling.** Archaic and British forms are deliberate: *shew, compleat,
   connexion, favour, recognise, technic, 'tis, millenium/milenniums*, 18th-century affectations,
   Latinisms, and coined names (Cthulhu, Yog-Sothoth, Kadath, Celephaïs, Kalem Club, Theobaldus, …).
-  `custom.dic` and the Vol. 1 text are the trusted vocabulary.
+  `lexicon/custom.dic` and the Vol. 1 text are the trusted vocabulary.
 - Distinguish **OCR errors** (the scan says X, OCR read Y: fix silently) from **printer's
   misprints** (the book itself says X). A misprint is either corrected *and* listed in
   `ErrataCorrected.xhtml`, or left as printed and listed in `ErrataUncorrected.xhtml`.

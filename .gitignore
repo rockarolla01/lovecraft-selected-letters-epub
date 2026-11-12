@@ -4,4 +4,9 @@ __pycache__/
 
 # large binary sources and regenerable intermediates (kept out of git)
 pdf_source/
+tools/epubcheck-*/
 *.pdf
+
+# build outputs, in every volume folder
+*.epub
+lovecraft-selected-letters-*/merged*.txt

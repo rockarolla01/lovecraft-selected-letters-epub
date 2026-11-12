@@ -1,6 +1,6 @@
 # EPUB conventions (from the hand-made Vol. 1)
 
-Source: `lovecraft-selected-letters-1/lovecraft_selected_letters_1/` (EPUB 3 with a legacy NCX; Sigil 2.7).
+Source: `lovecraft-selected-letters-1/src/` (EPUB 3 with a legacy NCX; Sigil 2.7).
 Generated volumes must match this structure.
 
 ## Files
