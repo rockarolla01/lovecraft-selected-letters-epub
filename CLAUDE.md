@@ -14,7 +14,7 @@ Read before starting work:
 
 ```
 lovecraft-selected-letters-1/        Vol. 1 (letters 1–178)
-  lovecraft_selected_letters_1/      unpacked EPUB source (mimetype, META-INF/, OEBPS/), tracked in git
+  src/                               unpacked EPUB source (mimetype, META-INF/, OEBPS/), tracked in git
   epub_files.txt                     zip order for the build
   misprints.md                       working errata notes (source for the Errata*.xhtml pages)
   custom.dic                         Lovecraft-specific words (spell-check whitelist)
@@ -32,10 +32,10 @@ The README's "volumes/volN" layout is *planned*, not done. Don't restructure wit
 ## Commands (run from the repo root; Windows, Git Bash)
 
 ```bash
-.venv/Scripts/python -I pipeline/check_epub.py lovecraft-selected-letters-1/lovecraft_selected_letters_1 [--first-letter 179]
-.venv/Scripts/python -I pipeline/gen_ncx.py   lovecraft-selected-letters-1/lovecraft_selected_letters_1   # after nav.xhtml changes
+.venv/Scripts/python -I pipeline/check_epub.py lovecraft-selected-letters-1/src [--first-letter 179]
+.venv/Scripts/python -I pipeline/gen_ncx.py   lovecraft-selected-letters-1/src   # after nav.xhtml changes
 cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_epub.py \
-    lovecraft_selected_letters_1 lovecraft_selected_letters_1.epub --order epub_files.txt
+    src lovecraft_selected_letters_1.epub --order epub_files.txt
 java -jar epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
 .venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
 ```

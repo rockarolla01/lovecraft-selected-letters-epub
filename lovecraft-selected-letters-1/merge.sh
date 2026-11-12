@@ -9,7 +9,7 @@ set -euo pipefail
 
 OUTPUT_FILE="merged_output.txt"
 LIST_FILE="epub_files.txt"
-SRC_FOLDER="lovecraft_selected_letters_1"
+SRC_FOLDER="src"
 
 EXCLUDE_STRINGS=(
     "/Images"
