@@ -1132,5 +1132,17 @@
     </navLabel>
     <content src="../Text/Section0178.xhtml" />
   </navPoint>
+  <navPoint id="navPoint188">
+    <navLabel>
+      <text>Errata (corrected)</text>
+    </navLabel>
+    <content src="../Text/ErrataCorrected.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint189">
+    <navLabel>
+      <text>Suspected errata (uncorrected)</text>
+    </navLabel>
+    <content src="../Text/ErrataUncorrected.xhtml" />
+  </navPoint>
 </navMap>
 </ncx>
