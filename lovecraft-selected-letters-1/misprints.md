@@ -1,13 +1,16 @@
-errata list ?
+errata list 
+
+- vii:
+  - Editorpha -> Etidorpha (though, shouldn't it be *Etidorhpa*?)
 - x:
-  - with whom explored childhood neighborhoods -> with whom **he** explored childhood neighborhoods
   - of Kant, Schopenhauer, **Nietzche** -> Nietzsche
+  - with whom explored childhood neighborhoods -> with whom **he** explored childhood neighborhoods  
 - xi:
   - origin of **Celaphais** -> Celephais
 - 3:
   - over past **granduer** -> grandeur
 - 4:
-  - H. P. Lovecraft, *a comma after the signature* -> . (might not be a mispring, just bad scan)
+  - H. P. Lovecraft, *a comma after the signature* -> . (might not be a misprint, just bad scan)
 - 9:
   - some **artifically** thinking radical -> artificially
 - 12:
@@ -23,12 +26,18 @@ errata list ?
   - My taste in the drama was vastly improved in **1887** -> 1897
 - 21:
   - can never **by** predicted -> be
-- 29:
+- 29
+  - millenium - millennium 
   - What **has** thou wrought -> hast
 - 30:
-  - **Liddel** and Scott's Greek Lexicon -> Liddell
+  - a compound of ËΤΙ -> ἜΤΙ
+  - thus: ΗΤΙΑΟΡΦΑ -> ΗΤΙΔΟΡΦΑ
+  - unless it be Aphrodite ('Αφροδιτη) -> Ἀφροδίτη
+  - this curious 'Ητιδόρφα -> Ἠτιδόρφα
+  - Liddel and Scott's Greek Lexicon -> Liddell
+  - match the supposed ËΤΙ -> ἜΤΙ
 - 32:
-  - So here I **set** scribbling -> sit?
+  - So here I **set** scribbling -> sit
 - 33:
   - Brumalia—Tryout, December. By Lewis **Theoball**, Jun. -> Theobald
   - **Astrophobas**—United Amateur -> Astrophobos
@@ -42,7 +51,7 @@ errata list ?
   - I do not feel very wicked or abnormal when I **saw** that I would give my life -> say
 - 40:
   - I was forced to **relinguish** -> relinquish
-  - partically -> partially (but might be *practically*)
+  - partically -> practically (but might be *partially*)
 - 56:
   - his **celebreated** quill -> celebrated
 - 59:
@@ -57,8 +66,8 @@ errata list ?
   - giddy exhilaration in looking **beyoud** the known world -> beyond
 - 67:
   - gradual unfolding **or** reality from ideality -> of
-  - **Dissillusionment's** only pang -> disillusionment's
   - if I was annoyed, **It** was only -> it
+  - **Dissillusionment's** only pang -> disillusionment's
 - 70:
   - Pope, was tiny -> Pope was tiny
   - Nyarlathtep -> Nyarlathotep
@@ -73,11 +82,10 @@ errata list ?
 - 74:
   - renumeration -> remuneration
 - 75:
-  - when **you'were** pious -> you were
   - If an act **correspond** with our wish -> corresponds
+  - when **you'were** pious -> you were
 - 77:
   - for his own province -> for his own province. (missing period)
-  
 - 80:
   - concertrate -> concentrate
 - 82:
@@ -118,7 +126,7 @@ errata list ?
   - let **my** pray for more leniency -> me
   - either to Loveman **of** Galpin -> or
 - 117:
-  - he age of Cromwell's treason, the **area** of the glorious Restoration -> aera
+  - the age of Cromwell's treason, the **area** of the glorious Restoration -> aera
 - 119:
   - **resposeful** art and music -> reposeful
   - **If** is for us to safeguard and preserve -> It
@@ -251,101 +259,116 @@ also: throughout the whole book:
 
 
 Not fixed:
-- vii:
-  - Editorpha -> Etidorpha (though, shouldn't it be *Etidorhpa*?)
-
 - 3:
-  - Castillian - > Castilian
+  - Castillian - > Castilian (moved to fixed)
   - TODO: reread 3, snippet with coffin's corner - It was formerly "Coffin's Corner". - known as?
-
 - 29:
-  - loath to consign one of my **condition** -> conditions <== not a misprint, "one in my condition"
-  - millenium -> seems to be a rare archaic form; usually **millennium**
-
+  - loath to consign one of my **condition** -> conditions <== not a misprint, means "one in my condition"; (exclude from errata list)
+  - millenium -> seems to be a rare archaic form; usually **millennium** (moved to fixed)
 - 30:
   - Etidorpha -> Etidorhpa?
 - 36:
-  - L. **Theobold** - seems like Lovecraft used it occasionally along with Theobald
+  - L. **Theobold** - seems like Lovecraft used it occasionally along with Theobald (moved to fixed)
 - 40:
-  - Latinty -> Latinity
+  - Latinty -> Latinity (moved to fixed)
 - 45:
-  - I beg **to** honour to subscribe myself as your -> the?
+  - I beg **to** honour to subscribe myself as your -> the (moved to fixed)
 - 62:
-  - The house **next us** caught fire -> next to us
+  - The house **next us** caught fire -> next to us (shouldn't be fixed)
 - 66:
-  - R. St. **Joh** - John?
-  - about an eighth of a mile south **on** Angell Street - of
-  - avernus -> Avernus
+  - R. St. **Joh** - John? (moved to fixed)
+  - about an eighth of a mile south **on** Angell Street (doesn't seem to be a typo, needs no correction)
+  - avernus -> Avernus (moved to fixed)
 - 67:
-  - Africannus -> Africanus
+  - Africannus -> Africanus (moved to fixed)
+- 79:
+  - Damaetas (79): Virgil's shepherd is usually Damoetas (Greek Δαμοίτας, so oe, or œ). Sidney's Arcadia has Dametas. It's worth checking against the scan and the context. (moved to fixed)
+  - and had Theobaldian proofs and Mss. all around. (Mss. = manuscripts, won't fix)
 - 82:
-  - Portugese -> Portuguese
+  - Portugese -> Portuguese (moved to fixed)
 - 83:
-  - Portugese -> Portuguese
+  - Portugese -> Portuguese (moved to fixed)
 - 95:
-  - When winds of myrrh from **Tempë's Cake** -> Tempe's Lake ?
+  - Tim'd - Timid (moved to fixed)
+  - When winds of myrrh from **Tempë's Cake** -> Tempe's Lake ? (moved to fixed)
+  - Where'er thy soul, where'er thy clay -> whe'er (moved to fixed)
+- 97:
+  - incunabulae (97): the Latin is incunabula (a neuter plural), so -ae is wrong Latin. It could be Lovecraft's slip or a misprint. (moved to fixed)
 - 103:
-  - HIHITA Б А Д IEB
+  - HIHITA Б А Д IEB -> НІКІТА БАЛІЕВ (moved to fixed)
 - 105:
-  - Shakespearian -> Shakespearean ?
-- 180:
-  - ecstacy -> ecstasy
+  - Shakespearian -> a correct uncommon form of "Shakespearean" (should not be fixed/mentioned)
+- 108:
+  - ecstacy -> ecstasy (moved to fixed)
 - 113:
   - epitaphs in the Dutch language—beginning with the characteristic **"Hier lygen"**
 - 117:
-  - historicall
-  - phantasticall
-  - Nurenburg -> Nurenberg
+  - historicall (shouldn't be in errata list, archaic form)
+  - phantasticall (shouldn't be in errata list, archaic form)
+  - Nurenburg -> Nuremberg (moved to fixed)
 - 119:
-  everyman -> every man?
+  everyman -> every man? (moved to fixed)
 - 122:
-  - θεοβάλδος -> Θεοβάλδος
+  - θεοβάλδος -> Θεοβάλδος (shouldn't be mentioned)
 - 128:
-  - θεοβάλδος -> Θεοβάλδος
+  - θεοβάλδος -> Θεοβάλδος (shouldn't be mentioned)
 - 132:
-  - θεοβάλδος -> Θεοβάλδος
+  - θεοβάλδος -> Θεοβάλδος (shouldn't be mentioned)
 - 135:
   - Aratex - ???, probably Arctic?
 - 138:
   - dream for a **boarish** Publick -> boorish?
-  - climacticall
+  - climacticall (shouldn't be mentioned)
 - 140:
-  - θεοβάλδος -> Θεοβάλδος
+  - θεοβάλδος -> Θεοβάλδος (shouldn't be mentioned)
 - 143:
-  - I purchas'd a costly **sett** of pictures -> probably an archaic form of **set**
-  - the plots we **discust** last fall - archaic form, probably made up
+  - I purchas'd a costly **sett** of pictures -> an variant of **set** (shouldn't be mentioned)
+  - the plots we **discust** last fall - archaic form (like "fixt", "stopt", probably made up (shouldn't be mentioned)
 - 144:
-  - any unusual **dulness** - archaic form
+  - any unusual **dulness** - correct variant (shouldn't be mentioned)
 - 146:
-  - **potassic** cyanide -> potassium
+  - **potassic** cyanide -> a common nomenclature in the past (shouldn't be mentioned)
   - it **jambles** the mind -> jumbles
 - 148:
-  - I am grateful, as before, **of** the charity -> to
-  - necrophily
+  - I am grateful, as before, **of** the charity -> perhaps "for"
+  - necrophily (archaic, shouldn't be mentioned).
 - 149:
-  - to violet AEther fade -> Æther
+  - to violet AEther fade -> Æther (won't be fixed/mentioned)
+- 154:
+  - Gaol-Lane (won't fix, historical street name in Providence)
 - 156:
   - Grandpa **gived** him - gave
   - tiresome **varses** -> verses
 - 158:
-  - many **millenia** old -> seems to be a rare archaic form. Usually **millennia**.
+  - many **millenia** old -> seems to be a rare archaic form. Usually **millennia**. (moved to fixed)
 - 161:
-  - dreampt -> might be a rare archaic variant of *dreamt*
+  - dreampt -> might be a rare archaic variant of *dreamt* (moved to fixed)
+  - poem non-closed quotes (not an error, mention in non-fixed)
 - 169:
-  - lawst farewell -> last?
+  - delving into antique Aegyptus -> AEgyptus (moved to fixed; won't fix to Ægyptus)
+  - lawst farewell -> last? (won't be fixed, shouldn't be mentioned)
 - 170:
-  - MDCCCCXXIV -> MDCCXXIV? MCMXXIV?
+  - MDCCCCXXIV -> MDCCXXIV? MCMXXIV? (move to non-fixed with comment - correct old roman num style)
 - 175:
-  - epistolarly
-  - develope
-  - somthing
+  - epistolarly (moved to fixed)
+  - somthing (moved to fixed)
+  - develope (move to non-fixed)
   
+66: p 116
+The cat is the soul of antique AEgyptus -> Ægyptus (won't be fixed)
 
+99: p 168
+through the tombs of AEgyptus -> Ægyptus (won't be fixed)
 
-TO CHECK:
-- 79:
-  - and had Theobaldian proofs and Mss. all around.
-- 154:
-  - Gaol-Lane
-- 161: poem non-closed quotes
-- 177: charge of Lovemen - re-read the letter; maybe there were many Lovemen?
+to consider:
+- most likely with Æ:
+aesthetick
+mediaeval
+daemons
+- probably withou Æ:
+aera
+Graeco-Roman
+see:
+https://gutenberg.net.au/ebooks06/0601181h.html
+Decision: will keep ae
+
