@@ -75,6 +75,15 @@ correct form and an optional `<i>` note:
 </div>
 ```
 `ErrataCorrected.xhtml` lists fixes applied in the text; `ErrataUncorrected.xhtml` lists suspected
-errors left as printed (often with "?" or a note). The trailing commented-out block in
+errors left as printed (often with "?" or a note).
+
+Entry forms (checked by `pipeline/check_errata.py`; procedure in `.claude/rules/errata.md`):
+- Page label `Page 8: ` or `Pages 54–55: ` (en dash), roman for front matter (`Page x: `), inside the span.
+- Corrected: `context <b>misprint</b> context ⇒ fix`; two fixes in one entry: `⇒ hovels; Portuguese`;
+  optional note `⇒ fix (<i>note</i>)`. Pure punctuation/insertion fixes: `quoted text ⇒ <i>comma removed</i>`.
+- Uncorrected: `context <b>word</b> context ⇒ <i>perhaps "x"; note</i>`: always a note, never a bare replacement.
+- Notes: lower-case start, no final period, parentheses outside the `<i>`. Bold only on the misprint.
+- One `<ul>` per letter; letters ascending; pages ascending within a letter. Book-wide changes
+  (`a. m. → a.m.`) go in a first group headed `Throughout the book`, without a page span. The trailing commented-out block in
 `ErrataUncorrected.xhtml` is the user's entry template; keep it inside the comment.
 Working notes for both lists: `lovecraft-selected-letters-1/misprints.md`.
