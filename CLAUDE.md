@@ -35,6 +35,7 @@ The README's "volumes/volN" layout is *planned*, not done. Don't restructure wit
 
 ```bash
 .venv/Scripts/python -I pipeline/check_epub.py lovecraft-selected-letters-1/src [--first-letter 179]
+.venv/Scripts/python -I pipeline/check_errata.py lovecraft-selected-letters-1 [--notes lovecraft-selected-letters-1/misprints.md]
 .venv/Scripts/python -I pipeline/gen_ncx.py   lovecraft-selected-letters-1/src   # after nav.xhtml changes
 cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_epub.py \
     src lovecraft_selected_letters_1.epub --order epub_files.txt
@@ -59,6 +60,8 @@ If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip inst
 - `sed -i` in Git Bash rewrites CRLF files as LF. Git normalises them (autocrlf=input), so diffs
   stay small, but use Python with `newline=""` when line endings matter (e.g. `epub_files.txt`).
 - Python stdout is cp1251 by default: `sys.stdout.reconfigure(encoding="utf-8")` when printing book text.
-- The Bash tool fails on commands containing Cyrillic file names. Use PowerShell for those.
+- The Bash tool fails on commands containing any non-ASCII character (Cyrillic file names, `⇒`, `–`, Greek).
+  Put such strings in a Python script file (or use `\u` escapes), or use PowerShell.
 
-Rules that always apply are in `.claude/rules/` (proof-reading policy, git workflow, EPUB source editing).
+Rules that always apply are in `.claude/rules/` (proof-reading policy, git workflow, EPUB source editing,
+errata verification).
