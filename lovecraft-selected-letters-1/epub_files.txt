@@ -5,6 +5,7 @@ OEBPS/Text/cover.xhtml
 OEBPS/Text/FrontFlap.xhtml
 OEBPS/Text/TitlePage.xhtml
 OEBPS/Text/Contents.xhtml
+OEBPS/Text/Illustrations.xhtml
 OEBPS/Text/Preface.xhtml
 OEBPS/Text/HalfTitle.xhtml
 OEBPS/Text/Frontispiece.xhtml
