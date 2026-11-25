@@ -428,5 +428,19 @@ ul.errataItem {
 }
 span.errataPage {
   font-style: italic;
-  font-weight: bold;
+}
+.errataNote {
+  margin: 0.15em 0 0.35em 1.5em;
+  text-indent: 0;
+  font-size: 0.9em;
+}
+div.errataNote p {
+  margin: 0;
+}
+div.errataNote ul {
+  margin: 0.15em 0 0 0;
+}
+.errataListContainer h2 {
+  margin-top: 1.5em;
+  font-size: 1.3em;
 }
