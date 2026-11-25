@@ -171,7 +171,7 @@ errata list
 - 144:
   the **assult** on Durfee Hill -> assault
 - 146:
-  - Dial, **Brown, Rhythm** -> Broom, Rhythm
+  - Dial, **Brown, Rhythms** -> Broom, Rhythmus
   - I deem it more **beatiful** -> beautiful
 - 149:
   - resurrected in **amatuer** print -> amateur
