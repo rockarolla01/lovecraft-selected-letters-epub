@@ -13,6 +13,7 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 | | 3b. Find misprints still uncorrected in Vol. 1 | todo; can start now on the existing text |
 | | 4. OCR both Vol. 1 scans, diff against the epub (accuracy + leftover typos) | todo |
 | | 5. Errata page labels as links to the `<a id="pageN">` anchors (and teach `check_errata.py` to check them) | todo |
+| | 6. Resize/recompress oversized images: sizes vary widely (`06_letter_specimen3.jpg` is 1706×2308, 1.2 MB, while the other plates are ~650 px wide; `04`/`05_letter_specimen*.jpg` are ~390 KB at that width, so they are barely compressed). Pick a common max size and JPEG quality that keep the handwriting legible | todo |
 | 1. Page prep | split spreads, de-warp, deskew (Vol. 1 only; Vol. 2 is flat) | todo |
 | 2. OCR | two engines with per-word boxes and confidences | todo |
 | 3. Text rebuild | paragraphs, de-hyphenation, page anchors, letter structure | todo |
