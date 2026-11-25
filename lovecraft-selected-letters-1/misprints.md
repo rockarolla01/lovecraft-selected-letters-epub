@@ -153,7 +153,7 @@ errata list
   - ROMAN **prepraetor** of Britannia Secunda -> propraetor
 - 135:
   - **sumputous** carvings -> sumptuous
-  - this part being **situate** on the hill -> situated
+  - this part being **situate** on the hill -> situated (left uncorrected: archaic past participle)
   - realized **haw** sadly I overdid -> how
   - staircases of **unhewnstone** -> unhewn stone
 - 138:
