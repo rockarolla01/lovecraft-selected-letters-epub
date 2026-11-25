@@ -102,6 +102,21 @@ ol.contentLettersList > li {
   width: 10%;
   text-align: right;
 }
+/* illustrations page (same layout as the contents page) */
+.illustrationsEntry {
+  margin-bottom: 0.6em;
+}
+.illustrationsTitle {
+  display: inline-block;
+  width: 65%;
+  vertical-align: bottom;
+}
+.illustrationsPage {
+  display: inline-block;
+  width: 30%;
+  text-align: right;
+  vertical-align: bottom;
+}
 
 /* main text */
 h1.prefaceFont {
