@@ -12,6 +12,7 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 | | 3a. Find misprints the user corrected silently (not yet in errata) | todo; needs OCR of the Vol. 1 scans |
 | | 3b. Find misprints still uncorrected in Vol. 1 | todo; can start now on the existing text |
 | | 4. OCR both Vol. 1 scans, diff against the epub (accuracy + leftover typos) | todo |
+| | 5. Errata page labels as links to the `<a id="pageN">` anchors (and teach `check_errata.py` to check them) | todo |
 | 1. Page prep | split spreads, de-warp, deskew (Vol. 1 only; Vol. 2 is flat) | todo |
 | 2. OCR | two engines with per-word boxes and confidences | todo |
 | 3. Text rebuild | paragraphs, de-hyphenation, page anchors, letter structure | todo |

@@ -32,10 +32,11 @@ the working notes that are in neither list.
 
 ## 2. Check by hand (the script can't)
 
-- **Notes are grammatical and consistent**: lower-case start, no final period, `(<i>note</i>)` with the
-  parentheses outside the `<i>`. Use the right term: spelling is not grammar ("Correct spellings", not
-  "Grammatically correct spellings"); "gived" is a verb form (baby talk), not a spelling. One clause per note
-  where possible; multi-sentence parentheticals get rewritten.
+- **Notes are grammatical and consistent**: inline notes have a lower-case start, no final period, and
+  `(<i>note</i>)` with the parentheses outside the `<i>`. Use the right term: spelling is not grammar
+  ("Correct spellings", not "Grammatically correct spellings"); "gived" is a verb form (baby talk), not a
+  spelling. Inline notes are one short clause; anything longer goes into an `errataNote` block of full
+  sentences (capital letter, final period), as in `docs/epub-conventions.md`.
 - **The comment matches what was done**: e.g. "comma removed" must not describe a comma *replaced* by a period.
 - **Uncorrected entries** are `misprint-in-context ⇒ <i>note</i>`, with the suggested reading inside the
   note ("perhaps "gave"; …"), and the text in `src/` left exactly as printed.

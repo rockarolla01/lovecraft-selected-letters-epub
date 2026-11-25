@@ -10,8 +10,12 @@ Usage:
 Checks:
   * format: page span, arrow, bold on the misprint only, note style, whitespace,
     one list per group, headers ascending and unique, pages ascending in a group
-  * header: the quoted text is found in the letter the header names
-    ("Contents" = front matter, "Throughout the book" = whole book, no page)
+    (each <h2> section of a page is ordered on its own)
+  * notes: short inline notes "(<i>lower case, no period</i>)"; long ones in a
+    <p|div class="errataNote"> block at the end of the entry, written as sentences
+    (capital letter, final period)
+  * header: the quoted text is found in the letter the header names ("Letter N";
+    "Contents" = front matter, "Throughout the book" = whole book, no page)
   * corrected entries: the corrected form is in the text and the misprint is gone
   * uncorrected entries: the quoted text is in the text as printed
   * page: the quoted text lies on the page the entry gives (by <a id="pageN"> anchors)
@@ -36,6 +40,9 @@ BLOCK_TAG = re.compile(r"</?(p|h\d|li|div|br|td|tr|aside|blockquote)\b")
 ANCHOR = re.compile(r'<a id="page([0-9ivxlc]+)"')
 FRONT_EXCLUDE = {"ErrataCorrected.xhtml", "ErrataUncorrected.xhtml", "nav.xhtml"}
 WHOLE_BOOK = "Throughout the book"
+NOTE_BLOCK = re.compile(r'\s*<(p|div) class="errataNote">(.*?)</\1>', re.S)
+NOTE_MARK = re.compile(r"\x00(\d+)\x00")
+INLINE_NOTE_MAX = 70      # longer inline notes belong in an errataNote block
 
 counts = {"ERROR": 0, "WARN": 0, "INFO": 0}
 
@@ -118,21 +125,40 @@ class Book:
 
 
 def parse_errata(path):
+    """-> raw, notes, groups. Note blocks (which hold their own <p>, <ul>, <li>) are cut out
+    of the entries and replaced by a NUL-delimited index mark, keeping the line count."""
     raw = open(path, encoding="utf-8").read()
+    notes = []
+
+    def cut(m):
+        notes.append(m.group(2))
+        return f"\x00{len(notes) - 1}\x00" + "\n" * m.group(0).count("\n")
+
+    text = NOTE_BLOCK.sub(cut, raw)
+    sections = [m.start() for m in re.finditer(r"<h2\b", text)]
     groups = []
-    for g in re.finditer(r'<div class="errataGroup">\s*<p class="errataHeader">(.*?)</p>(.*?)</div>', raw, re.S):
+    for g in re.finditer(r'<div class="errataGroup">\s*<p class="errataHeader">(.*?)</p>(.*?)</div>', text, re.S):
         header = strip_tags(g.group(1)).strip()
+        section = sum(1 for pos in sections if pos < g.start())
         items = []
         for li in re.finditer(r"<li>(.*?)</li>", g.group(2), re.S):
-            line = raw.count("\n", 0, g.start(2) + li.start()) + 1
+            line = text.count("\n", 0, g.start(2) + li.start()) + 1
             items.append((line, li.group(1)))
-        groups.append((header, raw.count("\n", 0, g.start()) + 1, g.group(2).count("<ul"), items))
-    return raw, groups
+        groups.append((header, text.count("\n", 0, g.start()) + 1, g.group(2).count("<ul"), items, section))
+    return raw, notes, groups
+
+
+def letter_number(header):
+    """'Letter 12' -> '12'; anything else -> None"""
+    m = re.fullmatch(r"Letter (\d+)", header)
+    return m.group(1) if m else None
 
 
 def parse_item(body):
     """-> dict(pages, left_html, right_html, segments, misprint, replacement, note, note_only)"""
-    d = {"pages": None}
+    d = {"pages": None, "blocks": [int(n) for n in NOTE_MARK.findall(body)]}
+    d["block_last"] = not d["blocks"] or not NOTE_MARK.split(body)[-1].strip()
+    body = NOTE_MARK.sub("", body)
     m = re.match(r'\s*<span class="errataPage">(.*?)</span>(.*)', body, re.S)
     if m:
         d["pages"], body = m.group(1), m.group(2)
@@ -174,24 +200,42 @@ def corrected_candidates(d):
     return [norm(c.replace(" / ", " ")) for c in out if norm(c)]
 
 
-def check_format(fname, raw, groups, uncorrected):
+def check_note_block(w, note):
+    text = norm(strip_tags(note))
+    if not text:
+        report("WARN", w, "empty errataNote block")
+        return
+    first = re.sub(r"^\W+", "", text)
+    if first and not (first[0].isupper() or first[0].isdigit()):
+        report("WARN", w, "errataNote should start with a capital letter")
+    if not text.endswith("."):
+        report("WARN", w, "errataNote should end with a period")
+    for li in re.findall(r"<li>(.*?)</li>", note, re.S):
+        if not re.search(r"[.;]$", norm(strip_tags(li))):
+            report("WARN", w, "list item in errataNote should end with ';' or '.'")
+
+
+def check_format(fname, raw, notes, groups, uncorrected):
     where = fname
     for i, line in enumerate(raw.split("\n"), 1):
         if line != line.rstrip():
             report("WARN", f"{where}:{i}", "trailing whitespace")
-    prev = -1
+    prev, cur_section = -1, 0
     seen = set()
-    for header, hline, nul, items in groups:
+    for header, hline, nul, items, section in groups:
         w = f"{where}:{hline}"
+        if section != cur_section:
+            prev, cur_section, seen = -1, section, set()
         if header in seen:
             report("ERROR", w, f"duplicate header {header!r}")
         seen.add(header)
-        if header.isdigit():
-            if int(header) <= prev:
+        num = letter_number(header)
+        if num:
+            if int(num) <= prev:
                 report("WARN", w, f"header {header} out of order")
-            prev = int(header)
+            prev = int(num)
         elif header not in ("Contents", WHOLE_BOOK):
-            report("ERROR", w, f"unknown header {header!r} (letter number, 'Contents' or '{WHOLE_BOOK}')")
+            report("ERROR", w, f"unknown header {header!r} ('Letter N', 'Contents' or '{WHOLE_BOOK}')")
         if nul != 1:
             report("WARN", w, f"group {header} has {nul} <ul> lists (expected 1)")
         last_page = -1
@@ -227,19 +271,31 @@ def check_format(fname, raw, groups, uncorrected):
                 report("WARN", w, "unbalanced parentheses")
             if d["note"] is not None and not d["note"].strip():
                 report("WARN", w, "empty note")
+            inline = re.search(r"<i>((?:(?!<i>).)*?)</i>\s*\)?\s*$", d["right_html"], re.S)
+            if inline and (d["note_only"] or re.search(r"\(\s*<i>", d["right_html"])):
+                t = norm(strip_tags(inline.group(1)))
+                if len(t) > INLINE_NOTE_MAX:
+                    report("WARN", w, f"inline note is {len(t)} chars: move it into an errataNote block")
+                if d["note_only"] and t.endswith("."):
+                    report("WARN", w, "inline note ends with a period")
+            if not d["block_last"]:
+                report("WARN", w, "errataNote block must come last in the entry")
+            for n in d["blocks"]:
+                check_note_block(w, notes[n])
 
 
 def check_against_text(fname, groups, book, uncorrected, keys):
-    for header, _, _, items in groups:
+    for header, _, _, items, _ in groups:
+        num = letter_number(header)
         if header == WHOLE_BOOK:
             names = list(book.files)
         elif header == "Contents":
             names = book.front
-        elif header in book.letters:
-            names = [book.letters[header]]
+        elif num in book.letters:
+            names = [book.letters[num]]
         else:
-            if header.isdigit():
-                report("ERROR", fname, f"no letter file with <title>{header}. ...</title>")
+            if num:
+                report("ERROR", fname, f"no letter file with <title>{num}. ...</title>")
             continue
         for line, body in items:
             w = f"{fname}:{line} [{header}]"
@@ -323,10 +379,10 @@ def main():
             ET.parse(path)
         except ET.ParseError as e:
             report("ERROR", fname, f"not well-formed XML: {e}")
-        raw, groups = parse_errata(path)
-        check_format(fname, raw, groups, uncorrected)
+        raw, notes, groups = parse_errata(path)
+        check_format(fname, raw, notes, groups, uncorrected)
         check_against_text(fname, groups, book, uncorrected, keys)
-        all_items += [b for _, _, _, items in groups for _, b in items]
+        all_items += [NOTE_MARK.sub("", b) for _, _, _, items, _ in groups for _, b in items]
 
     if args.notes:
         check_notes(args.notes, all_items)

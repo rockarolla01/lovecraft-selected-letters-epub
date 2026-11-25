@@ -64,11 +64,11 @@ holding the summary in `p.contentLetterDescrLastLine` and `p.contentLetterDescrP
 ```
 
 ## Errata pages
-Grouped by letter number (`Contents` for front matter). The wrong form is in `<b>`, followed by `⇒`, the
+Grouped by letter (`Letter 3`; `Contents` for front matter). The wrong form is in `<b>`, followed by `⇒`, the
 correct form and an optional `<i>` note:
 ```html
 <div class="errataGroup">
-  <p class="errataHeader">3</p>
+  <p class="errataHeader">Letter 3</p>
   <ul class="errataItem">
     <li><span class="errataPage">Page 8: </span>over past <b>granduer</b> ⇒ grandeur</li>
   </ul>
@@ -82,8 +82,21 @@ Entry forms (checked by `pipeline/check_errata.py`; procedure in `.claude/rules/
 - Corrected: `context <b>misprint</b> context ⇒ fix`; two fixes in one entry: `⇒ hovels; Portuguese`;
   optional note `⇒ fix (<i>note</i>)`. Pure punctuation/insertion fixes: `quoted text ⇒ <i>comma removed</i>`.
 - Uncorrected: `context <b>word</b> context ⇒ <i>perhaps "x"; note</i>`: always a note, never a bare replacement.
-- Notes: lower-case start, no final period, parentheses outside the `<i>`. Bold only on the misprint.
+- Inline notes: one short clause (at most ~70 characters), lower-case start, no final period,
+  parentheses outside the `<i>`. Bold only on the misprint.
+- Longer comments go into a note block at the end of the entry, written as full sentences (capital
+  letter, final period), upright text with `<i>` only for titles. Uncorrected entries keep a short
+  inline suggestion before it:
+  ```html
+  <li><span class="errataPage">Page 257: </span>I am grateful, as before, <b>of</b> the charity ⇒ <i>perhaps "for"</i>
+    <p class="errataNote">"Grateful of" is unusual wording, but may be a deliberate archaism by Lovecraft.</p>
+  </li>
+  ```
+  A note with several paragraphs or a list uses `<div class="errataNote">` with `<p>`s and a `<ul>`
+  (list items end with `;`, the last with `.`).
 - One `<ul>` per letter; letters ascending; pages ascending within a letter. Book-wide changes
-  (`a. m. → a.m.`) go in a first group headed `Throughout the book`, without a page span. The trailing commented-out block in
-`ErrataUncorrected.xhtml` is the user's entry template; keep it inside the comment.
+  (`a. m. → a.m.`) go in a first group headed `Throughout the book`, without a page span.
+- Suspects that were checked and found correct (old conventions, legitimate archaic forms) go at the
+  end of `ErrataUncorrected.xhtml` under `<h2>Checked, not errors</h2>`, as `⇒ <i>not an error</i>`
+  plus a note block; that section is ordered by letter on its own.
 Working notes for both lists: `lovecraft-selected-letters-1/misprints.md`.
