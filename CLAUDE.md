@@ -17,7 +17,7 @@ Read before starting work:
 lovecraft-selected-letters-1/        Vol. 1 (letters 1–178)
   src/                               unpacked EPUB source (mimetype, META-INF/, OEBPS/), tracked in git
   epub_files.txt                     zip order for the build
-  misprints.md                       working errata notes (source for the Errata*.xhtml pages)
+  misprints.md                       OPTIONAL draft of future errata (may be absent; the Errata*.xhtml pages are the record)
   pdf_source/, *.epub                NOT in git (ignored)
 lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
   draft.txt                          hand-typed start of the Vol. 2 text

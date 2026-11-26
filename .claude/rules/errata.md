@@ -13,8 +13,12 @@ section of `docs/epub-conventions.md`. Who decides what: `proofreading.md`.
 
 ```bash
 .venv/Scripts/python -I pipeline/link_errata.py lovecraft-selected-letters-<N>
-.venv/Scripts/python -I pipeline/check_errata.py lovecraft-selected-letters-<N> --notes lovecraft-selected-letters-<N>/misprints.md
+.venv/Scripts/python -I pipeline/check_errata.py lovecraft-selected-letters-<N> [--notes lovecraft-selected-letters-<N>/misprints.md]
 ```
+
+`misprints.md` is **optional**: a volume's draft of future errata (suspects not yet decided or not yet
+written up). The errata pages are the record; the draft may be missing, incomplete or deleted once its
+items are in the lists. Pass `--notes` only when the file exists.
 
 It must report **0 errors**. It checks, per entry: the header names the letter the quoted text is in;
 corrected entries are applied in `src/` (corrected form present, misprint gone); uncorrected entries
@@ -43,12 +47,12 @@ the working notes that are in neither list.
 - **Uncorrected entries** are `misprint-in-context ⇒ <i>note</i>`, with the suggested reading inside the
   note ("perhaps "gave"; …"), and the text in `src/` left exactly as printed.
 - **Moving an entry between lists** changes the text too: Corrected → Uncorrected means restoring the printed
-  form in `Section*.xhtml`; Uncorrected → Corrected means applying the fix. Update `misprints.md` to match.
+  form in `Section*.xhtml`; Uncorrected → Corrected means applying the fix. Update `misprints.md` to match, if it exists.
 - **Archaisms** (*situate*, *develope*, *millenium*, …) belong in Uncorrected or nowhere, never silently
   "corrected" (`proofreading.md`).
 - **Book-wide normalisations** that change printed text (e.g. *a. m. → a.m.*) get one entry in a
   `Throughout the book` group at the top of `ErrataCorrected.xhtml`, with no page span.
-- **`misprints.md` agrees with the lists**: printed forms checked against the scan (*"Brown, Rhythms"*, not
+- **`misprints.md`, if present, agrees with the lists**: printed forms checked against the scan (*"Brown, Rhythms"*, not
   "Rhythm"); items deliberately excluded are marked so ("shouldn't be mentioned", "won't fix").
 - **Doubtful quotes or pages**: confirm against the scan's text layer, not from memory.
 

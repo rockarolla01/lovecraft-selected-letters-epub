@@ -12,7 +12,7 @@
   `ErrataCorrected.xhtml`, or left as printed and listed in `ErrataUncorrected.xhtml`.
   Every correction of the original goes into one of the two lists.
 - Real-word misprints are the hard case and the most valuable to catch (Vol. 1 examples from
-  `misprints.md`: *is→in, use→us, by→be, has→hast, 1887→1897*).
+  `ErrataCorrected.xhtml`: *is→in, use→us, by→be, has→hast, 1887→1897*).
 - Old-style numerals in the scans: `1` looks like `I` (e.g. "I 7 29", "1 o Barnes St.", "Octr. 1 5").
   Repair digits in dates and addresses only.
 - Web lookups for doubtful words send **only the word** (plus "Lovecraft"), never book passages.

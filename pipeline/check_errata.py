@@ -378,7 +378,7 @@ def check_notes(path, all_items):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("volume_dir")
-    ap.add_argument("--notes", help="working notes (misprints.md) to cross-check")
+    ap.add_argument("--notes", help="optional draft of future errata (misprints.md) to cross-check")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -402,7 +402,9 @@ def main():
         check_against_text(fname, groups, book, uncorrected, keys)
         all_items += [NOTE_MARK.sub("", b) for _, _, _, items, _ in groups for _, b in items]
 
-    if args.notes:
+    if args.notes and not os.path.exists(args.notes):
+        print(f"(no draft notes at {args.notes}: skipped, the file is optional)")
+    elif args.notes:
         check_notes(args.notes, all_items)
 
     print(f"\n{counts['ERROR']} errors, {counts['WARN']} warnings, {counts['INFO']} for manual check")
