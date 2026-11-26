@@ -4,7 +4,7 @@
   silently change book text, except for unambiguous technical artifacts: ligatures, quote/dash
   normalisation, digits inside words, stray symbols, broken markup.
 - **Never "fix" Lovecraft's spelling.** Archaic and British forms are deliberate: *shew, compleat,
-  connexion, favour, recognise, technic, 'tis, millenium/milenniums*, 18th-century affectations,
+  connexion, favour, recognise, technic, 'tis*, 18th-century affectations,
   Latinisms, and coined names (Cthulhu, Yog-Sothoth, Kadath, Celephaïs, Kalem Club, Theobaldus, …).
   `lexicon/custom.dic` and the Vol. 1 text are the trusted vocabulary.
 - Distinguish **OCR errors** (the scan says X, OCR read Y: fix silently) from **printer's
