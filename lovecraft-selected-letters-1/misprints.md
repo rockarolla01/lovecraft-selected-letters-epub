@@ -256,6 +256,7 @@ errata list
 also: throughout the whole book:
 - a. m. -> a.m.
 - p. m. -> p.m.
+- Reinhardt Kleiner -> Rheinhart Kleiner
 
 
 Not fixed:
