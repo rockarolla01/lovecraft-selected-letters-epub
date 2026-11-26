@@ -191,8 +191,8 @@ p, li {
   display: none;
 }
 /*various book sections*/
-div.illustration {
-  margin-top: 1em;
+figure.illustration {
+  margin: 1em 0 0 0; /* replaces the default figure margins (1em 40px) */
   text-indent: 0;
   width: 100%;
   text-align: center;

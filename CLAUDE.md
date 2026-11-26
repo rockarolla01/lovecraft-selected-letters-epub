@@ -43,10 +43,11 @@ java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.ep
 ../.venv/Scripts/python -I ../pipeline/extract_epub.py lovecraft_selected_letters_1.epub src   # after Sigil; REPLACES src/
 ../.venv/Scripts/python -I ../pipeline/merge_epub.py src merged_output.txt --order epub_files.txt
 .venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
+.venv/Scripts/python -I pipeline/optimize_images.py lovecraft-selected-letters-1/src [--dry-run]   # downscale/recompress images
 ```
 
 The `/epub-check-build` skill runs the whole check → build → epubcheck sequence.
-If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip install pymupdf`.
+If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip install pymupdf pillow`.
 
 ## Environment
 

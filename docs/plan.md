@@ -3,7 +3,7 @@
 The goal is a repeatable procedure: **scanned PDF → OCR → suspect detection → human review → EPUB**,
 reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and VPSs are available).
 
-## Status (last updated 2026-11-11)
+## Status (last updated 2026-11-25)
 
 | Phase | Step | State |
 |---|---|---|
@@ -13,13 +13,14 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 | | 3b. Find misprints still uncorrected in Vol. 1 | todo; can start now on the existing text |
 | | 4. OCR both Vol. 1 scans, diff against the epub (accuracy + leftover typos) | todo |
 | | 5. Errata page labels as links to the `<a id="pageN">` anchors (and teach `check_errata.py` to check them) | todo |
-| | 6. Resize/recompress oversized images: sizes vary widely (`06_letter_specimen3.jpg` is 1706×2308, 1.2 MB, while the other plates are ~650 px wide; `04`/`05_letter_specimen*.jpg` are ~390 KB at that width, so they are barely compressed). Pick a common max size and JPEG quality that keep the handwriting legible | todo |
+| | 6. Resize/recompress oversized images: sizes vary widely (`06_letter_specimen3.jpg` is 1706×2308, 1.2 MB, while the other plates are ~650 px wide; `04`/`05_letter_specimen*.jpg` are ~390 KB at that width, so they are barely compressed). Pick a common max size and JPEG quality that keep the handwriting legible | done: `pipeline/optimize_images.py` (long side ≤ 1600 px, JPEG q85, baseline, no metadata; files < 20 KB and the PNG logo untouched). Images 3.1 MB → 1.75 MB; only `06` was resized (→ 1183×1600) |
+| | 7. E-book versioning: `build_epub.py --version X.Y` stamps the copy it zips (not `src/`) with `dcterms:modified` (build time, UTC), `dc:date` (release date of this e-book), `schema:version`, and the version in the output file name. Add a visible back-matter page "About this e-book" (`Text/EbookInfo.xhtml`: version, date, source printing, changelog, pointer to the errata pages), separate from the printed-book `Colophon.xhtml`. Keep the `BookId` UUID unchanged across versions. Starting version number and changelog history are for the user to decide | todo |
 | 1. Page prep | split spreads, de-warp, deskew (Vol. 1 only; Vol. 2 is flat) | todo |
 | 2. OCR | two engines with per-word boxes and confidences | todo |
 | 3. Text rebuild | paragraphs, de-hyphenation, page anchors, letter structure | todo |
 | 4. Suspect detection | layered detectors (below) | todo |
 | 5. Review UI | local web page with scan crops | todo |
-| 6. EPUB generation | templates from Vol. 1, errata pages, nav/ncx | todo (check/build/ncx tools exist) |
+| 6. EPUB generation | templates from Vol. 1, errata pages, nav/ncx, version stamping and "About this e-book" page (as in Phase 0, step 7) | todo (check/build/ncx tools exist) |
 
 **Agreed order of work:**
 1. Vol. 1 cleanup ✔
