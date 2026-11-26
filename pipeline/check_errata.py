@@ -19,6 +19,8 @@ Checks:
   * corrected entries: the corrected form is in the text and the misprint is gone
   * uncorrected entries: the quoted text is in the text as printed
   * page: the quoted text lies on the page the entry gives (by <a id="pageN"> anchors)
+  * page link: the label is <a href="File.xhtml#pageN">, N is the (first) page of the
+    label, and File.xhtml holds that anchor (pipeline/link_errata.py adds the links)
   * duplicates within and across both lists
   * --notes: items in the working notes whose misprint appears in neither list
 
@@ -67,6 +69,7 @@ class Book:
         self.files = {}         # name -> (text, [(offset, page)])
         self.letters = {}       # "N" -> file name
         self.front = []         # front-matter files (Contents, Preface, ...)
+        self.anchors = {}       # page -> file name holding <a id="pageN">
         page = None
         for name in order:
             raw = open(os.path.join(text_dir, name), encoding="utf-8").read()
@@ -82,6 +85,7 @@ class Book:
                     a = ANCHOR.match(tok)
                     if a:
                         page = a.group(1)
+                        self.anchors.setdefault(page, name)
                         marks.append((len(buf), page))
                     elif BLOCK_TAG.match(tok) and not space:
                         buf.append(" ")
@@ -160,8 +164,12 @@ def parse_item(body):
     d["block_last"] = not d["blocks"] or not NOTE_MARK.split(body)[-1].strip()
     body = NOTE_MARK.sub("", body)
     m = re.match(r'\s*<span class="errataPage">(.*?)</span>(.*)', body, re.S)
+    d["href"] = None
     if m:
         d["pages"], body = m.group(1), m.group(2)
+        a = re.fullmatch(r'<a href="([^"]*)">([^<]*)</a>(.*)', d["pages"], re.S)
+        if a:
+            d["href"], d["pages"] = a.group(1), a.group(2) + a.group(3)
     left, arrow, right = body.partition(ARROW)
     d["arrow"] = bool(arrow)
     d["left_html"], d["right_html"] = left, right
@@ -247,6 +255,8 @@ def check_format(fname, raw, notes, groups, uncorrected):
                     report("ERROR", w, "missing <span class=\"errataPage\">")
             elif not re.fullmatch(r"(Page [0-9ivxlc]+|Pages \d+–\d+): ", d["pages"]):
                 report("WARN", w, f"page label {d['pages']!r} (expected 'Page N: ' or 'Pages N–M: ')")
+            if d["pages"] is not None and d["href"] is None:
+                report("WARN", w, "page label is not a link (run pipeline/link_errata.py)")
             if d["pages"] and re.match(r"Pages? (\d+)", d["pages"]):
                 p = int(re.match(r"Pages? (\d+)", d["pages"]).group(1))
                 if p < last_page:
@@ -305,9 +315,17 @@ def check_against_text(fname, groups, book, uncorrected, keys):
                 report("ERROR", w, f"duplicate of {keys[key]}")
             else:
                 keys[key] = f"{fname}:{line}"
+            want = page_list(d["pages"]) if d["pages"] else []
+            if d["href"] is not None:
+                target, _, frag = d["href"].partition("#")
+                if want and frag != f"page{want[0]}":
+                    report("ERROR", w, f"page link {d['href']!r} doesn't match the label (page{want[0]})")
+                elif frag.startswith("page") and book.anchors.get(frag[4:]) != target:
+                    where = book.anchors.get(frag[4:])
+                    report("ERROR", w, f"page link {d['href']!r}: anchor "
+                           + (f"is in {where}" if where else "not found"))
             if not d["arrow"] or header == WHOLE_BOOK:
                 continue
-            want = page_list(d["pages"]) if d["pages"] else []
             if uncorrected:
                 hits = book.find(names, d["misprint"], any_case_first=True)
                 if not hits:

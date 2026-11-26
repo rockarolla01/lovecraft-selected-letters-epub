@@ -9,15 +9,17 @@ Applies whenever `ErrataCorrected.xhtml` / `ErrataUncorrected.xhtml` of any volu
 edited or reviewed, and before a volume's errata are called finished. Entry format: the "Errata pages"
 section of `docs/epub-conventions.md`. Who decides what: `proofreading.md`.
 
-## 1. Run the checker
+## 1. Link the page labels, then run the checker
 
 ```bash
+.venv/Scripts/python -I pipeline/link_errata.py lovecraft-selected-letters-<N>
 .venv/Scripts/python -I pipeline/check_errata.py lovecraft-selected-letters-<N> --notes lovecraft-selected-letters-<N>/misprints.md
 ```
 
 It must report **0 errors**. It checks, per entry: the header names the letter the quoted text is in;
 corrected entries are applied in `src/` (corrected form present, misprint gone); uncorrected entries
-quote the text as printed; the page matches the `<a id="pageN">` anchors; no duplicates within or
+quote the text as printed; the page matches the `<a id="pageN">` anchors; the page label links to that anchor in the file
+that holds it; no duplicates within or
 across the two lists; the format (page label, `⇒`, bold on the misprint only, note style, one `<ul>`
 per letter, headers and pages ascending, whitespace, well-formed XML); and, with `--notes`, items in
 the working notes that are in neither list.

@@ -70,10 +70,13 @@ correct form and an optional `<i>` note:
 <div class="errataGroup">
   <p class="errataHeader">Letter 3</p>
   <ul class="errataItem">
-    <li><span class="errataPage">Page 8: </span>over past <b>granduer</b> ⇒ grandeur</li>
+    <li><span class="errataPage"><a href="Section0003.xhtml#page8">Page 8</a>: </span>over past <b>granduer</b> ⇒ grandeur</li>
   </ul>
 </div>
 ```
+The page label links to the page anchor (a range links to its first page). Write entries with a
+plain label and run `pipeline/link_errata.py <volume-dir>` to add or refresh the links. In the
+examples below, the links are left out.
 `ErrataCorrected.xhtml` lists fixes applied in the text; `ErrataUncorrected.xhtml` lists suspected
 errors left as printed (often with "?" or a note).
 
