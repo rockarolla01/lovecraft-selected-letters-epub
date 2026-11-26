@@ -10,3 +10,7 @@ tools/epubcheck-*/
 # build outputs, in every volume folder
 *.epub
 lovecraft-selected-letters-*/merged*.txt
+
+# idea files
+.idea/
+*.iml
