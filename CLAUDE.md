@@ -36,6 +36,7 @@ The README's "volumes/volN" layout is *planned*, not done. Don't restructure wit
 ```bash
 .venv/Scripts/python -I pipeline/check_epub.py lovecraft-selected-letters-1/src [--first-letter 179]
 .venv/Scripts/python -I pipeline/check_errata.py lovecraft-selected-letters-1 [--notes lovecraft-selected-letters-1/misprints.md]
+.venv/Scripts/python -I pipeline/link_errata.py lovecraft-selected-letters-1   # errata page labels -> links to page anchors
 .venv/Scripts/python -I pipeline/gen_ncx.py   lovecraft-selected-letters-1/src   # after nav.xhtml changes
 cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_epub.py \
     src lovecraft_selected_letters_1.epub --order epub_files.txt
