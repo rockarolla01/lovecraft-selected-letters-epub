@@ -47,7 +47,8 @@ ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
 # non-letter, non-ASCII characters the books legitimately use; anything else is reported
 ALLOWED_SYMBOLS = set(
     "¢°¼½¾×⅛"  # cent, degree, fractions, multiplication
-    "–—’″⇒"              # en/em dash, apostrophe, double prime, errata arrow
+    "–—″⇒"               # en/em dash, double prime, errata arrow
+    "“”‘’"               # curly quotes (’ is also the apostrophe)
     " "                                      # figure space (aligning tabular numbers)
 )
 # invisible or corrupting characters: always worth a look
@@ -408,6 +409,9 @@ def main():
                     scripts = {script_of(c) for c in w if c.isalpha()}
                     if len(scripts) > 1:
                         rep("ERROR", f"{h}: mixed-alphabet word '{w}' {sorted(scripts)} (look-alike letters?)")
+                for m in re.finditer("[\"']", t):
+                    rep("WARN", f"{h}: straight quote (book style is curly, see pipeline/curly_quotes.py): "
+                                f"'{snippet(t, m)}'")
                 for pat, what in SPACING:
                     for m in re.finditer(pat, t):
                         rep("WARN", f"{h}: {what}: '{snippet(t, m)}'")
@@ -423,8 +427,6 @@ def main():
             for o, c in ("()", "[]", ("“", "”")):
                 if t.count(o) != t.count(c):
                     rep("WARN", f"{h}: unbalanced {o}{c} in '{' '.join(t.split())[:60]}…'")
-            if t.count('"') % 2:
-                rep("WARN", f"{h}: odd number of \" in '{' '.join(t.split())[:60]}…'")
 
     print(f"\nletters: {len(letters)} ({nums[0] if nums else '-'}..{nums[-1] if nums else '-'}), "
           f"page anchors: {len(roman)} roman + {len(arabic)} arabic")

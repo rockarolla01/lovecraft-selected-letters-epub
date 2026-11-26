@@ -35,7 +35,8 @@ paths:
   really prints it. Errata pages are exempt from the mixed-alphabet check (they quote misprints).
 - Spacing: no space before `, ; : ? !`, no double spaces, no `--`, ellipses spaced `. . .` as the
   book prints them. Lovecraft's own `! ! !` or `?&%$:()` are accepted WARNs.
-- Balanced `()`, `[]` and `"` per paragraph outside verse; quotations running over several
+- Curly quotes only (`“ ” ‘ ’`); a straight `"` or `'` in text is a WARN.
+- Balanced `()`, `[]` and `“”` per paragraph outside verse; quotations running over several
   paragraphs are accepted WARNs.
 - Letter headings: digits must not be split or mixed with `I`/`l`/`O` (old-style numerals, see
   the proof-reading rules).
