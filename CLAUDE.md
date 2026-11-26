@@ -23,6 +23,8 @@ lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
   draft.txt                          hand-typed start of the Vol. 2 text
   pdf_source/                        NOT in git
 pipeline/                            Python tools shared by all volumes (see below)
+scripts/                             PowerShell wrappers for the pipeline tools, per volume number
+                                     (build, check_epub, extract_epub, merge_epub, merge_text; see docs/howto.md)
 lexicon/custom.dic                   Lovecraft-specific words (spell-check whitelist), shared by all
                                      volumes; master copy, import into Sigil's user dictionary
 tools/epubcheck-5.3.0/               EPUB validator shared by all volumes, NOT in git (ignored)
@@ -43,6 +45,7 @@ cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_
 java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
 ../.venv/Scripts/python -I ../pipeline/extract_epub.py lovecraft_selected_letters_1.epub src   # after Sigil; REPLACES src/
 ../.venv/Scripts/python -I ../pipeline/merge_epub.py src merged_output.txt --order epub_files.txt
+../.venv/Scripts/python -I ../pipeline/merge_text.py src merged_text.txt [--markers]   # plain text, no tags
 .venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
 .venv/Scripts/python -I pipeline/optimize_images.py lovecraft-selected-letters-1/src [--dry-run]   # downscale/recompress images
 ```
