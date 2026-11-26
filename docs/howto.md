@@ -9,14 +9,28 @@ zip order in `epub_files.txt`. The commands below run from inside that folder in
 Quickest way, from the repo root in PowerShell:
 
 ```powershell
-.\build.ps1 1      # build Vol. 1; run without a number to be asked for one
+.\scripts\build.ps1 1      # build Vol. 1; run without a number to be asked for one
 ```
 
-It deletes the old `.epub`, rebuilds it, and waits for a key press before exiting (so a
-double-clicked window stays open). If Windows blocks the script, run
-`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, or start it with
-`powershell -ExecutionPolicy Bypass -File .\build.ps1 1`. It only builds; for the structure check
-and epubcheck use the commands below or the `/epub-check-build` skill.
+It deletes the old `.epub` and rebuilds it. It only builds; for epubcheck use the commands below
+or the `/epub-check-build` skill.
+
+`scripts\` holds PowerShell wrappers around the `pipeline\` tools. Each takes the volume number
+(or asks for it) and runs the tool on that volume with the `.venv` Python:
+
+| Script | Runs | Notes |
+|---|---|---|
+| `build.ps1 N` | `build_epub.py` | rebuilds `lovecraft_selected_letters_N.epub` |
+| `check_epub.ps1 N [-FirstLetter K]` | `check_epub.py` | first letter defaults to 1 for Vol. 1, 179 for Vol. 2 |
+| `extract_epub.ps1 N [-Epub path] [-Force]` | `extract_epub.py` | **replaces `src\`**; lists uncommitted changes there and asks first unless `-Force` |
+| `merge_epub.ps1 N [-Out file]` | `merge_epub.py` | `merged_output.txt`, markup kept |
+| `merge_text.ps1 N [-Out file] [-Markers]` | `merge_text.py` | `merged_text.txt`, plain text |
+
+When run in a console window (e.g. double-clicked), they wait for a key press before exiting so
+the window stays open. They skip that wait when input or output is redirected, or when the
+`NO_WAIT` environment variable is set. If Windows blocks the scripts, run
+`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, or start one with
+`powershell -ExecutionPolicy Bypass -File .\scripts\build.ps1 1`.
 
 Or by hand, in Git Bash:
 
@@ -55,3 +69,14 @@ download it from https://github.com/w3c/epubcheck/releases and unpack it there.
 This joins every text file in `src/` (XHTML, OPF, NCX, CSS; images and fonts skipped) in
 `epub_files.txt` order, with the markup kept. Use it to search or spell-check the whole book at once.
 `merged*.txt` is not tracked in git.
+
+For plain text without markup:
+
+```bash
+../.venv/Scripts/python -I ../pipeline/merge_text.py src merged_text.txt [--markers]
+```
+
+This takes the XHTML files in OPF spine (reading) order, strips all tags, decodes entities, and puts
+each block (paragraph, heading, list item) and each `<br/>` on its own line, with a blank line
+between files. `--markers` starts each file with a `===== OEBPS/Text/SectionNNNN.xhtml =====` line
+so you can trace a hit back to its source file.
