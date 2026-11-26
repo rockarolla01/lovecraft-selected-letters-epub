@@ -3,6 +3,10 @@
 The goal is a repeatable procedure: **scanned PDF → OCR → suspect detection → human review → EPUB**,
 reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and VPSs are available).
 
+Quote style for all volumes: curly quotes (`“ ” ‘ ’`, apostrophe `’`). Vol. 1 was converted from
+straight quotes with `pipeline/curly_quotes.py`; `check_epub.py` warns about any straight quote left
+in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quotes.py` on its output).
+
 ## Status (last updated 2026-11-26)
 
 | Phase | Step | State |
@@ -40,10 +44,6 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 - VPS specs (GPU or not), which matter only for running a larger LLM.
 - Roman page anchors xix–xx are absent in Vol. 1, presumably blank pages (a `check_epub.py` WARN).
 - The `volumes/volN` layout from the README is not applied yet.
-- Quote style: Vol. 1 letters use straight quotes only (~7,500 `"` and ~1,900 `'`), while
-  `docs/epub-conventions.md` says "curly quotes"; the only curly ones are three `’` in
-  `Illustrations.xhtml` and `Preface.xhtml`. Decide on one style for all volumes, then make the doc,
-  those three, and the generator agree (and add a `check_epub.py` rule for it).
 - Accepted `check_epub.py` WARNs in Vol. 1:
   - Contents 6 and 72: the book's Contents dates differ from the letter headings (listed in
     `ErrataUncorrected.xhtml`, group "Contents"); Contents 78 (Winifred V. vs. Virginia Jackson);

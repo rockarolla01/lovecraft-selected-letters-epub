@@ -43,7 +43,8 @@ Generated volumes must match this structure.
 - Section break: `<p class="dinkus">* * * * *</p>`.
 - Verse: `div.poemLeft` / `poemLeftWide` / `poemDefault`, `centerNoMargins`, `poemNewStanza`,
   `doubleIndent`, `hangingDoubleIndent`, `poemTitleNormalLine1/2`, `poemTitleLeftItalic`, `poemAuthor`.
-- Italic titles: `<i>…</i>`. Typography: em dash `—`, curly quotes, `&amp;`.
+- Italic titles: `<i>…</i>`. Typography: em dash `—`, curly quotes `“ ” ‘ ’` (apostrophe and
+  elisions such as *’tis, ’em, ’96* are `’`; never straight `"` `'` in text), `&amp;`.
 
 ## Page anchors
 `<a id="pageN"></a>` at the exact point in the text where printed page N begins (roman `pagev`…`pagexxix`
