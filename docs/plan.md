@@ -3,12 +3,12 @@
 The goal is a repeatable procedure: **scanned PDF → OCR → suspect detection → human review → EPUB**,
 reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and VPSs are available).
 
-## Status (last updated 2026-11-25)
+## Status (last updated 2026-11-26)
 
 | Phase | Step | State |
 |---|---|---|
 | 0. Vol. 1 polish | 1. Code-only CSS/structure cleanup | **done** (fb2-books commit `14d89b3`, imported here) |
-| | 2. Automated structure check | **done**: `pipeline/check_epub.py` |
+| | 2. Automated structure check | **done**: `pipeline/check_epub.py` (structure, Contents vs. letters, text hygiene; rules in `.claude/rules/epub-sources.md`) |
 | | 3a. Find misprints the user corrected silently (not yet in errata) | todo; needs OCR of the Vol. 1 scans |
 | | 3b. Find misprints still uncorrected in Vol. 1 | todo; can start now on the existing text |
 | | 4. OCR both Vol. 1 scans, diff against the epub (accuracy + leftover typos) | todo |
@@ -40,6 +40,20 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 - VPS specs (GPU or not), which matter only for running a larger LLM.
 - Roman page anchors xix–xx are absent in Vol. 1, presumably blank pages (a `check_epub.py` WARN).
 - The `volumes/volN` layout from the README is not applied yet.
+- Quote style: Vol. 1 letters use straight quotes only (~7,500 `"` and ~1,900 `'`), while
+  `docs/epub-conventions.md` says "curly quotes"; the only curly ones are three `’` in
+  `Illustrations.xhtml` and `Preface.xhtml`. Decide on one style for all volumes, then make the doc,
+  those three, and the generator agree (and add a `check_epub.py` rule for it).
+- Accepted `check_epub.py` WARNs in Vol. 1:
+  - Contents 6 and 72: the book's Contents dates differ from the letter headings (listed in
+    `ErrataUncorrected.xhtml`, group "Contents"); Contents 78 (Winifred V. vs. Virginia Jackson);
+    Contents 128 (day spelled "the Third");
+  - Lovecraft's own text: Section0008 open bracket; Section0056 multi-paragraph quotation;
+    `! ! !` (0087), `?&%$:()` (0121), `. . . ?` (0129), `. . . . ,` (0083). Also intentional though not
+    flagged: `&c.————` (0019).
+  - The ellipsis cases in 0152 and 0165 (`!!!...`) are for manual fixing by the user.
+- Contents entries 96 and 138 had a transcription error (date and recipient copied from the line
+  above); fixed to match the book, no errata entry.
 
 ## Pipeline design
 
@@ -92,7 +106,7 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 - **Web evidence:** only for unknown words that survive the above. Self-hosted **SearXNG**
   (`"word" Lovecraft`), Wiktionary/Wikipedia APIs, Google Books Ngram. Results are cached, shown as
   evidence, and never applied automatically.
-- **Test set:** Vol. 1's `misprints.md` is labelled data; measure detector recall on it.
+- **Test set:** Vol. 1's errata pages (`ErrataCorrected`/`ErrataUncorrected`) are labelled data; measure detector recall on it.
 
 ### 5. Review UI
 - A local web page (Flask or static HTML + JSON) showing the scan crop(s), each engine's reading,
@@ -117,7 +131,7 @@ reused for vols. 2–5. The user prefers free, self-hostable tools (Docker and V
 3. **Older drafts (supporting).** Word diffs of `lovecraft-selected-letters-1.fb2` /
    `*_pre-epub_conversion.txt` against the current epub. Both drafts
    were removed from the tree; recover them from git history (`git show 492cca6:<path>`).
-4. Remove anything already in `misprints.md` / `ErrataCorrected` / `ErrataUncorrected`.
+4. Remove anything already in `ErrataCorrected` / `ErrataUncorrected` (or in the optional `misprints.md` draft).
 5. The user reviews each item: corrected-errata / uncorrected-errata / revert (transcription error) / ignore.
    Then regenerate the errata pages.
 

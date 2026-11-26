@@ -102,4 +102,5 @@ Entry forms (checked by `pipeline/check_errata.py`; procedure in `.claude/rules/
 - Suspects that were checked and found correct (old conventions, legitimate archaic forms) go at the
   end of `ErrataUncorrected.xhtml` under `<h2>Checked, not errors</h2>`, as `⇒ <i>not an error</i>`
   plus a note block; that section is ordered by letter on its own.
-Working notes for both lists: `lovecraft-selected-letters-1/misprints.md`.
+Optional draft for both lists: `lovecraft-selected-letters-<N>/misprints.md`, notes on suspects not yet
+written up as entries. The errata pages are the record; the draft may be missing.

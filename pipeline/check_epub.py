@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Structural checks for an unpacked EPUB source folder (the folder that holds
-META-INF/ and OEBPS/).  Complements epubcheck with book-specific rules.
+META-INF/ and OEBPS/).  Complements epubcheck with book-specific rules:
+structure (manifest, links, CSS classes, nav/ncx, letter template and numbering,
+Contents entries, page anchors) and text hygiene (comments, invisible or
+unexpected characters, mixed-alphabet words, empty elements, unbalanced
+quotes/brackets, suspicious spacing, OCR-style digits in letter headings).
 
 Usage:
     python pipeline/check_epub.py <epub-src-dir> [--first-letter N]
@@ -11,6 +15,7 @@ import argparse
 import os
 import re
 import sys
+import unicodedata
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from urllib.parse import unquote
@@ -38,6 +43,52 @@ text-transform top vertical-align white-space widows width word-spacing
 """.split())
 
 ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
+
+# non-letter, non-ASCII characters the books legitimately use; anything else is reported
+ALLOWED_SYMBOLS = set(
+    "¢°¼½¾×⅛"  # cent, degree, fractions, multiplication
+    "–—’″⇒"              # en/em dash, apostrophe, double prime, errata arrow
+    " "                                      # figure space (aligning tabular numbers)
+)
+# invisible or corrupting characters: always worth a look
+SUSPECT_CHARS = {" ": "no-break space", "­": "soft hyphen", "​": "zero-width space",
+                 "﻿": "BOM / zero-width no-break space", "�": "replacement character"}
+# pages that quote misprints verbatim (mixed alphabets etc. are deliberate there)
+ERRATA_RE = re.compile(r"Errata\w*\.xhtml$")
+# block elements that must not be empty
+BLOCK_TAGS = {"p", "li", "h1", "h2", "h3", "div", "blockquote"}
+# containers of verse, where brackets and quotes routinely span lines
+POEM_CLASS_RE = re.compile(r"^poem|centerNoMargins")
+SPACING = [
+    (r"\s[,;:?!]", "space before punctuation"),
+    (r"\S {2,}\S", "double space"),
+    (r"--", "double hyphen instead of a dash"),
+    (r"(?<![. ])\.{2,}|\.{2,}(?![. ])", "unspaced ellipsis (book style is '. . .')"),
+]
+
+
+def text_with_breaks(e):
+    """itertext() with <br/> as a newline, so lines joined by <br/> don't run together,
+    and an inline <img/> as U+FFFC, so the spaces around it don't look like a double space."""
+    parts = [e.text or ""]
+    for c in e:
+        if c.tag.endswith("}br"):
+            parts.append("\n")
+        elif c.tag.endswith("}img"):
+            parts.append("￼")
+        else:
+            parts.append(text_with_breaks(c))
+        parts.append(c.tail or "")
+    return "".join(parts)
+
+
+def snippet(text, m, width=25):
+    return " ".join(text[max(0, m.start() - width):m.end() + width].split())
+
+
+def script_of(ch):
+    name = unicodedata.name(ch, "")
+    return name.split()[0] if name else "?"
 
 
 def roman_to_int(s):
@@ -80,6 +131,7 @@ def main():
     ap.add_argument("src")
     ap.add_argument("--first-letter", type=int, default=1)
     args = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8", errors="backslashreplace")  # book text, not cp1251
     rep = Report()
     root = args.src
 
@@ -201,8 +253,28 @@ def main():
             continue
         letters.append((int(m.group(1)), h, text))
         title = d.find("x:head/x:title", NS)
-        if title is None or " ".join(title.text.split()) != text:
+        if title is None or " ".join((title.text or "").split()) != text:
             rep("WARN", f"{h}: <title> '{title.text if title is not None else None}' != h1 '{text}'")
+        # letter template
+        fm = re.fullmatch(r"Section(\d{4})\.xhtml", os.path.basename(h))
+        if fm and int(fm.group(1)) != int(m.group(1)):
+            rep("ERROR", f"{h}: file number {fm.group(1)} != letter number {m.group(1)}")
+        if len(d.findall(".//x:h1", NS)) != 1:
+            rep("ERROR", f"{h}: letter file must have exactly one <h1>")
+        if list(h1):
+            rep("WARN", f"{h}: markup inside the letter <h1>: {[c.tag.split('}')[1] for c in h1]}")
+        body_divs = d.findall("x:body/x:div", NS)
+        if not any(e.get("class") == "textBody" for e in body_divs):
+            rep("ERROR", f"{h}: no <div class=\"textBody\"> directly in <body>")
+        if d.find(".//x:div[@class='letterHeadingsBlock']", NS) is None:
+            rep("ERROR", f"{h}: no <div class=\"letterHeadingsBlock\">")
+        # OCR-style digits in dates/addresses (old-style 1 read as I or l, split numbers)
+        for hp in d.iterfind(".//x:div[@class='letterHeadingsBlock']/x:p", NS):
+            if not (hp.get("class") or "").startswith("letterHeading"):
+                continue
+            ht = text_with_breaks(hp)
+            for mm in re.finditer(r"\b[Il]\d|\d[Il]\b|\b[Il] \d|\bO\d|\dO\b|\d \d", ht):
+                rep("WARN", f"{h}: letter heading digits? '{snippet(ht, mm, 12)}'")
     nums = [n for n, _, _ in letters]
     expected = list(range(args.first_letter, args.first_letter + len(nums)))
     if nums != expected:
@@ -212,6 +284,57 @@ def main():
     for n, h, text in letters:
         if nav_labels.get(h) not in (None, text):
             rep("WARN", f"nav label for {h} '{nav_labels.get(h)}' != h1 '{text}'")
+
+    # ---- Contents entries vs letters: order, link target, recipient, start page
+    start_page, last_page = {}, None
+    for h in spine_files:
+        if h not in docs:
+            continue
+        start = None  # page in effect where the <h1> is
+        for e in docs[h].iter():
+            if e.tag == "{%s}h1" % NS["x"] and start is None:
+                start = last_page
+            pm = re.fullmatch(r"page(\d+)", e.get("id") or "")
+            if pm:
+                last_page = int(pm.group(1))
+        start_page[h] = start
+    letter_files = {h for _, h, _ in letters}
+    for ch, cd in docs.items():
+        ol = cd.find(".//x:ol[@class='contentLettersList']", NS)
+        if ol is None:
+            continue
+        items = ol.findall("x:li", NS)
+        if len(items) != len(letters):
+            rep("ERROR", f"{ch}: {len(items)} Contents entries but {len(letters)} letters")
+        for i, (li, (n, h, text)) in enumerate(zip(items, letters), 1):
+            t = li.find("x:p[@class='contentLetterTitle']", NS)
+            a = li.find(".//x:p[@class='contentLetterDescrPage']/x:a", NS)
+            if t is None or a is None:
+                rep("ERROR", f"{ch}: Contents entry {i} lacks contentLetterTitle or page link")
+                continue
+            target = os.path.normpath(os.path.join(os.path.dirname(ch), unquote(a.get("href", "").split("#")[0])))
+            if target != h:
+                rep("ERROR", f"{ch}: Contents entry {i} links to {target}, letter {n} is {h}")
+            recip = " ".join("".join(t.itertext()).split()).split(" / ")[0]
+            h1_recip = re.sub(r"^\d+\.\s+(TO\s+)?", "", text)
+            # group letters: Contents "THE GALLOMO" vs h1 "THE GALLOMO (TO GALPIN, ...)"
+            if recip.upper() not in (h1_recip.upper(), h1_recip.split(" (")[0].upper()):
+                rep("WARN", f"{ch}: Contents entry {i} '{recip}' != h1 '{text}'")
+            # date: Contents year and day must appear among the numbers of the letter heading
+            cdate = " ".join("".join(t.itertext()).split()).partition(" / ")[2]
+            head_nums = set()
+            for hp in docs[h].iterfind(".//x:div[@class='letterHeadingsBlock']/x:p", NS):
+                if (hp.get("class") or "").startswith("letterHeading"):
+                    head_nums |= {int(x) for x in re.findall(r"\d+", text_with_breaks(hp))}
+            cyear = re.findall(r"\b1[89]\d\d\b", cdate)
+            cday = re.findall(r"\b\d{1,2}\b", cdate)
+            if head_nums and any(y > 1800 for y in head_nums) and cyear and int(cyear[0]) not in head_nums:
+                rep("WARN", f"{ch}: Contents entry {i} date '{cdate}': year not in letter {n} heading")
+            elif head_nums and cday and int(cday[0]) not in head_nums:
+                rep("WARN", f"{ch}: Contents entry {i} date '{cdate}': day not in letter {n} heading")
+            page = "".join(a.itertext()).strip()
+            if page.isdigit() and target in letter_files and start_page.get(target) != int(page):
+                rep("WARN", f"{ch}: Contents entry {i} says page {page}, letter starts on page {start_page.get(target)}")
 
     # ---- page anchors in reading order
     pages = []
@@ -233,6 +356,75 @@ def main():
         gaps = [(a, b) for a, b in zip(seq, seq[1:]) if b - a > 1]
         if gaps:
             rep("WARN", f"{name} page anchor gaps (may be blank/illustration pages): {gaps}")
+
+    # ---- text hygiene (raw files: comments, odd characters)
+    for h in sorted(hrefs):
+        if not h.endswith((".xhtml", ".css", ".opf", ".ncx")):
+            continue
+        with open(os.path.join(opf_dir, h), encoding="utf-8") as f:
+            raw = f.read()
+        if h.endswith(".css"):
+            raw = re.sub(r"/\*.*?\*/", "", raw, flags=re.S)  # CSS comments are fine
+        elif "<!--" in raw:
+            rep("WARN", f"{h}: contains <!-- comment --> ({raw.count('<!--')}x)")
+        for ch, name in SUSPECT_CHARS.items():
+            if ch in raw:
+                rep("WARN", f"{h}: {name} U+{ord(ch):04X} ({raw.count(ch)}x)")
+        odd = Counter(ch for ch in raw if ord(ch) > 127 and ch not in SUSPECT_CHARS
+                      and not unicodedata.category(ch).startswith("L") and ch not in ALLOWED_SYMBOLS)
+        for ch, k in sorted(odd.items()):
+            kind = "combining mark" if unicodedata.category(ch).startswith("M") else "unexpected character"
+            m = re.search(re.escape(ch), raw)
+            rep("WARN", f"{h}: {kind} U+{ord(ch):04X} {unicodedata.name(ch, '?')} ({k}x), e.g. '{snippet(raw, m, 15)}'")
+
+    # ---- text hygiene (parsed body text)
+    X = "{%s}" % NS["x"]
+    for h in spine_files:
+        d = docs.get(h)
+        body = d.find("x:body", NS) if d is not None else None
+        if body is None:
+            continue
+        errata = bool(ERRATA_RE.search(h))
+        parent = {c: p for p in body.iter() for c in p}
+        for e in body.iter():
+            tag = e.tag.replace(X, "")
+            has_content = "".join(e.itertext()).strip() or e.find(".//x:img", NS) is not None
+            if tag in BLOCK_TAGS and not has_content and not len(e):
+                rep("WARN", f"{h}: empty <{tag} class=\"{e.get('class') or ''}\">")
+            elif tag in ("i", "b", "span") and not has_content:
+                rep("WARN", f"{h}: empty <{tag}>")
+            if tag in ("i", "b") and not (e.tail or "").strip() and e in parent:
+                sib = list(parent[e])
+                k = sib.index(e)
+                if k + 1 < len(sib) and sib[k + 1].tag == e.tag:
+                    rep("WARN", f"{h}: adjacent <{tag}>…</{tag}><{tag}> (merge?): '{''.join(e.itertext())[-20:]}'")
+        # words, spacing, balance per paragraph / list item
+        for p in body.iter():
+            if p.tag not in (X + "p", X + "li"):
+                continue
+            t = text_with_breaks(p)
+            if not errata:
+                for w in re.findall(r"\w+", t):
+                    scripts = {script_of(c) for c in w if c.isalpha()}
+                    if len(scripts) > 1:
+                        rep("ERROR", f"{h}: mixed-alphabet word '{w}' {sorted(scripts)} (look-alike letters?)")
+                for pat, what in SPACING:
+                    for m in re.finditer(pat, t):
+                        rep("WARN", f"{h}: {what}: '{snippet(t, m)}'")
+            in_poem = False
+            q = parent.get(p)
+            while q is not None:
+                if POEM_CLASS_RE.match(q.get("class") or ""):
+                    in_poem = True
+                    break
+                q = parent.get(q)
+            if in_poem or errata:
+                continue
+            for o, c in ("()", "[]", ("“", "”")):
+                if t.count(o) != t.count(c):
+                    rep("WARN", f"{h}: unbalanced {o}{c} in '{' '.join(t.split())[:60]}…'")
+            if t.count('"') % 2:
+                rep("WARN", f"{h}: odd number of \" in '{' '.join(t.split())[:60]}…'")
 
     print(f"\nletters: {len(letters)} ({nums[0] if nums else '-'}..{nums[-1] if nums else '-'}), "
           f"page anchors: {len(roman)} roman + {len(arabic)} arabic")
