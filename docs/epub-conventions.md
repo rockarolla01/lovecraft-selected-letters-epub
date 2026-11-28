@@ -51,6 +51,34 @@ Generated volumes must match this structure.
 in the Contents/Preface, arabic `page1`…`page362` in the body). They must be unique and in reading order.
 Errata and Contents link to them.
 
+## Cover and illustration pages
+Full-screen pages sized with percentages of the screen, never `vh` (PocketBook ignores `vh`: an
+`<img>` with a caption splits across screens, and Sigil's `100vh` cover div leaves a blank page after
+the cover). Both kinds use `<html class="fullPage">` and `<body class="fullPage">`, link `stylesheet.css`,
+and need `properties="svg"` on their manifest item.
+
+Covers (`cover.xhtml`, `BackCover.xhtml`): a single `<svg class="fullPage" width="100%" height="100%"
+preserveAspectRatio="xMidYMid meet" viewBox="0 0 W H">` holding the `<image>`.
+
+Illustrations: one `<figure class="fullPage">` per screen. The image is an SVG at a percentage of the
+screen height; the caption is an ordinary `<figcaption>`, so it follows the reader's font settings:
+```html
+<body class="fullPage">
+  <h1 class="hidden">Young Alfred Galpin</h1>
+  <figure class="fullPage">
+    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="100%" height="90%"
+         preserveAspectRatio="xMidYMax meet" role="img" aria-label="Young Alfred Galpin" viewBox="0 0 665 856">
+      <image width="665" height="856" xlink:href="../Images/07_alfred_galpin.jpg"/>
+    </svg>
+    <figcaption class="illustrationCaption">Young Alfred Galpin</figcaption>
+  </figure>
+</body>
+```
+- SVG height: `90%` for a one-line caption, `85%` for a two-line one (Boston photo), `100%` with no caption
+  (second image on `PicSpecimenOfLetters1`). Tested on a PocketBook Era.
+- `xMidYMax` keeps the image right above its caption.
+- A page anchor goes at the start of the `<figcaption>`, not on its own line (an extra line would overflow the screen).
+
 ## Contents page
 `ol.contentLettersList > li` with `p.contentLetterTitle` ("RECIPIENT / DATE"), `div.contentLetterDescr`
 holding the summary in `p.contentLetterDescrLastLine` and `p.contentLetterDescrPage` (a link to the letter's section).

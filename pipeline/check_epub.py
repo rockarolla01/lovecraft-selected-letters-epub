@@ -38,7 +38,7 @@ font-variant font-variant-numeric font-weight height left letter-spacing line-he
 list-style list-style-position list-style-type margin margin-bottom margin-left
 margin-right margin-top max-height max-width min-height orphans padding padding-bottom
 padding-left padding-right padding-top page-break-after page-break-before
-page-break-inside position right src text-align text-decoration text-indent
+page-break-inside position right src text-align text-anchor text-decoration text-indent
 text-transform top vertical-align white-space widows width word-spacing
 """.split())
 
