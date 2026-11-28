@@ -33,7 +33,7 @@ SEMANTIC_CLASSES = {"footnoteAnchor", "footnoteLink"}
 
 KNOWN_CSS_PROPS = set("""
 background background-color border border-collapse border-bottom border-top
-color display float font font-family font-feature-settings font-size font-style
+break-after break-before break-inside color display float font font-family font-feature-settings font-size font-style
 font-variant font-variant-numeric font-weight height left letter-spacing line-height
 list-style list-style-position list-style-type margin margin-bottom margin-left
 margin-right margin-top max-height max-width min-height orphans padding padding-bottom
