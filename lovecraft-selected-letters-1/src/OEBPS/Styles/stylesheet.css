@@ -191,13 +191,16 @@ p, li {
   display: none;
 }
 /*various book sections*/
-figure.illustration {
-  margin: 1em 0 0 0; /* replaces the default figure margins (1em 40px) */
-  text-indent: 0;
-  width: 100%;
-  text-align: center;
-  display: inline-block;
-  page-break-inside: avoid; /* Keeps image and caption together */
+/* full-screen image pages (covers, illustrations): <html class="fullPage">, <body class="fullPage">,
+   one <svg class="fullPage" width="100%" height="100%" viewBox=...> per screen, caption as SVG <text>.
+   No vh: PocketBook ignores it, and a 100vh box overflows into a blank page. */
+html.fullPage, body.fullPage {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+svg.fullPage {
+  display: block; /* no line box (and descender gap) around the SVG */
 }
 .illustrationCaption {
   margin-top: 0.6em;

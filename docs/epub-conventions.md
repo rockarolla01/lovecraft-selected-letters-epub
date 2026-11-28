@@ -51,6 +51,27 @@ Generated volumes must match this structure.
 in the Contents/Preface, arabic `page1`…`page362` in the body). They must be unique and in reading order.
 Errata and Contents link to them.
 
+## Cover and illustration pages
+Covers and illustrations are full-screen SVG pages, so image and caption always fit one screen
+(PocketBook ignores `vh`: an `<img>` with a caption splits across screens, and Sigil's `100vh` cover div
+leaves a blank page after the cover). The caption is SVG `<text>` below the image, inside the viewBox:
+```html
+<html class="fullPage" …>  <!-- head links stylesheet.css -->
+<body class="fullPage">
+  <h1 class="hidden">Young Alfred Galpin</h1>
+  <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="fullPage" version="1.1"
+       width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Young Alfred Galpin" viewBox="0 0 665 924">
+    <image width="665" height="856" xlink:href="../Images/07_alfred_galpin.jpg"/>
+    <text class="illustrationCaption" text-anchor="middle" font-size="34" font-family="Georgia, Bookerly, Times, serif"
+          font-variant="small-caps"><tspan x="332" y="910">Young Alfred Galpin</tspan></text>
+  </svg>
+</body>
+```
+- viewBox = image size plus room for the caption (font size ≈ 4% of the image height, one or two
+  `<tspan>` lines); a narrow image gets a wider viewBox (image centred with `x`) instead of a wrapped caption.
+- One `<svg>` per screen; a page with two images has two `<svg>`s and no caption on the second.
+- The manifest item needs `properties="svg"`. No `vh` anywhere.
+
 ## Contents page
 `ol.contentLettersList > li` with `p.contentLetterTitle` ("RECIPIENT / DATE"), `div.contentLetterDescr`
 holding the summary in `p.contentLetterDescrLastLine` and `p.contentLetterDescrPage` (a link to the letter's section).

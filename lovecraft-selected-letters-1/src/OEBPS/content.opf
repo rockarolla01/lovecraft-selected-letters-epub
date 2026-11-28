@@ -60,7 +60,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="Illustrations.xhtml" href="Text/Illustrations.xhtml" media-type="application/xhtml+xml"/>
     <item id="Preface.xhtml" href="Text/Preface.xhtml" media-type="application/xhtml+xml"/>
     <item id="HalfTitle.xhtml" href="Text/HalfTitle.xhtml" media-type="application/xhtml+xml"/>
-    <item id="Frontispiece.xhtml" href="Text/Frontispiece.xhtml" media-type="application/xhtml+xml"/>
+    <item id="Frontispiece.xhtml" href="Text/Frontispiece.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="Section0002.xhtml" href="Text/Section0002.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0003.xhtml" href="Text/Section0003.xhtml" media-type="application/xhtml+xml"/>
@@ -120,7 +120,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="Section0057.xhtml" href="Text/Section0057.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0058.xhtml" href="Text/Section0058.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0059.xhtml" href="Text/Section0059.xhtml" media-type="application/xhtml+xml"/>
-    <item id="PicSpecimenOfLetters1.xhtml" href="Text/PicSpecimenOfLetters1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicSpecimenOfLetters1.xhtml" href="Text/PicSpecimenOfLetters1.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="Section0060.xhtml" href="Text/Section0060.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0061.xhtml" href="Text/Section0061.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0062.xhtml" href="Text/Section0062.xhtml" media-type="application/xhtml+xml"/>
@@ -172,8 +172,8 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="Section0108.xhtml" href="Text/Section0108.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0109.xhtml" href="Text/Section0109.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0110.xhtml" href="Text/Section0110.xhtml" media-type="application/xhtml+xml"/>
-    <item id="PicSpecimenOfLetters2.xhtml" href="Text/PicSpecimenOfLetters2.xhtml" media-type="application/xhtml+xml"/>
-    <item id="PicAlfredGalpin.xhtml" href="Text/PicAlfredGalpin.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicSpecimenOfLetters2.xhtml" href="Text/PicSpecimenOfLetters2.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicAlfredGalpin.xhtml" href="Text/PicAlfredGalpin.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="Section0111.xhtml" href="Text/Section0111.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0112.xhtml" href="Text/Section0112.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0113.xhtml" href="Text/Section0113.xhtml" media-type="application/xhtml+xml"/>
@@ -224,8 +224,8 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="Section0158.xhtml" href="Text/Section0158.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0159.xhtml" href="Text/Section0159.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0160.xhtml" href="Text/Section0160.xhtml" media-type="application/xhtml+xml"/>
-    <item id="PicLovecraftInBoston.xhtml" href="Text/PicLovecraftInBoston.xhtml" media-type="application/xhtml+xml"/>
-    <item id="PicLovecraftSilhouette.xhtml" href="Text/PicLovecraftSilhouette.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicLovecraftInBoston.xhtml" href="Text/PicLovecraftInBoston.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicLovecraftSilhouette.xhtml" href="Text/PicLovecraftSilhouette.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="Section0161.xhtml" href="Text/Section0161.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0162.xhtml" href="Text/Section0162.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0163.xhtml" href="Text/Section0163.xhtml" media-type="application/xhtml+xml"/>
@@ -247,7 +247,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="Colophon.xhtml" href="Text/Colophon.xhtml" media-type="application/xhtml+xml"/>
     <item id="BackFlap.xhtml" href="Text/BackFlap.xhtml" media-type="application/xhtml+xml"/>
     <item id="BackCoverAnnotation.xhtml" href="Text/BackCoverAnnotation.xhtml" media-type="application/xhtml+xml"/>
-    <item id="BackCover.xhtml" href="Text/BackCover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackCover.xhtml" href="Text/BackCover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="Contents.xhtml" href="Text/Contents.xhtml" media-type="application/xhtml+xml"/>
     <item id="ncx" href="ncx/toc.ncx" media-type="application/x-dtbncx+xml"/>
     <item id="ErrataCorrected.xhtml" href="Text/ErrataCorrected.xhtml" media-type="application/xhtml+xml"/>
