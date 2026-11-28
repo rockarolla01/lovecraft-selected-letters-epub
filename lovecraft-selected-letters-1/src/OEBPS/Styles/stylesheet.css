@@ -300,6 +300,9 @@ div.signature {
   text-indent: 0;
   margin-top: 0.8em;
   text-align: start;
+  /* keep multi-line signatures on one page */
+  page-break-inside: avoid;
+  break-inside: avoid;
 }
 p.letterSignature3 {
   text-indent: 0;
