@@ -202,10 +202,8 @@ html.fullPage, body.fullPage {
 svg.fullPage {
   display: block; /* no line box (and descender gap) around the SVG */
 }
-.illustrationCaption {
-  margin-top: 0.6em;
-  text-indent: 0;
-  text-align: center;
+text.illustrationCaption { /* SVG caption; font-size stays on the <text>, in viewBox units */
+  text-anchor: middle;
   font-variant: small-caps;
   font-family: Georgia, Bookerly, Times, serif;
 }

@@ -62,11 +62,12 @@ leaves a blank page after the cover). The caption is SVG `<text>` below the imag
   <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="fullPage" version="1.1"
        width="100%" height="100%" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Young Alfred Galpin" viewBox="0 0 665 924">
     <image width="665" height="856" xlink:href="../Images/07_alfred_galpin.jpg"/>
-    <text class="illustrationCaption" text-anchor="middle" font-size="34" font-family="Georgia, Bookerly, Times, serif"
-          font-variant="small-caps"><tspan x="332" y="910">Young Alfred Galpin</tspan></text>
+    <text class="illustrationCaption" font-size="34"><tspan x="332" y="910">Young Alfred Galpin</tspan></text>
   </svg>
 </body>
 ```
+- Caption font, small caps and centring come from `text.illustrationCaption` in the stylesheet; only
+  `font-size` is on the `<text>`, because it is in viewBox units.
 - viewBox = image size plus room for the caption (font size ≈ 4% of the image height, one or two
   `<tspan>` lines); a narrow image gets a wider viewBox (image centred with `x`) instead of a wrapped caption.
 - One `<svg>` per screen; a page with two images has two `<svg>`s and no caption on the second.
