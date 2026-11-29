@@ -421,17 +421,13 @@ div.poemDefault p.doubleIndent, div.poemLeft p.doubleIndent, div.poemLeftWide p.
 }
 /* Letter 49: the long 9th line of each stanza stands outside the poemNarrow block (starts further left).
    On wide screens it keeps the common 3em hang above: left of the whole block, which starts at 15%. */
-/* titles, author and brace: no hang */
+/* titles and author: no hang */
 div.poemDefault p.poemTitleLeftItalic, div.poemLeft p.poemTitleLeftItalic, div.poemLeftWide p.poemTitleLeftItalic,
 div.poemDefault p.poemTitleNormal, div.poemLeft p.poemTitleNormal, div.poemLeftWide p.poemTitleNormal,
 div.poemDefault p.poemTitleNormalLine1, div.poemLeft p.poemTitleNormalLine1, div.poemLeftWide p.poemTitleNormalLine1,
 div.poemDefault p.poemTitleNormalLine2, div.poemLeft p.poemTitleNormalLine2, div.poemLeftWide p.poemTitleNormalLine2,
 div.poemDefault p.poemAuthor, div.poemLeft p.poemAuthor, div.poemLeftWide p.poemAuthor {
   padding-left: 0;
-  text-indent: 0;
-}
-div.poemDefault p.threeLineCurlyBracket, div.poemLeft p.threeLineCurlyBracket, div.poemLeftWide p.threeLineCurlyBracket {
-  padding-left: 0.5rem;
   text-indent: 0;
 }
 
@@ -457,6 +453,9 @@ div.poemDefault p.threeLineCurlyBracket, div.poemLeft p.threeLineCurlyBracket, d
 .poemTabularBlock {
   display: table;
   border-collapse: collapse;
+  /* keep a bracketed triplet on one page */
+  page-break-inside: avoid;
+  break-inside: avoid;
 }
 .poemTabularBlockRow {
   display: table-row;
@@ -465,12 +464,14 @@ div.poemDefault p.threeLineCurlyBracket, div.poemLeft p.threeLineCurlyBracket, d
   display: table-cell;
   vertical-align: middle;
 }
-.threeLineCurlyBracket {
-  padding-left: 0.5rem;
-  font-size: 360%;
-  top: -0.1rem;
-  line-height: 1;
-  font-weight: 100;
+.poemTabularBlockCell:first-child {
+  padding-right: 0.5em; /* gap between the longest line and the bracket */
+}
+.tripletBracket { /* brace joining a triplet: border on an empty cell, always exactly as tall as the lines */
+  width: 0.4em;
+  border: 1px solid;
+  border-left: none;
+  border-radius: 0 0.6em 0.6em 0;
 }
 
 /* for letter 178 only */

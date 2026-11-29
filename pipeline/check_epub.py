@@ -31,8 +31,11 @@ EPUB_TYPE = "{%s}type" % NS["epub"]
 # classes used purely as semantic hooks; allowed to have no CSS rule
 SEMANTIC_CLASSES = {"footnoteAnchor", "footnoteLink"}
 
+# classes of blocks that are empty on purpose (drawn with CSS only, e.g. a border bracket)
+DECORATIVE_CLASSES = {"tripletBracket"}
+
 KNOWN_CSS_PROPS = set("""
-background background-color border border-collapse border-bottom border-top
+background background-color border border-collapse border-bottom border-left border-radius border-right border-top
 break-after break-before break-inside color display float font font-family font-feature-settings font-size font-style
 font-variant font-variant-numeric font-weight height left letter-spacing line-height
 list-style list-style-position list-style-type margin margin-bottom margin-left
@@ -390,7 +393,8 @@ def main():
         for e in body.iter():
             tag = e.tag.replace(X, "")
             has_content = "".join(e.itertext()).strip() or e.find(".//x:img", NS) is not None
-            if tag in BLOCK_TAGS and not has_content and not len(e):
+            decorative = bool(DECORATIVE_CLASSES & set((e.get("class") or "").split()))
+            if tag in BLOCK_TAGS and not has_content and not len(e) and not decorative:
                 rep("WARN", f"{h}: empty <{tag} class=\"{e.get('class') or ''}\">")
             elif tag in ("i", "b", "span") and not has_content:
                 rep("WARN", f"{h}: empty <{tag}>")
