@@ -252,11 +252,6 @@ p.dustJacketAnnotation {
   margin-top: 0.6em;
   margin-bottom: 0.6em;
 }
-.centerNoMargins { /*used in poem only, letter 49*/
-  width: 70%;
-  margin-left: auto;
-  margin-right: auto;
-}
 .tabularNums {
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum";
@@ -401,6 +396,46 @@ div.poemLeftWide {
 }
 .poemNewStanza {
   margin-top: 0.6em;
+}
+div.poemNarrow { /*a narrower centred block inside a poemDefault, letter 49 only*/
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hanging indent for verse lines too long for the screen: the wrapped part of a line
+   starts 3em deeper than the line itself, so it reads as a continuation, not a new line.
+   3em > 2.4em (doubleIndent), so a wrapped plain line never lines up with an indented one. */
+div.poemDefault p, div.poemLeft p, div.poemLeftWide p {
+  padding-left: 3em;
+  text-indent: -3em;
+}
+div.poemDefault p.singleIndent, div.poemLeft p.singleIndent, div.poemLeftWide p.singleIndent {
+  padding-left: 4.2em; /*line starts at 1.2em*/
+}
+div.poemDefault p.doubleIndent, div.poemLeft p.doubleIndent, div.poemLeftWide p.doubleIndent {
+  padding-left: 5.4em; /*line starts at 2.4em*/
+}
+/* hangingDoubleIndent (letter 49) keeps the common 3em hang above; titles, author and brace: no hang */
+div.poemDefault p.poemTitleLeftItalic, div.poemLeft p.poemTitleLeftItalic, div.poemLeftWide p.poemTitleLeftItalic,
+div.poemDefault p.poemTitleNormalLine1, div.poemLeft p.poemTitleNormalLine1, div.poemLeftWide p.poemTitleNormalLine1,
+div.poemDefault p.poemTitleNormalLine2, div.poemLeft p.poemTitleNormalLine2, div.poemLeftWide p.poemTitleNormalLine2,
+div.poemDefault p.poemAuthor, div.poemLeft p.poemAuthor, div.poemLeftWide p.poemAuthor {
+  padding-left: 0;
+  text-indent: 0;
+}
+div.poemDefault p.threeLineCurlyBracket, div.poemLeft p.threeLineCurlyBracket, div.poemLeftWide p.threeLineCurlyBracket {
+  padding-left: 0.5rem;
+  text-indent: 0;
+}
+
+/* Narrow screens (or large font): drop the width limits, use almost the full line */
+@media (max-width: 35em) {
+  div.poemLeft, div.poemLeftWide, div.poemNarrow {
+    width: auto;
+    margin-left: 0.5em;
+    margin-right: 0;
+  }
 }
 
 /* for letter 161 only - support of a big 3-line curly brace */

@@ -59,7 +59,7 @@ ERRATA_RE = re.compile(r"Errata\w*\.xhtml$")
 # block elements that must not be empty
 BLOCK_TAGS = {"p", "li", "h1", "h2", "h3", "div", "blockquote"}
 # containers of verse, where brackets and quotes routinely span lines
-POEM_CLASS_RE = re.compile(r"^poem|centerNoMargins")
+POEM_CLASS_RE = re.compile(r"^poem")
 SPACING = [
     (r"\s[,;:?!]", "space before punctuation"),
     (r"\S {2,}\S", "double space"),
