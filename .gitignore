@@ -14,3 +14,6 @@ lovecraft-selected-letters-*/merged*.txt
 # idea files
 .idea/
 *.iml
+
+# downloaded font sources for pipeline/make_fonts.py
+fonts_cache/

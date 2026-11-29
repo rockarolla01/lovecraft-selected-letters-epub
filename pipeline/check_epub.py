@@ -214,7 +214,7 @@ def main():
     for c in sorted(css_classes - set(used)):
         rep("WARN", f"CSS class defined but never used: '{c}'")
     for h in sorted(hrefs):
-        if h.startswith("Fonts") and h not in fonts_used:
+        if h.startswith("Fonts") and h.lower().endswith((".otf", ".ttf", ".woff", ".woff2")) and h not in fonts_used:
             rep("WARN", f"font in manifest but not referenced by CSS: {h}")
     if inline:
         rep("INFO", f"inline style attributes: {sum(inline.values())} in {len(inline)} files")
