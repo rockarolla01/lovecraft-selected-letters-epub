@@ -28,6 +28,7 @@ scripts/                             PowerShell wrappers for the pipeline tools,
 lexicon/custom.dic                   Lovecraft-specific words (spell-check whitelist), shared by all
                                      volumes; master copy, import into Sigil's user dictionary
 tools/epubcheck-5.3.0/               EPUB validator shared by all volumes, NOT in git (ignored)
+fonts_cache/                         font sources downloaded by pipeline/make_fonts.py, NOT in git (ignored)
 assets/                              Sigil/epub tips (epub_tips.txt), Sigil section template
 ```
 
@@ -49,10 +50,11 @@ java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.ep
 .venv/Scripts/python -I pipeline/curly_quotes.py lovecraft-selected-letters-1/src [--write]   # straight -> curly quotes; reports doubtful ones
 .venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
 .venv/Scripts/python -I pipeline/optimize_images.py lovecraft-selected-letters-1/src [--dry-run]   # downscale/recompress images
+.venv/Scripts/python -I pipeline/make_fonts.py lovecraft-selected-letters-1/src [--check-only]   # (re)build embedded Literata .otf fonts; --check-only: report text chars the fonts lack
 ```
 
 The `/epub-check-build` skill runs the whole check → build → epubcheck sequence.
-If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip install pymupdf pillow`.
+If `.venv` is missing: `python -m venv .venv && .venv/Scripts/python -m pip install pymupdf pillow fonttools cffsubr`.
 
 ## Environment
 

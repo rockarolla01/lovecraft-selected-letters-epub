@@ -1,37 +1,37 @@
 /* fonts */
 @font-face {
-  font-family: 'BODIDLYbold';
-  src: url('../Fonts/bodidlybold.otf');
+  font-family: 'Gravitas One';
+  src: url('../Fonts/GravitasOne.ttf');
 }
 
 @font-face {
-  font-family: "Bookerly";
-  src: url('../Fonts/Bookerly.ttf');
+  font-family: "Literata";
+  src: url('../Fonts/Literata-Regular.otf');
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
-    font-family: "Bookerly";
-    src: url('../Fonts/Bookerly-Bold.ttf');
-    font-weight: 700;
-    font-style: normal;
+  font-family: "Literata";
+  src: url('../Fonts/Literata-Bold.otf');
+  font-weight: 700;
+  font-style: normal;
 }
 @font-face {
-  font-family: "Bookerly";
-  src: url('../Fonts/Bookerly-Italic.ttf');
+  font-family: "Literata";
+  src: url('../Fonts/Literata-Italic.otf');
   font-weight: 400;
   font-style: italic;
 }
 @font-face {
-  font-family: "Bookerly";
-  src: url('../Fonts/Bookerly-Bold-Italic.ttf');
+  font-family: "Literata";
+  src: url('../Fonts/Literata-BoldItalic.otf');
   font-weight: 700;
   font-style: italic;
 }
 /* title page */
 div.titleBlock {
   padding: 2em;
-  font-family: BODIDLYbold;
+  font-family: "Gravitas One";
 }
 .titleBlock p {
   font-family: inherit
@@ -39,14 +39,14 @@ div.titleBlock {
 p.subTitle {
   text-align: end;
   margin-bottom: 2em;
-  font-size: 1.5em;
+  font-size: 1.25em;
   letter-spacing: 0.15ch;
   word-spacing: 0.3em;
 }
 p.mainTitle {
   text-align: end;
   margin-bottom: 0.3em;
-  font-size: 2em;
+  font-size: 1.65em;
   letter-spacing: 0.15ch;
   word-spacing: 0.3em;
 }
@@ -59,10 +59,10 @@ p.halfTitle {
 }
 p.smallTitle {
   text-align: center;
-  font-size: 1.0em; 
+  font-size: 0.82em; 
 }
 p.footerTitle {
-  font-size: 1.2em; 
+  font-size: 1em; 
   margin-bottom: 0.5em;
   word-spacing: 0.3em;
 }
@@ -120,16 +120,16 @@ ol.contentLettersList > li {
 
 /* main text */
 h1.prefaceFont {
-  font-family: BODIDLYbold;
+  font-family: "Gravitas One";
   text-indent: 0;
   text-align: start;
-  font-size: 2em;
+  font-size: 1.65em;
   letter-spacing: 0.15ch;
   word-spacing: 0.3em;
   margin-bottom: 5em;
 }
 .initial {
-  font-family: BODIDLYbold;
+  font-family: "Gravitas One";
   margin: 0;
 }
 .increasedFont {
@@ -164,7 +164,7 @@ div.letterCitation {
 }
 p, li {
   margin: 0;
-  font-family: Georgia, Bookerly, Times, serif;
+  font-family: Literata, Georgia, serif;
 }
 .orderedList {
   text-indent: 0;
@@ -209,7 +209,7 @@ svg.fullPage, figure.fullPage svg {
   text-indent: 0;
   text-align: center;
   font-variant: small-caps;
-  font-family: Georgia, Bookerly, Times, serif;
+  font-family: Literata, Georgia, serif;
 }
 p.dustJacketAnnotation {
   margin-bottom: 1em;
@@ -273,7 +273,7 @@ div.letterHeadingsBlock {
   font-size: 1em;
   font-weight: normal;
   line-height: inherit;
-  font-family: Georgia, Bookerly, Times, serif;
+  font-family: Literata, Georgia, serif;
 }
 p.letterSalutation { /*a multi-line salutation is one p with <br/>*/
   text-indent: 0;
@@ -494,7 +494,7 @@ div.poemDefault p.poemAuthor, div.poemLeft p.poemAuthor, div.poemLeftWide p.poem
 }
 /*errata list*/
 .errataListContainer {
-  font-family: Georgia, Bookerly, Times, serif;
+  font-family: Literata, Georgia, serif;
 }
 div.errataGroup {
   margin-bottom: 0.4em;
