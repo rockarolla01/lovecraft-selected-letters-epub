@@ -34,10 +34,10 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="sgc-nav.css" href="Styles/sgc-nav.css" media-type="text/css"/>
     <item id="Style0001.css" href="Styles/stylesheet.css" media-type="text/css"/>
     <item id="bodidlybold.otf" href="Fonts/bodidlybold.otf" media-type="font/otf"/>
-    <item id="Bookerly_Bold_Italic.ttf" href="Fonts/Bookerly-Bold-Italic.ttf" media-type="font/ttf"/>
-    <item id="Bookerly_Bold.ttf" href="Fonts/Bookerly-Bold.ttf" media-type="font/ttf"/>
-    <item id="Bookerly_Italic.ttf" href="Fonts/Bookerly-Italic.ttf" media-type="font/ttf"/>
-    <item id="Bookerly.ttf" href="Fonts/Bookerly.ttf" media-type="font/ttf"/>
+    <item id="Georgia.ttf" href="Fonts/Georgia.ttf" media-type="font/ttf"/>
+    <item id="Georgia-Bold.ttf" href="Fonts/Georgia-Bold.ttf" media-type="font/ttf"/>
+    <item id="Georgia-Italic.ttf" href="Fonts/Georgia-Italic.ttf" media-type="font/ttf"/>
+    <item id="Georgia-Bold-Italic.ttf" href="Fonts/Georgia-Bold-Italic.ttf" media-type="font/ttf"/>
     <item id="jpg01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
     <item id="jpg02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
     <item id="jpg03_frontispiece_hp_lovecraft.jpg" href="Images/03_frontispiece_hp_lovecraft.jpg" media-type="image/jpeg"/>

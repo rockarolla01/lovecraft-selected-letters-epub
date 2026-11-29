@@ -10,7 +10,7 @@ Generated volumes must match this structure.
   `ErrataCorrected`, `ErrataUncorrected`, back matter (`BackFlap`, `BackCoverAnnotation`, `BackCover`), `nav.xhtml`.
 - `OEBPS/ncx/toc.ncx`: generated from `nav.xhtml` by `pipeline/gen_ncx.py`.
 - `OEBPS/Styles/stylesheet.css` (main), `sgc-nav.css` (hides the landmarks and page-list navs).
-- `OEBPS/Fonts/`: `bodidlybold.otf` (titles), Bookerly ×4 (body fallback after Georgia).
+- `OEBPS/Fonts/`: `bodidlybold.otf` (titles), Georgia ×4 (body text; its default old-style figures match the printed book).
 - Zip order: `epub_files.txt` (`mimetype` first; directories end with `/`).
 - `content.opf` metadata: Arkham House, editors Derleth & Wandrei (`edt`), series "Selected Letters"
   with group-position, ISBN identifier plus a uuid `BookId`.

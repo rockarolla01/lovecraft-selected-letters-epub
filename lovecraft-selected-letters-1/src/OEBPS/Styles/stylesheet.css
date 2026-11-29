@@ -5,26 +5,26 @@
 }
 
 @font-face {
-  font-family: "Bookerly";
-  src: url('../Fonts/Bookerly.ttf');
+  font-family: "Georgia";
+  src: url('../Fonts/Georgia.ttf');
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
-    font-family: "Bookerly";
-    src: url('../Fonts/Bookerly-Bold.ttf');
-    font-weight: 700;
-    font-style: normal;
+  font-family: "Georgia";
+  src: url('../Fonts/Georgia-Bold.ttf');
+  font-weight: 700;
+  font-style: normal;
 }
 @font-face {
-  font-family: "Bookerly";
-  src: url('../Fonts/Bookerly-Italic.ttf');
+  font-family: "Georgia";
+  src: url('../Fonts/Georgia-Italic.ttf');
   font-weight: 400;
   font-style: italic;
 }
 @font-face {
-  font-family: "Bookerly";
-  src: url('../Fonts/Bookerly-Bold-Italic.ttf');
+  font-family: "Georgia";
+  src: url('../Fonts/Georgia-Bold-Italic.ttf');
   font-weight: 700;
   font-style: italic;
 }
@@ -164,7 +164,7 @@ div.letterCitation {
 }
 p, li {
   margin: 0;
-  font-family: Georgia, Bookerly, Times, serif;
+  font-family: Georgia, serif;
 }
 .orderedList {
   text-indent: 0;
@@ -209,7 +209,7 @@ svg.fullPage, figure.fullPage svg {
   text-indent: 0;
   text-align: center;
   font-variant: small-caps;
-  font-family: Georgia, Bookerly, Times, serif;
+  font-family: Georgia, serif;
 }
 p.dustJacketAnnotation {
   margin-bottom: 1em;
@@ -273,7 +273,7 @@ div.letterHeadingsBlock {
   font-size: 1em;
   font-weight: normal;
   line-height: inherit;
-  font-family: Georgia, Bookerly, Times, serif;
+  font-family: Georgia, serif;
 }
 p.letterSalutation { /*a multi-line salutation is one p with <br/>*/
   text-indent: 0;
@@ -494,7 +494,7 @@ div.poemDefault p.poemAuthor, div.poemLeft p.poemAuthor, div.poemLeftWide p.poem
 }
 /*errata list*/
 .errataListContainer {
-  font-family: Georgia, Bookerly, Times, serif;
+  font-family: Georgia, serif;
 }
 div.errataGroup {
   margin-bottom: 0.4em;
