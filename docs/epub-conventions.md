@@ -41,8 +41,10 @@ Generated volumes must match this structure.
   and per-line inline `margin-right` where the print layout needs it.
 - Omitted passages: `<p>. . . . .</p>`, or a leading `. . . . .` at the start of a paragraph.
 - Section break: `<p class="dinkus">* * * * *</p>`.
-- Verse: `div.poemLeft` / `poemLeftWide` / `poemDefault`, `centerNoMargins`, `poemNewStanza`,
-  `doubleIndent`, `hangingDoubleIndent`, `poemTitleNormalLine1/2`, `poemTitleLeftItalic`, `poemAuthor`.
+- Verse: `div.poemLeft` / `poemLeftWide` / `poemDefault`, `poemNarrow`, `poemNewStanza`,
+  `singleIndent`, `doubleIndent`, `hangingDoubleIndent`, `poemTitleNormalLine1/2`, `poemTitleLeftItalic`, `poemAuthor`.
+  Every verse line gets a 3em hanging indent (CSS) so a wrapped line reads as a continuation;
+  on narrow screens (`max-width: 35em`) the poem width limits are dropped.
 - Italic titles: `<i>…</i>`. Typography: em dash `—`, curly quotes `“ ” ‘ ’` (apostrophe and
   elisions such as *’tis, ’em, ’96* are `’`; never straight `"` `'` in text), `&amp;`.
 
