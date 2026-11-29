@@ -453,6 +453,9 @@ div.poemDefault p.poemAuthor, div.poemLeft p.poemAuthor, div.poemLeftWide p.poem
 .poemTabularBlock {
   display: table;
   border-collapse: collapse;
+  /* keep a bracketed triplet on one page */
+  page-break-inside: avoid;
+  break-inside: avoid;
 }
 .poemTabularBlockRow {
   display: table-row;
