@@ -35,11 +35,11 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="Style0001.css" href="Styles/stylesheet.css" media-type="text/css"/>
     <item id="GravitasOne.ttf" href="Fonts/GravitasOne.ttf" media-type="font/ttf"/>
     <item id="OFL-GravitasOne.txt" href="Fonts/OFL-GravitasOne.txt" media-type="text/plain"/>
-    <item id="Literata-Regular.otf" href="Fonts/Literata-Regular.otf" media-type="font/otf"/>
-    <item id="Literata-Bold.otf" href="Fonts/Literata-Bold.otf" media-type="font/otf"/>
-    <item id="Literata-Italic.otf" href="Fonts/Literata-Italic.otf" media-type="font/otf"/>
-    <item id="Literata-BoldItalic.otf" href="Fonts/Literata-BoldItalic.otf" media-type="font/otf"/>
-    <item id="OFL-Literata.txt" href="Fonts/OFL-Literata.txt" media-type="text/plain"/>
+    <item id="LettersGaramond-Regular.otf" href="Fonts/LettersGaramond-Regular.otf" media-type="font/otf"/>
+    <item id="LettersGaramond-Bold.otf" href="Fonts/LettersGaramond-Bold.otf" media-type="font/otf"/>
+    <item id="LettersGaramond-Italic.otf" href="Fonts/LettersGaramond-Italic.otf" media-type="font/otf"/>
+    <item id="LettersGaramond-BoldItalic.otf" href="Fonts/LettersGaramond-BoldItalic.otf" media-type="font/otf"/>
+    <item id="OFL-LettersGaramond.txt" href="Fonts/OFL-LettersGaramond.txt" media-type="text/plain"/>
     <item id="jpg01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
     <item id="jpg02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
     <item id="jpg03_frontispiece_hp_lovecraft.jpg" href="Images/03_frontispiece_hp_lovecraft.jpg" media-type="image/jpeg"/>

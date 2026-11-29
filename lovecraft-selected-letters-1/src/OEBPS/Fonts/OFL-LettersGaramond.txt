@@ -1,13 +1,13 @@
-The Literata-*.otf fonts in this folder are modified versions of Literata (subset, converted
-to CFF outlines, old-style figures made default), with glyphs not covered by Literata
-(U+21D2) taken from EB Garamond.
+The LettersGaramond-*.otf fonts in this folder are modified versions of EB Garamond, renamed
+"Letters Garamond": static instances at weights 500 (regular) and 800 (bold),
+enlarged by a factor of 1.15, subset, converted to CFF outlines, old-style figures made
+default.
 
 Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
-Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://openfontlicense.org
 
 
 -----------------------------------------------------------
