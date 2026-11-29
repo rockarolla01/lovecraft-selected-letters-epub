@@ -279,17 +279,13 @@ p.letterSalutation { /*a multi-line salutation is one p with <br/>*/
   text-indent: 0;
   margin-top: 0.3em;
 }
-p.letterHeading {
+p.letterHeading { /*multi-line heading is one p with <br/>*/
+  /* shrink-to-fit box against the right margin, lines left-aligned inside */
+  display: table;
+  margin-left: auto;
+  margin-right: 0;
+  text-align: left;
   text-indent: 0;
-  margin-left: 60%;
-}
-p.letterHeadingMid {
-  text-indent: 0;
-  margin-left: 45%;
-}
-p.letterHeadingLong {
-  text-indent: 0;
-  margin-left: 30%;
 }
 /*signatures*/
 div.signature {

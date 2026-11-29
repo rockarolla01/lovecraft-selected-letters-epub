@@ -35,7 +35,8 @@ Generated volumes must match this structure.
 </body>
 ```
 - `<title>` must equal the `<h1>` text (`check_epub.py` warns otherwise).
-- Heading variants: `letterHeadingMid`, `letterHeadingLong` for wider address blocks.
+- `letterHeading` is one class for all headings: a shrink-to-fit box (`display: table; margin-left: auto`)
+  flush with the right margin, lines left-aligned inside, so short and long headings both fit.
 - The salutation is a single `<p class="letterSalutation">`; a multi-line salutation uses `<br/>`
   (as the heading does), not several paragraphs, because each `letterSalutation` gets a 0.3em top margin.
 - Signature lines step right-to-left: `letterSignature1` (flush right), `2` (margin-right 2em), `3` (5em),
