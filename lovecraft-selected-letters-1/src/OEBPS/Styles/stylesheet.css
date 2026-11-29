@@ -275,8 +275,9 @@ div.letterHeadingsBlock {
   line-height: inherit;
   font-family: Georgia, Bookerly, Times, serif;
 }
-p.letterSalutation {
+p.letterSalutation { /*a multi-line salutation is one p with <br/>*/
   text-indent: 0;
+  margin-top: 0.3em;
 }
 p.letterHeading {
   text-indent: 0;
@@ -382,6 +383,12 @@ div.poemLeftWide {
   margin-top: 1em;
   text-align: center;
 }
+.poemTitleNormal { /*one-line title, no second line (letter 49)*/
+  text-indent:0;
+  margin-top: 1em;
+  margin-bottom: 0.6em;
+  text-align: center;
+}
 .poemTitleNormalLine2 {
   text-indent:0;
   margin-top: 0.2em;
@@ -418,6 +425,7 @@ div.poemDefault p.doubleIndent, div.poemLeft p.doubleIndent, div.poemLeftWide p.
 }
 /* hangingDoubleIndent (letter 49) keeps the common 3em hang above; titles, author and brace: no hang */
 div.poemDefault p.poemTitleLeftItalic, div.poemLeft p.poemTitleLeftItalic, div.poemLeftWide p.poemTitleLeftItalic,
+div.poemDefault p.poemTitleNormal, div.poemLeft p.poemTitleNormal, div.poemLeftWide p.poemTitleNormal,
 div.poemDefault p.poemTitleNormalLine1, div.poemLeft p.poemTitleNormalLine1, div.poemLeftWide p.poemTitleNormalLine1,
 div.poemDefault p.poemTitleNormalLine2, div.poemLeft p.poemTitleNormalLine2, div.poemLeftWide p.poemTitleNormalLine2,
 div.poemDefault p.poemAuthor, div.poemLeft p.poemAuthor, div.poemLeftWide p.poemAuthor {

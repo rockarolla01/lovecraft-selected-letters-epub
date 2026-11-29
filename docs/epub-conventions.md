@@ -36,13 +36,15 @@ Generated volumes must match this structure.
 ```
 - `<title>` must equal the `<h1>` text (`check_epub.py` warns otherwise).
 - Heading variants: `letterHeadingMid`, `letterHeadingLong` for wider address blocks.
+- The salutation is a single `<p class="letterSalutation">`; a multi-line salutation uses `<br/>`
+  (as the heading does), not several paragraphs, because each `letterSalutation` gets a 0.3em top margin.
 - Signature lines step right-to-left: `letterSignature1` (flush right), `2` (margin-right 2em), `3` (5em),
   plus `letterSignature3center`, `letterSignatureAlignedLeft`, `letterSignatureLeftmost`, `signatureDate`,
   and per-line inline `margin-right` where the print layout needs it.
 - Omitted passages: `<p>. . . . .</p>`, or a leading `. . . . .` at the start of a paragraph.
 - Section break: `<p class="dinkus">* * * * *</p>`.
 - Verse: `div.poemLeft` / `poemLeftWide` / `poemDefault`, `poemNarrow`, `poemNewStanza`,
-  `singleIndent`, `doubleIndent`, `hangingDoubleIndent`, `poemTitleNormalLine1/2`, `poemTitleLeftItalic`, `poemAuthor`.
+  `singleIndent`, `doubleIndent`, `hangingDoubleIndent`, `poemTitleNormal` (one-line title), `poemTitleNormalLine1/2`, `poemTitleLeftItalic`, `poemAuthor`.
   Every verse line gets a 3em hanging indent (CSS) so a wrapped line reads as a continuation;
   on narrow screens (`max-width: 35em`) the poem width limits are dropped.
 - Italic titles: `<i>…</i>`. Typography: em dash `—`, curly quotes `“ ” ‘ ’` (apostrophe and
