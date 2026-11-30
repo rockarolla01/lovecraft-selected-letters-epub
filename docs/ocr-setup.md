@@ -70,6 +70,9 @@ venv from step 4, `pip install page-dewarp`).
 - Better English model: download `eng.traineddata` from https://github.com/tesseract-ocr/tessdata_best
   and save it as `C:\Program Files\Tesseract-OCR\tessdata\eng_best.traineddata`. This keeps the
   default `eng` as well, so the two models can be compared (`-l eng` vs `-l eng_best`).
+  The models date from 2017 (Tesseract 4.0) and are still the current official ones: Tesseract 5
+  changed the engine, not the models. If the trial shows systematic errors, fine-tune `eng` with
+  `tesstrain` on Vol. 1 page lines + the proof-read EPUB text (same typeface in vols. 2–5).
 
 Verify (PowerShell): `tesseract --version` (5.x) and `tesseract --list-langs` (shows `eng`, `eng_best`).
 
