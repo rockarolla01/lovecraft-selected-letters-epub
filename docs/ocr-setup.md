@@ -52,6 +52,10 @@ Needed for scan `01` only (210 photos of two-page spreads, curved toward the spi
   "Output", picture-shape/dewarp mode); output **400 dpi, grayscale** (the source is ~270 dpi, so
   600 dpi gains nothing), TIFF with LZW compression. Watch for thumbs over the text and correct
   those pages by hand.
+- Output settings are **per page**: changing the Mode dropdown affects only the current page. Use
+  **Apply To … → All pages** under the Mode box, or set them before loading pages in
+  **Settings → Default parameters…** (Output mode Color / Grayscale, 400 dpi, Dewarping Auto).
+  "Color / Grayscale" writes RGB when the source is a color photo; the OCR step converts to gray.
 - Disk: ~420 output pages at 400 dpi grayscale take about 3–7 GB.
 
 Verify: open the program, load 3–4 spreads, run all stages, check that the lines come out straight.
