@@ -1,5 +1,6 @@
 # python environment for the OCR/epub pipeline
 .venv/
+.venv-ocr/
 __pycache__/
 
 # large binary sources and regenerable intermediates (kept out of git)
@@ -17,3 +18,6 @@ lovecraft-selected-letters-*/merged*.txt
 
 # downloaded font sources for pipeline/make_fonts.py
 fonts_cache/
+
+# page images, OCR caches and other per-volume intermediates
+lovecraft-selected-letters-*/work/
