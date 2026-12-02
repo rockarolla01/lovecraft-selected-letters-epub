@@ -21,6 +21,7 @@ You don't need the CUDA Toolkit: the PyTorch wheels bundle their own CUDA runtim
 
 Needed for scan `01` only (210 photos of two-page spreads, curved toward the spine).
 
+- Build options (native MinGW via MSYS2, or WSL) for all forks: `docs/scantailor-build.md`.
 - Use the maintained fork https://github.com/vigri/scantailor-advanced (v1.1.x; 4lex4's original
   stopped in 2020). It has no Windows release, so it's **built in WSL** (Ubuntu 24.04) and runs
   through WSLg. Done 2026-11-30; the binary is
@@ -133,9 +134,46 @@ only the OCR text output that's worth keeping gets committed, later and in a dec
 ## 7. Trial run, in order
 
 1. Extract the images from both Vol. 1 PDFs (`pipeline/extract_pdf_images.py`; done).
-2. Take ~10 pages from scan `01` through ScanTailor; check the de-warp.
-3. OCR those pages with Tesseract (`eng` and `eng_best`) and docTR; compare the results by eye.
-4. Only then process all ~420 pages and match them with scan `02` and with the printed page
-   anchors (`<a id="pageN">`) in the EPUB.
-5. Compare the OCR with the Vol. 1 EPUB text (`merge_text.py --markers` gives the plain text with
-   page markers).
+2. Take ~10 pages from scan `01` through ScanTailor; check the de-warp. (Done: 12 spreads, 23 pages,
+   in `work/scan01/test/out/`.)
+3. OCR those pages with Tesseract (`eng` and `eng_best`) and docTR, and score each engine against
+   the Vol. 1 EPUB text, page by page. From the repo root, Git Bash:
+   ```bash
+   T=lovecraft-selected-letters-1/work/scan01/test
+   .venv-ocr/Scripts/python -I pipeline/ocr_pages.py $T/out $T/ocr          # ~3.5 min for 23 pages
+   .venv-ocr/Scripts/python -I pipeline/compare_ocr.py lovecraft-selected-letters-1/src $T/ocr --report $T/ocr/diffs.md
+   ```
+   `ocr_pages.py` writes `<engine>/<page>.txt` plus `.hocr` (Tesseract) or `.json` (docTR) with word
+   boxes and confidences; done pages are skipped (`--force` redoes them, `--engines` picks engines).
+   `compare_ocr.py` cuts the EPUB text into printed pages at the page anchors, finds each image's page
+   by its words, and prints WER/CER per page and engine; `diffs.md` lists every difference as
+   `ocr -> epub`. Differences also include corrected misprints (e.g. Reinhardt -> Rheinhart, listed
+   in `ErrataCorrected.xhtml`), so not every difference is an OCR error.
+   Done 2026-11-30, results below.
+4. Only then process all ~420 pages and match them with scan `02`.
+
+### Trial results (23 pages, 2026-11-30)
+
+| Engine | WER (letters) | CER | punctuation diffs | time |
+|---|---|---|---|---|
+| docTR (GPU) | 2.5 % | 1.06 % | 181 | 19 s |
+| Tesseract `eng` | 5.9 % | 3.56 % | 78 | 70 s |
+| Tesseract `eng_best` | 5.6 % | 3.33 % | 58 | 123 s |
+
+- **Curl decides Tesseract's score.** On the three pages ScanTailor didn't fully de-warp, Tesseract
+  breaks down (p. 34: 24 %, p. 40: 9 %, p. 210: 55 % WER) while docTR mostly copes (3.6, 3.0,
+  12.6 %). On straight pages both are at 0–3 %, with `eng_best` often the best of the three.
+- **docTR** loses punctuation: em dashes become hyphens or vanish, ellipses vanish; it also drops
+  the `l` from the `fl` ligature (*infuence, refections*) and reads italic `h` as `b`.
+- **Tesseract** turns ornaments into junk (`sk ok ok ok…` for a row of asterisks), reads old-style
+  `10` as `1o`, and garbles curved lines.
+- **Second set, ScanTailor-Advanced 1.2.1** (`work/scan01/test_sup/`, 2026-12-01): the curl on
+  pp. 34, 40, 210 is gone. WER docTR 1.8 %, Tesseract `eng` 3.6 %, `eng_best` 3.5 %.
+- **Lighting normalisation before Tesseract** (added to `ocr_pages.py`, on by default, 2026-12-02):
+  a shadowed corner next to ScanTailor's white fill made Tesseract's global threshold turn the
+  corner black and drop the line ends there (p. 246: 13.9 % WER). Dividing by the paper brightness
+  fixes it: p. 246 3.1 %; all 23 pages: `eng` 3.6 → 2.5 %, `eng_best` 3.5 → **2.4 %** (CER 1.02 %),
+  close to docTR's 1.8 %. Tesseract's own adaptive threshold (`-c thresholding_method=2`) also fixed
+  p. 246 but was no better overall (3.7 %).
+- The engines fail in different places, so they suit a vote. A page where they disagree strongly
+  is a page to re-check in ScanTailor; no EPUB is needed for that, so it works for vols. 2–5.
