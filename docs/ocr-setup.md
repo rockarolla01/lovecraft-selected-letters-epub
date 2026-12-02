@@ -150,7 +150,15 @@ only the OCR text output that's worth keeping gets committed, later and in a dec
    `ocr -> epub`. Differences also include corrected misprints (e.g. Reinhardt -> Rheinhart, listed
    in `ErrataCorrected.xhtml`), so not every difference is an OCR error.
    Done 2026-11-30, results below.
-4. Only then process all ~420 pages and match them with scan `02`.
+4. List where the engines agree with each other but differ from the EPUB (Phase 0, step 3a):
+   ```bash
+   .venv-ocr/Scripts/python -I pipeline/find_epub_diffs.py lovecraft-selected-letters-1/src $T/ocr   # -> $T/ocr/epub_diffs.md
+   ```
+   Groups: new differences (for the user to decide), ones already in the errata pages, disputed
+   (engines disagree with each other too; mostly OCR trouble), and the Contents pages. On the 23 trial
+   pages: 2 new (p. 34 "cloth **of** paper", printed "or"; p. 246 "chimney-pots they", printed
+   "chimney-pots **as** they"), 9 already in the errata, 6 disputed, 24 on the Contents page.
+5. Process all ~420 pages of scan `01` the same way (scan `02` only if doubtful places remain).
 
 ### Trial results (23 pages, 2026-11-30)
 
