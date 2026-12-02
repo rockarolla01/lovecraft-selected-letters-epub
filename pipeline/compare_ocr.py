@@ -58,15 +58,22 @@ def epub_pages(src):
     return {parts[i]: parts[i + 1] for i in range(1, len(parts) - 1, 2)}
 
 
-def normalise(text):
+def normalise(text, lower=True):
     t = unicodedata.normalize("NFKC", text)
     t = re.sub("[‘’‚‛′`]", "'", t)
     t = re.sub("[“”„″]", '"', t)
     t = re.sub("[–—―]|--", " — ", t)  # dashes become separate tokens
-    return t.lower()
+    return t.lower() if lower else t
 
 
-HEAD_RE = re.compile(r"^\W*(selected\s+letters)?\W*[0-9ivxlcIl]{0,5}\W*(selected\s+letters)?\W*$", re.I)
+def is_running_head(line):
+    """'246 SELECTED LETTERS', 'SBLECTED LETTERS 145', 'xiv', '35': short, and only a page number
+    and/or something close to SELECTED LETTERS (OCR often misreads the letter-spaced small caps)."""
+    if len(line) > 40:
+        return False
+    rest = re.sub(r"\b[0-9ivxlcIlO]{1,5}\b", " ", line)  # page number (arabic, roman, misread digits)
+    letters = re.sub(r"[^A-Za-z]", "", rest).upper()
+    return not letters or difflib.SequenceMatcher(None, letters, "SELECTEDLETTERS").ratio() >= 0.7
 
 
 def clean_ocr(text):
@@ -74,7 +81,7 @@ def clean_ocr(text):
     lines = [l for l in lines if l]
     # drop the running head: among the first two lines, ones that are only "SELECTED LETTERS" and/or a number
     for _ in range(2):
-        if lines and HEAD_RE.match(lines[0]) and len(lines[0]) <= 40:
+        if lines and is_running_head(lines[0]):
             lines.pop(0)
     out = []
     for l in lines:
