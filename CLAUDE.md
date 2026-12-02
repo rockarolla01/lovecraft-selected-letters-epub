@@ -44,6 +44,9 @@ The README's "volumes/volN" layout is *planned*, not done. Don't restructure wit
 cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_epub.py \
     src lovecraft_selected_letters_1.epub --order epub_files.txt
 java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
+../.venv/Scripts/python -I ../pipeline/extract_pdf_images.py "pdf_source/<file>.pdf" work/scan01/raw [--pages 1-10] [--force]   # page photos out losslessly, for ScanTailor
+../.venv-ocr/Scripts/python -I ../pipeline/ocr_pages.py work/scan01/test/out work/scan01/test/ocr [--engines tess_eng,tess_eng_best,doctr]   # OCR venv: see docs/ocr-setup.md
+../.venv-ocr/Scripts/python -I ../pipeline/compare_ocr.py src work/scan01/test/ocr [--report diffs.md]   # WER/CER per page vs the EPUB text
 ../.venv/Scripts/python -I ../pipeline/extract_epub.py lovecraft_selected_letters_1.epub src   # after Sigil; REPLACES src/
 ../.venv/Scripts/python -I ../pipeline/merge_epub.py src merged_output.txt --order epub_files.txt
 ../.venv/Scripts/python -I ../pipeline/merge_text.py src merged_text.txt [--markers]   # plain text, no tags
