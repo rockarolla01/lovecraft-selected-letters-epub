@@ -23,7 +23,7 @@ in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quo
 | 1. Page prep | split spreads, de-warp, deskew (Vol. 1 only; Vol. 2 is flat) | **done for Vol. 1**: `pipeline/extract_pdf_images.py` (lossless page photos, both Vol. 1 scans); ScanTailor-Advanced 1.2.1 built natively (`docs/scantailor-build.md`, settings in `docs/ocr-setup.md`, section 2); all 210 spreads of scan `01` processed (402 page TIFFs, 600 dpi, `work/scan01/full_processing/src/out`). One clipped line (p. xxii) left as is: no errata there |
 | 2. OCR | two engines with per-word boxes and confidences | **done for Vol. 1**: `pipeline/ocr_pages.py` (Tesseract `eng`/`eng_best` hOCR with lighting normalisation, docTR on the GPU; 402 pages in about an hour), `pipeline/compare_ocr.py` (WER/CER per page against an EPUB). Setup: `docs/ocr-setup.md` |
 | 3. Text rebuild | paragraphs, de-hyphenation, page anchors, letter structure | todo |
-| 4. Suspect detection | layered detectors (below) | **layer 1 done**: `pipeline/lexicon_check.py` (Calibre's en-GB + en-US Hunspell dictionaries read by `pipeline/hunspell_words.py`, no extra packages; `lexicon/custom.dic`; rules for Lovecraft's archaisms: *-ick*, *exprest*, *-eth*, *cou'd*, diaeresis, dialect *-in'*; one-edit suggestions). Recall on the Vol. 1 errata: 141/205 (69 %); the misses are real-word misprints. Next: layer 2+ (masked LM, LLM) for real-word errors |
+| 4. Suspect detection | layered detectors (below) | **layer 1 done**: `pipeline/lexicon_check.py` (Calibre's en-GB + en-US Hunspell dictionaries read by `pipeline/hunspell_words.py`, no extra packages; `lexicon/words.txt`; rules for Lovecraft's archaisms: *-ick*, *exprest*, *-eth*, *cou'd*, diaeresis, dialect *-in'*; one-edit suggestions). Recall on the Vol. 1 errata: 143/205 (70 %); the misses are real-word misprints. Next: layer 2+ (masked LM, LLM) for real-word errors |
 | 5. Review UI | local web page with scan crops | todo |
 | 6. EPUB generation | templates from Vol. 1, errata pages, nav/ncx, version stamping and "About this e-book" page (as in Phase 0, step 7) | todo (check/build/ncx tools exist) |
 
@@ -97,7 +97,7 @@ in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quo
 - The intermediate result is a lightly marked-up text file the user can hand-edit before conversion.
 
 ### 4. Suspect detection (layered; each suspect gets a category: likely OCR error / likely misprint / probably fine)
-- **Lexicon:** English dictionaries (US + UK) + `lexicon/custom.dic` + all Vol. 1 words + public-domain
+- **Lexicon:** English dictionaries (US + UK) + `lexicon/words.txt` + all Vol. 1 words + public-domain
   Lovecraft texts (Gutenberg, Wikisource) + names from his circle and fiction.
 - **OCR-confusion candidates** (`rn/m, l/1/I, cl/d, li/h, e/c`): an unknown word whose swap gives
   a known word gets a suggestion.

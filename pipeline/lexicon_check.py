@@ -3,10 +3,10 @@
 
 Usage:
     python pipeline/lexicon_check.py <epub_src> [--report unknown.md] [--errata] [--known-from <other_src>]...
-                                     [--dict <hunspell-base>]... [--custom lexicon/custom.dic]
+                                     [--dict <hunspell-base>]... [--words lexicon/words.txt]
 
 Known words: the English Hunspell dictionaries (default: en-GB + en-US shipped with Calibre, read by
-pipeline/hunspell_words.py), lexicon/custom.dic, and the words of any --known-from book (e.g. Vol. 1's
+pipeline/hunspell_words.py), lexicon/words.txt, and the words of any --known-from book (e.g. Vol. 1's
 proof-read text when checking Vol. 2). Also accepted: numbers and ordinals (1st, 22d), roman numerals,
 possessives ('s, s'), and Lovecraft's 18th-century elisions (chang'd -> changed, tho' -> though).
 Greek and other non-Latin words are skipped.
@@ -85,11 +85,11 @@ def tokens(raw):
 
 
 class Lexicon:
-    def __init__(self, dicts, custom, known_from):
+    def __init__(self, dicts, whitelist, known_from):
         self.words = load_words(dicts)
         self.extra = set()
-        if custom and os.path.exists(custom):
-            for line in open(custom, encoding="utf-8"):
+        if whitelist and os.path.exists(whitelist):
+            for line in open(whitelist, encoding="utf-8"):
                 w = line.strip().split("/")[0]
                 if w and not w.isdigit():
                     self.extra.add(w.translate(APOS))
@@ -230,11 +230,11 @@ def main():
     ap.add_argument("--errata", action="store_true", help="measure recall on the book's own errata pages")
     ap.add_argument("--known-from", action="append", default=[], help="another book's src/ whose words count as known")
     ap.add_argument("--dict", action="append", help=f"Hunspell base path (default: {', '.join(DEFAULT_DICTS)})")
-    ap.add_argument("--custom", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lexicon", "custom.dic"))
+    ap.add_argument("--words", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lexicon", "words.txt"))
     args = ap.parse_args()
 
-    lex = Lexicon(args.dict, args.custom, args.known_from)
-    print(f"lexicon: {len(lex.words)} dictionary forms + {len(lex.extra)} custom/known words")
+    lex = Lexicon(args.dict, args.words, args.known_from)
+    print(f"lexicon: {len(lex.words)} dictionary forms + {len(lex.extra)} whitelist/known words")
 
     found = check_text(args.epub_src, lex)
     total = sum(d["count"] for d in found.values())
