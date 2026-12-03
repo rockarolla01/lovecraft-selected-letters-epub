@@ -104,7 +104,8 @@ holding the summary in `p.contentLetterDescrLastLine` and `p.contentLetterDescrP
 ```
 
 ## Errata pages
-Grouped by letter (`Letter 3`; `Contents` for front matter). The wrong form is in `<b>`, followed by `⇒`, the
+Grouped by letter (`Letter 3`). Front matter has a group per section, named after it and placed before
+the letters in book order: `Contents`, `Illustrations`, `Preface`. The wrong form is in `<b>`, followed by `⇒`, the
 correct form and an optional `<i>` note:
 ```html
 <div class="errataGroup">

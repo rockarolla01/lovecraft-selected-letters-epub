@@ -15,7 +15,8 @@ Checks:
     <p|div class="errataNote"> block at the end of the entry, written as sentences
     (capital letter, final period)
   * header: the quoted text is found in the letter the header names ("Letter N";
-    "Contents" = front matter, "Throughout the book" = whole book, no page)
+    front matter: "Contents", "Illustrations", "Preface", each its own file, in that
+    order before the letters; "Throughout the book" = whole book, no page)
   * corrected entries: the corrected form is in the text and the misprint is gone
   * uncorrected entries: the quoted text is in the text as printed
   * page: the quoted text lies on the page the entry gives (by <a id="pageN"> anchors)
@@ -42,6 +43,8 @@ BLOCK_TAG = re.compile(r"</?(p|h\d|li|div|br|td|tr|aside|blockquote)\b")
 ANCHOR = re.compile(r'<a id="page([0-9ivxlc]+)"')
 FRONT_EXCLUDE = {"ErrataCorrected.xhtml", "ErrataUncorrected.xhtml", "nav.xhtml"}
 WHOLE_BOOK = "Throughout the book"
+# front-matter groups, in book order (before the letters), each checked against its own file
+FRONT_HEADERS = {"Contents": "Contents.xhtml", "Illustrations": "Illustrations.xhtml", "Preface": "Preface.xhtml"}
 NOTE_BLOCK = re.compile(r'\s*<(p|div) class="errataNote">(.*?)</\1>', re.S)
 NOTE_MARK = re.compile(r"\x00(\d+)\x00")
 INLINE_NOTE_MAX = 70      # longer inline notes belong in an errataNote block
@@ -228,12 +231,13 @@ def check_format(fname, raw, notes, groups, uncorrected):
     for i, line in enumerate(raw.split("\n"), 1):
         if line != line.rstrip():
             report("WARN", f"{where}:{i}", "trailing whitespace")
-    prev, cur_section = -1, 0
+    front_order = list(FRONT_HEADERS)
+    prev, prev_front, cur_section = -1, -1, 0
     seen = set()
     for header, hline, nul, items, section in groups:
         w = f"{where}:{hline}"
         if section != cur_section:
-            prev, cur_section, seen = -1, section, set()
+            prev, prev_front, cur_section, seen = -1, -1, section, set()
         if header in seen:
             report("ERROR", w, f"duplicate header {header!r}")
         seen.add(header)
@@ -242,8 +246,15 @@ def check_format(fname, raw, notes, groups, uncorrected):
             if int(num) <= prev:
                 report("WARN", w, f"header {header} out of order")
             prev = int(num)
-        elif header not in ("Contents", WHOLE_BOOK):
-            report("ERROR", w, f"unknown header {header!r} ('Letter N', 'Contents' or '{WHOLE_BOOK}')")
+        elif header in FRONT_HEADERS:
+            k = front_order.index(header)
+            if prev >= 0 or k <= prev_front:
+                report("WARN", w, f"header {header} out of order (front matter: {', '.join(front_order)}, "
+                       "before the letters)")
+            prev_front = k
+        elif header != WHOLE_BOOK:
+            report("ERROR", w, f"unknown header {header!r} ('Letter N', {', '.join(map(repr, FRONT_HEADERS))} "
+                   f"or '{WHOLE_BOOK}')")
         if nul != 1:
             report("WARN", w, f"group {header} has {nul} <ul> lists (expected 1)")
         last_page = -1
@@ -299,8 +310,11 @@ def check_against_text(fname, groups, book, uncorrected, keys):
         num = letter_number(header)
         if header == WHOLE_BOOK:
             names = list(book.files)
-        elif header == "Contents":
-            names = book.front
+        elif header in FRONT_HEADERS:
+            names = [n for n in book.front if n == FRONT_HEADERS[header]]
+            if not names:
+                report("ERROR", fname, f"header {header!r}: no {FRONT_HEADERS[header]} in the book")
+                continue
         elif num in book.letters:
             names = [book.letters[num]]
         else:
