@@ -115,6 +115,10 @@ def main():
     ap.add_argument("ocr_dir")
     ap.add_argument("--pages", help="TSV: image name <TAB> printed page label")
     ap.add_argument("--report", help="write every word difference to this Markdown file")
+    ap.add_argument("--min-match", type=float, default=0.5,
+                    help="skip images whose words match no EPUB page this well (plates, blank pages)")
+    ap.add_argument("--min-words", type=float, default=0.3,
+                    help="skip images with fewer OCR words than this share of the matched page's words")
     args = ap.parse_args()
 
     pages = epub_pages(args.epub_src)
@@ -133,6 +137,7 @@ def main():
                     for e in engines for p in glob.glob(os.path.join(args.ocr_dir, e, "*.txt"))})
     totals = {e: collections.Counter() for e in engines}
     report = []
+    skipped = 0
     hdr = f"{'image':9} {'page':>5} {'match':>5} {'words':>5} | " + " | ".join(f"{e:^22}" for e in engines)
     print(hdr)
     print(f"{'':9} {'':>5} {'':>5} {'':>5} | " + " | ".join(f"{'WER%':>6} {'CER%':>6} {'punct':>6}  " for _ in engines))
@@ -146,7 +151,18 @@ def main():
         # page: fixed map, else best match using the first engine's text
         ref_engine = next(iter(texts))
         label, score = (fixed[name], 1.0) if name in fixed else best_page(words(texts[ref_engine])[1], pages_bare)
+        if label is None or score < args.min_match:
+            print(f"{name:9} {'-':>5} {score:5.2f}       | skipped: matches no EPUB page (blank page, plate?)")
+            skipped += 1
+            continue
         ep_toks, ep_bare = pages_words[label]
+        # a few words (a plate caption, a title page) are all found on some long page: not that page
+        n_ocr = len(words(texts[ref_engine])[1])
+        if n_ocr < args.min_words * len(ep_bare):
+            print(f"{name:9} {label:>5} {score:5.2f} {len(ep_bare):5d} | skipped: only {n_ocr} OCR words "
+                  f"(plate, title page?)")
+            skipped += 1
+            continue
         row = f"{name:9} {label:>5} {score:5.2f} {len(ep_bare):5d} |"
         for e in engines:
             if e not in texts:
@@ -177,12 +193,14 @@ def main():
             report.append((name, label, e, diffs))
         print(row)
     print("-" * len(hdr))
-    row = f"{'TOTAL':9} {'':>5} {'':>5} {sum(1 for _ in names):5d} |"
+    row = f"{'TOTAL':9} {'':>5} {'':>5} {len(names) - skipped:5d} |"
     for e in engines:
         t = totals[e]
         row += f" {100 * t['werr'] / max(1, t['words']):6.1f} {100 * t['cerr'] / max(1, t['chars']):6.2f} {t['punct']:6d}   |"
     print(row)
     print("match = share of the OCR's words found on that EPUB page (low: wrong page or poor OCR)")
+    if skipped:
+        print(f"{skipped} image(s) skipped: no matching EPUB page, or too few words (see the rows above)")
 
     if args.report:
         with open(args.report, "w", encoding="utf-8", newline="\n") as f:
