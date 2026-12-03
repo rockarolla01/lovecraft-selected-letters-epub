@@ -38,6 +38,10 @@ the working notes that are in neither list.
 
 ## 2. Check by hand (the script can't)
 
+- **Entries are in order**: the script checks letters and pages ascending, but not the order of entries
+  on the **same page**. They must follow the text (e.g. page 171: *millifluous* before *colleqgues*).
+  When adding an entry to a page that already has one, find where its text stands relative to the
+  others; don't just append it after them.
 - **Notes are grammatical and consistent**: inline notes have a lower-case start, no final period, and
   `(<i>note</i>)` with the parentheses outside the `<i>`. Use the right term: spelling is not grammar
   ("Correct spellings", not "Grammatically correct spellings"); "gived" is a verb form (baby talk), not a

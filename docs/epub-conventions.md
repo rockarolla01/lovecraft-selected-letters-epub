@@ -138,7 +138,8 @@ Entry forms (checked by `pipeline/check_errata.py`; procedure in `.claude/rules/
   ```
   A note with several paragraphs or a list uses `<div class="errataNote">` with `<p>`s and a `<ul>`
   (list items end with `;`, the last with `.`).
-- One `<ul>` per letter; letters ascending; pages ascending within a letter. Book-wide changes
+- One `<ul>` per letter; letters ascending; pages ascending within a letter; entries on the same page
+  in the order their text appears on that page (a new entry may belong before an existing one). Book-wide changes
   (`a. m. → a.m.`) go in a first group headed `Throughout the book`, without a page span.
 - Suspects that were checked and found correct (old conventions, legitimate archaic forms) go at the
   end of `ErrataUncorrected.xhtml` under `<h2>Checked, not errors</h2>`, as `⇒ <i>not an error</i>`
