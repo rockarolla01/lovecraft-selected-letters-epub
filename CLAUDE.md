@@ -45,6 +45,7 @@ cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_
     src lovecraft_selected_letters_1.epub --order epub_files.txt
 java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
 ../.venv/Scripts/python -I ../pipeline/extract_pdf_images.py "pdf_source/<file>.pdf" work/scan01/raw [--pages 1-10] [--force]   # page photos out losslessly, for ScanTailor
+../.venv/Scripts/python -I ../pipeline/images_to_pdf.py work/scan01/full_processing/src/out "pdf_source/<name> dewarped.pdf" [--scale 1]   # ScanTailor TIFFs -> one grayscale PDF (default 300 dpi)
 ../.venv-ocr/Scripts/python -I ../pipeline/ocr_pages.py work/scan01/test/out work/scan01/test/ocr [--engines tess_eng,tess_eng_best,doctr]   # OCR venv: see docs/ocr-setup.md
 ../.venv-ocr/Scripts/python -I ../pipeline/compare_ocr.py src work/scan01/test/ocr [--report diffs.md]   # WER/CER per page vs the EPUB text
 ../.venv-ocr/Scripts/python -I ../pipeline/find_epub_diffs.py src work/scan01/test/ocr   # engines agree, EPUB differs -> epub_diffs.md
