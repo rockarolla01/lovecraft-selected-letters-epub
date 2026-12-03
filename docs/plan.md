@@ -76,8 +76,13 @@ in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quo
   (**docTR** or **Surya**). Engine disagreement and low confidence mark a suspect.
 - Two scans of the same page (Vol. 1) give up to 4 readings, plus the PDFs' poor existing
   text layer as a weak vote:
-  - **readings disagree** → probably an OCR error (majority vote);
+  - **readings disagree** → probably an OCR error (majority vote); where the engines also differ
+    from each other, Claude reads the scan crop as a **third vote** (see `.claude/rules/proofreading.md`);
   - **all agree on an odd word** → printed that way, so a misprint or a genuine rare word: the user decides.
+- Vol. 1 trial of the third vote (2026-12-03): 135 disputed items of scan `01`
+  (`work/scan01/full_processing/ocr/disputed_votes.md`, not in git) gave 4 corrections (one EPUB
+  transcription slip, three unlisted misprints); about 45 % of the items were show-through, page
+  numbers, plate captions or cover images, worth filtering out before Vols. 2–5.
 - Italics: free engines don't detect them reliably. Plan: measure glyph slant per word box and send
   uncertain cases to review.
 
@@ -110,7 +115,7 @@ in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quo
 
 ### 5. Review UI
 - A local web page (Flask or static HTML + JSON) showing the scan crop(s), each engine's reading,
-  suggestions and evidence.
+  Claude's third-vote reading where the engines disagree, suggestions and evidence.
 - Actions: **OCR error → fix** · **misprint → fix + ErrataCorrected** · **misprint → keep +
   ErrataUncorrected (with note)** · **correct → keep + add to dictionary** · **custom edit**.
 - Keyboard-driven, sorted by confidence. Decisions go to `decisions.yaml` in git.
