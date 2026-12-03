@@ -25,8 +25,8 @@ lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
 pipeline/                            Python tools shared by all volumes (see below)
 scripts/                             PowerShell wrappers for the pipeline tools, per volume number
                                      (build, check_epub, extract_epub, merge_epub, merge_text; see docs/howto.md)
-lexicon/custom.dic                   Lovecraft-specific words (spell-check whitelist), shared by all
-                                     volumes; master copy, import into Sigil's user dictionary
+lexicon/words.txt                    Lovecraft-specific words (spell-check whitelist), shared by all
+                                     volumes; one word per line; master copy, import into Sigil's user dictionary
 tools/epubcheck-5.3.0/               EPUB validator shared by all volumes, NOT in git (ignored)
 fonts_cache/                         font sources downloaded by pipeline/make_fonts.py, NOT in git (ignored)
 assets/                              Sigil/epub tips (epub_tips.txt), Sigil section template
@@ -54,6 +54,7 @@ java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.ep
 ../.venv/Scripts/python -I ../pipeline/merge_epub.py src merged_output.txt --order epub_files.txt
 ../.venv/Scripts/python -I ../pipeline/merge_text.py src merged_text.txt [--markers]   # plain text, no tags
 .venv/Scripts/python -I pipeline/curly_quotes.py lovecraft-selected-letters-1/src [--write]   # straight -> curly quotes; reports doubtful ones
+.venv/Scripts/python -I pipeline/lexicon_check.py lovecraft-selected-letters-1/src [--report unknown.md] [--errata] [--known-from <other src>]   # unknown words (Calibre's en-GB/en-US Hunspell + lexicon/words.txt); --errata: recall on the errata
 .venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
 .venv/Scripts/python -I pipeline/optimize_images.py lovecraft-selected-letters-1/src [--dry-run]   # downscale/recompress images
 .venv/Scripts/python -I pipeline/make_fonts.py lovecraft-selected-letters-1/src [--check-only]   # (re)build embedded Literata .otf fonts; --check-only: report text chars the fonts lack
