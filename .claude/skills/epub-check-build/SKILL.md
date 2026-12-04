@@ -19,6 +19,11 @@ Run from the repo root in Git Bash:
    Then the errata check (skip if the volume has no errata pages yet):
    `.venv/Scripts/python -I pipeline/check_errata.py lovecraft-selected-letters-<N>`
    Report its ERROR and WARN lines; see `.claude/rules/errata.md` for what they mean.
+   Then the font coverage check (every character of the text must be in the embedded fonts):
+   `.venv/Scripts/python -I pipeline/make_fonts.py lovecraft-selected-letters-<N>/src --check-only`
+   If it lists missing characters, rebuild the fonts with the same command without `--check-only`
+   and report its output; if that says "from EB Garamond:" with anything but `-`, tell the user
+   (glyphs, possibly the whole Greek alphabet, now come from the fallback font; see `docs/fonts.md`).
 3. Build:
    `cd lovecraft-selected-letters-<N> && ../.venv/Scripts/python -I ../pipeline/build_epub.py src lovecraft_selected_letters_<N>.epub --order epub_files.txt`
    Any "not in order list" or "listed but not found" warning means `epub_files.txt` needs updating;

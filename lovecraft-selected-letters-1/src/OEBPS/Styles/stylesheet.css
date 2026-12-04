@@ -5,26 +5,26 @@
 }
 
 @font-face {
-  font-family: "Literata";
-  src: url('../Fonts/Literata-Regular.otf');
+  font-family: "Vollkorn";
+  src: url('../Fonts/Vollkorn-Regular.otf');
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
-  font-family: "Literata";
-  src: url('../Fonts/Literata-Bold.otf');
+  font-family: "Vollkorn";
+  src: url('../Fonts/Vollkorn-Bold.otf');
   font-weight: 700;
   font-style: normal;
 }
 @font-face {
-  font-family: "Literata";
-  src: url('../Fonts/Literata-Italic.otf');
+  font-family: "Vollkorn";
+  src: url('../Fonts/Vollkorn-Italic.otf');
   font-weight: 400;
   font-style: italic;
 }
 @font-face {
-  font-family: "Literata";
-  src: url('../Fonts/Literata-BoldItalic.otf');
+  font-family: "Vollkorn";
+  src: url('../Fonts/Vollkorn-BoldItalic.otf');
   font-weight: 700;
   font-style: italic;
 }
@@ -164,7 +164,7 @@ div.letterCitation {
 }
 p, li {
   margin: 0;
-  font-family: Literata, Georgia, serif;
+  font-family: Vollkorn, Georgia, serif;
 }
 .orderedList {
   text-indent: 0;
@@ -209,7 +209,7 @@ svg.fullPage, figure.fullPage svg {
   text-indent: 0;
   text-align: center;
   font-variant: small-caps;
-  font-family: Literata, Georgia, serif;
+  font-family: Vollkorn, Georgia, serif;
 }
 p.dustJacketAnnotation {
   margin-bottom: 1em;
@@ -273,7 +273,7 @@ div.letterHeadingsBlock {
   font-size: 1em;
   font-weight: normal;
   line-height: inherit;
-  font-family: Literata, Georgia, serif;
+  font-family: Vollkorn, Georgia, serif;
 }
 p.letterSalutation { /*a multi-line salutation is one p with <br/>*/
   text-indent: 0;
@@ -494,7 +494,7 @@ div.poemDefault p.poemAuthor, div.poemLeft p.poemAuthor, div.poemLeftWide p.poem
 }
 /*errata list*/
 .errataListContainer {
-  font-family: Literata, Georgia, serif;
+  font-family: Vollkorn, Georgia, serif;
 }
 div.errataGroup {
   margin-bottom: 0.4em;
