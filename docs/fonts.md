@@ -16,6 +16,36 @@ with fonts in this project. Embedding conventions: `docs/epub-conventions.md`.
 - A license that allows embedding a *modified* (subset, converted) font: SIL OFL is ideal.
 - Loads on PocketBook (see pitfalls: CFF outlines, not TrueType from variable fonts).
 
+## All fonts considered
+
+"Checked" = the font files were inspected and/or test-built against the Vol. 1 text; "from memory" =
+named as a candidate only, facts not verified. Polytonic = Greek with breathings (`ἀ ἡ Ἔ`), which
+Vol. 1 needs.
+
+| Font | Checked? | Pros | Cons | Verdict |
+|---|---|---|---|---|
+| **Vollkorn** | checked, test EPUB built | OFL, no reserved name; variable `wght` 400–900, 4 styles; `onum`; italic slant 11°; dark, sturdy strokes, good on e-ink; full Cyrillic; monotonic Greek; `⇒` | no polytonic Greek (5 Vol. 1 letters built by `add_breathings`; circumflex, iota subscript, `ῥ` not buildable → EB Garamond fallback); x-height 458 vs Literata's 507, ~10 % smaller; kerns `.,` apart (+80), "St.," gap (user: fine) | **chosen** (Dec 2026) |
+| **Garamond Libre** 1.4 | checked, trial fonts built | X11 license (permissive); 4 static CFF styles, correctly named; `onum`; true Garamond italic 12–14°; complete polytonic Greek (233 letters, designed) and Cyrillic, so later volumes never need a Greek fallback; no `.,` kerning; 150–260 KB per style after processing; classic book look | lacks `⇒` (EB Garamond); small x-height (407), lighter strokes (~10 % thinner than Vollkorn) and fine hairlines, may look grey on e-ink; weak bold (stem/x-height 0.26 vs Vollkorn 0.31); historical Greek forms (curly `ϐ`, cursive italic Greek); static `.otf` sources need a CFF-input path in `make_fonts.py`; no license file in the release zip | runner-up; best for Greek; not tested on the reader |
+| **Literata** | checked, used for Vol. 1 until Dec 2026 | OFL; designed for e-reading, large x-height (507); variable (`opsz`, `wght`); `onum`; Greek incl. polytonic; Cyrillic | italic nearly upright (2°): italics hard to tell apart on the reader; lacked `⇒`; (our build misnamed Bold/BoldItalic, fixed since by `set_style`) | replaced |
+| **EB Garamond** | checked (as donor) | OFL; variable `wght` 400–800; `onum` (`.osf`); strong italic slant; Greek incl. polytonic, Cyrillic, `⇒`; closest to period book type | thin hairlines, small x-height (400) on e-ink; its Greek is slanted, calligraphic (Porson-like) | kept as **donor** for missing glyphs (scaled to the x-height, weight 500/800) |
+| **Bookerly** (Amazon) | used in the first Vol. 1 (Sigil), before Nov 2026 | designed for e-reading; installable embedding allowed (fsType 0) | proprietary; lining digits by default, and PocketBook ignores `onum`, so no old-style figures there; its TrueType files did not load on the PocketBook (sans-serif fallback); ~450 KB per style | rejected for the license |
+| **Georgia** (Microsoft) | checked (Nov 2026) | old-style digits by default, no `onum` needed; designed for low-resolution screens, large x-height (0.481 em), reads well on e-ink; ~210 KB per style; its unmodified TrueType files loaded on the PocketBook (second font test) | proprietary; flagged `1` with a foot, unlike the book's `I`-like `1`; wider, more modern letters than the printed Garamond | rejected for the license; size reference for the other candidates |
+| **Gelasio** | checked, test EPUB built (Nov 2026) | OFL; designed as a free stand-in for Georgia with the same proportions (lowercase 100 % of Georgia); old-style digits once made default; looked almost identical to Georgia | no Greek, no Cyrillic (taken from EB Garamond, lighter than the text); Georgia's flagged `1` | lost to Literata |
+| **Cormorant Garamond** | tried on the reader (Nov 2026) | OFL; elegant Garamond | display font for large sizes: small lowercase, very thin hairlines that fade on e-ink; the user found it hard to read | rejected |
+| **Quivira** 4.1 | checked, prototype with old-style digits | covers every Vol. 1 character incl. polytonic Greek and Cyrillic, ~11 000 glyphs | Regular only (reader fakes italic and bold); no old-style digits (prototype borrowed EB Garamond's, scaled ×2.25); name table "All Rights Reserved", no license file; OFL glyphs mixed in would force OFL; 1.5 MB before subsetting | rejected |
+| **Benne** | checked | OFL | Latin only: no Greek, no Cyrillic, 55 Vol. 1 characters missing; Regular only; no `onum` | rejected |
+| **Garogier** | checked | basic Greek; small caps, historical forms (`hist`) | GPL v2 without font exception (awkward for embedding); no polytonic, no Cyrillic; lacks `é ë ö Ë Ā ā Ī ″ ⅛`; Regular only; 302 glyphs | rejected |
+| **Tenderness** | checked | CC0 | 100-glyph display font: lacks even dashes, `é`, `°`, `½`; no Greek, no Cyrillic; Regular only | rejected |
+| **Source Serif 4** | from memory | OFL; sturdy, large x-height, good on e-ink; `opsz` axis like Literata; `onum`; slanted italic; Greek and Cyrillic | polytonic coverage unknown; modern, neutral look | not tried |
+| **Alegreya** | from memory | OFL; dark, lively, made for literature; `onum`; calligraphic slanted italic; Greek and Cyrillic | polytonic coverage unknown; distinctive look | not tried |
+| **Libertinus Serif** | from memory | OFL; scholarly; very wide coverage (Greek, Cyrillic) | fairly thin strokes on e-ink | not tried |
+| **Crimson Pro** | from memory | OFL; elegant slanted italic; `onum`; Cyrillic | no Greek (would need a fallback) | not tried |
+| **Spectral** | from memory | OFL; designed for screens; slanted italic; Cyrillic | no Greek; light colour | not tried |
+| **XCharter** | from memory | very readable at low resolution; old-style figures; slanted italic | no Greek, no Cyrillic | not tried |
+
+To check:
+Charis SIL, Merriweather, Alegreya, Letters Garamond.
+
 ## History of the search (Dec 2026)
 
 1. **Literata** (Vol. 1 as made in Sigil). Fine on e-ink, has `onum`, Greek and Cyrillic, but:
@@ -46,6 +76,10 @@ with fonts in this project. Embedding conventions: `docs/epub-conventions.md`.
    monotonic Greek, `⇒`. Missing: polytonic Greek, which `make_fonts.py` now builds from Vollkorn's
    own accents (below). The user accepted it from sample renders and a Vol. 1 test build, including
    the punctuation spacing (below).
+5. **Garamond Libre** 1.4 (GitHub `dbenjaminmiller/garamond-libre`, checked after the switch):
+   trial fonts built through the pipeline (CFF sources converted to TrueType first) and rendered
+   against Vollkorn. Strongest Greek of all candidates, but lighter and smaller on the page; the
+   user kept Vollkorn and did not ask for a test EPUB.
 
 ## How the Vollkorn files are made (`pipeline/make_fonts.py`)
 
