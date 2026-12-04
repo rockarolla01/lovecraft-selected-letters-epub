@@ -9,6 +9,7 @@ Read before starting work:
 - @docs/plan.md: the agreed procedure, phases, and **current status / next steps**
 - @docs/sources.md: what each source PDF actually contains (resolution, curvature, quirks)
 - @docs/epub-conventions.md: the Vol. 1 EPUB structure every generated volume must follow
+- docs/fonts.md: why Vollkorn, how its files are built, font pitfalls (read before touching fonts)
 - docs/howto.md: build the EPUB, unpack a Sigil-edited EPUB back into `src/`, merge the text into one file
 
 ## Repository layout
@@ -57,7 +58,7 @@ java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.ep
 .venv/Scripts/python -I pipeline/lexicon_check.py lovecraft-selected-letters-1/src [--report unknown.md] [--errata] [--known-from <other src>]   # unknown words (Calibre's en-GB/en-US Hunspell + lexicon/words.txt); --errata: recall on the errata
 .venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
 .venv/Scripts/python -I pipeline/optimize_images.py lovecraft-selected-letters-1/src [--dry-run]   # downscale/recompress images
-.venv/Scripts/python -I pipeline/make_fonts.py lovecraft-selected-letters-1/src [--check-only]   # (re)build embedded Literata .otf fonts; --check-only: report text chars the fonts lack
+.venv/Scripts/python -I pipeline/make_fonts.py lovecraft-selected-letters-1/src [--check-only]   # (re)build embedded Vollkorn .otf fonts; --check-only: report text chars the fonts lack
 ```
 
 The `/epub-check-build` skill runs the whole check → build → epubcheck sequence.

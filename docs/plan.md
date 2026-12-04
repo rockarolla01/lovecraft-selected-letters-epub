@@ -125,6 +125,12 @@ in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quo
   letter, Contents page, errata pages generated from decisions, `nav.xhtml` → `gen_ncx.py`,
   `content.opf`, illustration pages. Reuse `stylesheet.css` and fonts.
 - Then `check_epub.py --first-letter N`, `build_epub.py`, epubcheck.
+- Fonts: each volume embeds its own Vollkorn files, built from its own text by
+  `make_fonts.py lovecraft-selected-letters-N/src` (polytonic Greek letters are built only for the
+  characters the text uses). For every new volume, and again after proof-reading changes, run
+  `make_fonts.py ... --check-only` (part of `/epub-check-build`) and read the build report: any
+  "from EB Garamond" glyphs or "still missing" characters need a look. Greek with a circumflex, iota
+  subscript or `ῥ` sends the whole Greek alphabet to the EB Garamond fallback (see `docs/fonts.md`).
 - Front/back matter, special symbols (Vol. 1 uses SVGs) and complex verse stay manual; the generator flags them.
 
 ### Phase 0, step 3a in detail (silently corrected misprints in Vol. 1)
