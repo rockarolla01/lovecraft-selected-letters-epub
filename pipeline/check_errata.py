@@ -21,7 +21,9 @@ Checks:
   * uncorrected entries: the quoted text is in the text as printed
   * page: the quoted text lies on the page the entry gives (by <a id="pageN"> anchors)
   * page link: the label is <a href="File.xhtml#pageN">, N is the (first) page of the
-    label, and File.xhtml holds that anchor (pipeline/link_errata.py adds the links)
+    label, and File.xhtml holds that anchor (pipeline/link_errata.py adds the links);
+    if the anchor is in another file (the letter starts partway down page N), the label
+    links to the start of the entry's own file instead: <a href="Section0004.xhtml">
   * duplicates within and across both lists
   * --notes: items in the working notes whose misprint appears in neither list
 
@@ -332,8 +334,18 @@ def check_against_text(fname, groups, book, uncorrected, keys):
             want = page_list(d["pages"]) if d["pages"] else []
             if d["href"] is not None:
                 target, _, frag = d["href"].partition("#")
-                if want and frag != f"page{want[0]}":
+                own = names[0] if len(names) == 1 else None
+                if not frag and want:
+                    where = book.anchors.get(want[0])
+                    if target != own:
+                        report("ERROR", w, f"page link {d['href']!r}: expected the entry's own file {own}")
+                    elif where == own:
+                        report("ERROR", w, f"page link {d['href']!r}: page{want[0]} is in this file, "
+                               f"link to {own}#page{want[0]}")
+                elif want and frag != f"page{want[0]}":
                     report("ERROR", w, f"page link {d['href']!r} doesn't match the label (page{want[0]})")
+                elif frag.startswith("page") and book.anchors.get(frag[4:]) == target != own and own:
+                    report("ERROR", w, f"page link {d['href']!r} leads out of {own}: link to {own} instead")
                 elif frag.startswith("page") and book.anchors.get(frag[4:]) != target:
                     where = book.anchors.get(frag[4:])
                     report("ERROR", w, f"page link {d['href']!r}: anchor "
