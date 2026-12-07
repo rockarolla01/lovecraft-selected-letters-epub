@@ -93,6 +93,11 @@ python -m venv .venv-ocr
 
 (`lxml` reads hOCR; `rapidfuzz` speeds up aligning the OCR with the EPUB text.)
 
+For the masked-language-model detector (`pipeline/mlm_check.py`, plan Phase 4 layer 2), add
+`.venv-ocr\Scripts\python -m pip install transformers`. The model (`roberta-large`, ~1.4 GB) is
+downloaded on the first run into `%USERPROFILE%\.cache\huggingface`. It runs in float32: on the GTX
+1660 Ti (no tensor cores) float16 was four times slower.
+
 Add `.venv-ocr/` to `.gitignore` (done).
 
 Verify:
@@ -114,7 +119,7 @@ too often to give a useful vote.
 ## 5. Not needed for this trial
 
 - **ImageMagick, Poppler**: PyMuPDF and Pillow already do image extraction, rendering and conversion.
-- **Ollama, SearXNG, RoBERTa**: these belong to the detector phase (plan step 4). Install them after
+- **Ollama, SearXNG**: these belong to the detector phase (plan step 4). Install them after
   the OCR-vs-EPUB comparison works.
 - **CUDA Toolkit, cuDNN**: bundled in the PyTorch wheels.
 

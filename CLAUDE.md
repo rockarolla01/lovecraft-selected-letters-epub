@@ -56,6 +56,7 @@ java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.ep
 ../.venv/Scripts/python -I ../pipeline/merge_text.py src merged_text.txt [--markers]   # plain text, no tags
 .venv/Scripts/python -I pipeline/curly_quotes.py lovecraft-selected-letters-1/src [--write]   # straight -> curly quotes; reports doubtful ones
 .venv/Scripts/python -I pipeline/lexicon_check.py lovecraft-selected-letters-1/src [--report unknown.md] [--errata] [--known-from <other src>]   # unknown words (Calibre's en-GB/en-US Hunspell + lexicon/words.txt); --errata: recall on the errata
+.venv-ocr/Scripts/python -I pipeline/mlm_check.py lovecraft-selected-letters-1/src [--report mlm.md] [--tsv scores.tsv [--reuse]] [--errata] [--threshold 5]   # real-word misprints: masked LM (RoBERTa, GPU, ~50 min per volume) finds a likelier word one edit away; --reuse: re-report from the saved scores; --errata: recall on the errata
 .venv/Scripts/python -I pipeline/inspect_pdf.py <file.pdf>...   # page count, image resolution, text-layer sample
 .venv/Scripts/python -I pipeline/optimize_images.py lovecraft-selected-letters-1/src [--dry-run]   # downscale/recompress images
 .venv/Scripts/python -I pipeline/make_fonts.py lovecraft-selected-letters-1/src [--check-only]   # (re)build embedded Vollkorn .otf fonts; --check-only: report text chars the fonts lack
