@@ -117,7 +117,9 @@ correct form and an optional `<i>` note:
   </ul>
 </div>
 ```
-The page label links to the page anchor (a range links to its first page). Write entries with a
+The page label links to the page anchor (a range links to its first page). When a letter starts
+partway down that page, the anchor is in the previous letter's file, so the label links to the start
+of the entry's own letter instead (`<a href="Section0004.xhtml">Page 10</a>`). Write entries with a
 plain label and run `pipeline/link_errata.py <volume-dir>` to add or refresh the links. In the
 examples below, the links are left out.
 `ErrataCorrected.xhtml` lists fixes applied in the text; `ErrataUncorrected.xhtml` lists suspected

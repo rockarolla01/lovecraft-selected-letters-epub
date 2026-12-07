@@ -24,7 +24,9 @@ one page per image throughout (373 portrait, p. 308 landscape).
 
 Both have poor existing text layers (e.g. `p8EFACE`, `SELBCTBD LBtr11`): use as a weak vote only.
 
-## Vol. 2: one scan (two files)
+## Vol. 2: two different scans
+
+### Scan `01` (two files; vectorised; rendered into `work/scan01/`)
 
 - `02 - Selected Letters II (1925-1929) 01.pdf` (393 pages) and
   `02 - Selected Letters II (Arkham House, 1968) - with content.pdf` (408 pages) are the **same scan**:
@@ -44,3 +46,21 @@ Both have poor existing text layers (e.g. `p8EFACE`, `SELBCTBD LBtr11`): use as 
   reading the printed folio.
 - `lovecraft-selected-letters-2/draft.txt` was typed by hand (Contents/front matter so far), not OCR.
 - Letter numbering continues from Vol. 1: **Vol. 2 starts at letter 179**.
+
+### Scan `02`: `Lovecraft H.P. - Selected Letters II - 1968.pdf` (checked 2026-12-04)
+
+- 190 MB, 193 PDF pages, **one grayscale JPEG per page, 300 dpi**, no text layer, no `/Rotate`
+  flags, no EXIF orientation. Extracted losslessly with `extract_pdf_images.py` into
+  `work/scan02/raw/` (`p001.jpg`-`p193.jpg` + `manifest.tsv`).
+- PDF p. 1 is the **dust jacket** front (portrait, 1235x1935 RGB). The other 192 are **photos of
+  two-page spreads**, landscape, ~3500x2500 px (~1750 px per book page), upright in the
+  pages checked (2, 3, 50, 192, 193).
+- Book pages **curve toward the spine** and dark page edges/background show around the book:
+  **needs splitting + de-warping + cropping** (ScanTailor), like Vol. 1's scan `01`.
+- Real photographic scan, not vectorised: no baked-in glyph swaps, so likely the better primary
+  OCR source, with scan `01` as a second vote.
+- Coverage: p. 2 = frontispiece + title page; p. 3 = Contents **p. xx** + Preface p. xxi. So the
+  half-title, title verso and **Contents pp. v-xix are missing** (they are in scan `01`'s
+  "with content" file and `draft.txt`). The last spread is pp. 358-359 (end of letter 359, end of
+  the book). 191 spreads = 382 pages, roughly xx-xxii + 1-359 + 9 plate leaves (380) plus a blank or
+  two, so the body looks complete; confirm by folios during review.

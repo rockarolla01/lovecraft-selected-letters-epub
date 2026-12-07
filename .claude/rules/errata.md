@@ -23,7 +23,7 @@ items are in the lists. Pass `--notes` only when the file exists.
 It must report **0 errors**. It checks, per entry: the header names the letter the quoted text is in;
 corrected entries are applied in `src/` (corrected form present, misprint gone); uncorrected entries
 quote the text as printed; the page matches the `<a id="pageN">` anchors; the page label links to that anchor in the file
-that holds it; no duplicates within or
+that holds it, or to the start of the entry's own letter when the anchor is in an earlier file; no duplicates within or
 across the two lists; the format (page label, `⇒`, bold on the misprint only, note style, one `<ul>`
 per letter, headers and pages ascending, whitespace, well-formed XML); and, with `--notes`, items in
 the working notes that are in neither list.
