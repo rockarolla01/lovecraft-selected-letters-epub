@@ -7,7 +7,7 @@ Quote style for all volumes: curly quotes (`“ ” ‘ ’`, apostrophe `’`).
 straight quotes with `pipeline/curly_quotes.py`; `check_epub.py` warns about any straight quote left
 in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quotes.py` on its output).
 
-## Status (last updated 2026-12-07)
+## Status (last updated 2026-12-09)
 
 | Phase | Step | State |
 |---|---|---|
@@ -23,7 +23,7 @@ in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quo
 | 1. Page prep | split spreads, de-warp, deskew (Vol. 1 only; Vol. 2 is flat) | **done for Vol. 1**: `pipeline/extract_pdf_images.py` (lossless page photos, both Vol. 1 scans); ScanTailor-Advanced 1.2.1 built natively (`docs/scantailor-build.md`, settings in `docs/ocr-setup.md`, section 2); all 210 spreads of scan `01` processed (402 page TIFFs, 600 dpi, `work/scan01/full_processing/src/out`). One clipped line (p. xxii) left as is: no errata there |
 | 2. OCR | two engines with per-word boxes and confidences | **done for Vol. 1**: `pipeline/ocr_pages.py` (Tesseract `eng`/`eng_best` hOCR with lighting normalisation, docTR on the GPU; 402 pages in about an hour), `pipeline/compare_ocr.py` (WER/CER per page against an EPUB). Setup: `docs/ocr-setup.md` |
 | 3. Text rebuild | paragraphs, de-hyphenation, page anchors, letter structure | todo |
-| 4. Suspect detection | layered detectors (below) | **layer 1 done**: `pipeline/lexicon_check.py` (Calibre's en-GB + en-US Hunspell dictionaries read by `pipeline/hunspell_words.py`, no extra packages; `lexicon/words.txt`; rules for Lovecraft's archaisms: *-ick*, *exprest*, *-eth*, *cou'd*, diaeresis, dialect *-in'*; one-edit suggestions). Recall on the Vol. 1 errata: 143/205 (70 %); the misses are real-word misprints. **Layer 2 started**: `pipeline/mlm_check.py` (RoBERTa-large on the GPU masks each dictionary word and looks for a much likelier word one edit away; filters for spelling variants, Lovecraft's habitual forms such as *shew*/*sate*/*Yr.*, and *an hundred*). At threshold 5: 31 of the 46 one-word real-word errata found (67 %), 143 suspects in Vol. 1 (`work/mlm/mlm.md`, not in git), reviewed by the user: 16 were real misprints, now corrected (about 1 in 9 flags; see Phase 0, step 3b). Misses: capitalisation (*It*→*it*), grammar slips the model accepts (*as*→*of*, *the*→*that*), multi-word slips. Next: re-measure recall with the new errata, then layer 3 (local LLM) |
+| 4. Suspect detection | layered detectors (below) | **layer 1 done**: `pipeline/lexicon_check.py` (Calibre's en-GB + en-US Hunspell dictionaries read by `pipeline/hunspell_words.py`, no extra packages; `lexicon/words.txt`; rules for Lovecraft's archaisms: *-ick*, *exprest*, *-eth*, *cou'd*, diaeresis, dialect *-in'*; one-edit suggestions). Recall on the Vol. 1 errata: 143/205 (70 %); the misses are real-word misprints. **Layer 2 done**: `pipeline/mlm_check.py` (RoBERTa-large on the GPU masks each dictionary word and looks for a much likelier word one edit away; filters for spelling variants, Lovecraft's habitual forms such as *shew*/*sate*/*Yr.*, and *an hundred*). At threshold 5: 31 of the 46 one-word real-word errata found (67 %), 143 suspects in Vol. 1 (`work/mlm/mlm.md`, not in git), reviewed by the user: 16 were real misprints, now corrected (about 1 in 9 flags; see Phase 0, step 3b). Re-run on the corrected text (2026-12-07, `work/mlm/mlm_v2.md`): 46 of 62 one-word real-word errata found (74 %; 48/62 at threshold 4 with 260 suspects, 43/62 at 6 with 63), 126 suspects, all reviewed except one new false alarm (*sett*, archaic). Threshold 5 stays. The 16 misses: grammar and short-word slips the model accepts (*to*→*the*, *as*→*of*, *the*→*that*, *oil*→*old*, *it's*→*its*), capitalisation (*It*→*it*, *On*→*on*), names and rare words (*Gardener*→*Gardner*, *area*→*aera*; *Hoffman*, *Abbott*, *Safety*, *powder's* have no one-token candidate), *Cake*→*lake* just under (4.8), and *of*→*for* (uncorrected, possibly deliberate). Multi-word slips are not measured. Next: layer 3 (local LLM) for grammar and capitalisation; names need a name list rather than a language model |
 | 5. Review UI | local web page with scan crops | todo |
 | 6. EPUB generation | templates from Vol. 1, errata pages, nav/ncx, version stamping and "About this e-book" page (as in Phase 0, step 7) | todo (check/build/ncx tools exist) |
 
@@ -31,7 +31,7 @@ in text. The Vol. 2+ generator must emit curly quotes too (it can run `curly_quo
 1. Vol. 1 cleanup ✔
 2. Page prep + OCR of Vol. 1 ✔ (scan `01`; scan `02` only for pp. 62–63)
 3. Diff the OCR against the Vol. 1 epub (step 3a/4) ✔
-4. Detectors, tested on Vol. 1 (lexicon check ✔; masked language model ✔, its 143 suspects reviewed and 16 misprints corrected; then local LLM)
+4. Detectors, tested on Vol. 1 (lexicon check ✔; masked language model ✔, its 143 suspects reviewed and 16 misprints corrected, recall 74 % at threshold 5; then local LLM)
 5. Review UI
 6. Text rebuild + templates
 7. Full Vol. 2
