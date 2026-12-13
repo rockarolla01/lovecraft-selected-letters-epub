@@ -19,7 +19,7 @@ uncorrected ones on its errata pages; all releases are on the [Releases](https:/
 -->
 
 The released EPUBs correct the misprints of the printed books. A *NoCorrection* edition, with the
-printed text misprints included, can be built from the sources: see [docs/editions.md](docs/editions.md).
+printed text misprints included, can be built from the sources with Python 3.11+: see [Building the NoCorrection edition](docs/editions.md#building-the-nocorrection-edition).
 
 Below is the AI-generated summary of the project.
 

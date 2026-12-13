@@ -11,13 +11,63 @@ A volume can be built in two **editions**. Only the default edition is released 
 The repository holds the default text (`src/`); NoCorrection is derived from it at build time by
 reverting every entry of `ErrataCorrected.xhtml`.
 
-"Printed wording" means the words as printed. Typographic normalisation done during transcription
-(curly quotes, dashes, ligatures) and fixes of our own transcription slips are not errata and are not
-reverted.
-
 An intermediate edition (correcting only the "obvious" misprints) was considered and dropped: telling
 certain misprints from probable ones (real-word slips such as *by→be* against *fee→see* in verse) is a
 judgment that can't be made consistently.
+
+## Building the NoCorrection edition
+
+### What you need
+
+- **The sources** of the version you want: 
+  - either `git clone https://github.com/rockarolla01/lovecraft-selected-letters-epub`; optionally checkout to a specific release tag, `git checkout vol1-v1.0.0`;
+  - or, without git, download the *Source code (zip)* from GitHub.
+- **Python 3.11 or newer** (python.org; on Linux and macOS usually already installed as `python3`).
+  The two scripts use only Python's standard library: no packages to install, so **no virtual
+  environment is needed** to run them directly.
+- Optional: **Java** and [epubcheck](https://github.com/w3c/epubcheck/releases), to validate the
+  result.
+
+### Windows: the PowerShell script
+
+`scripts\build.ps1` runs on **Windows only**: it calls the project's virtual environment at
+`.venv\Scripts\python.exe` and stops if it is missing. Create it once, from the repository folder
+(it needs no packages for building):
+
+```powershell
+python -m venv .venv
+```
+
+Then, for Vol. 1:
+
+```powershell
+.\scripts\build.ps1 1 -Edition NoCorrection
+```
+
+If Windows refuses to run scripts, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once,
+or start it with `powershell -ExecutionPolicy Bypass -File .\scripts\build.ps1 1 -Edition NoCorrection`.
+
+### Any system (Windows, Linux, macOS): Python directly
+
+From the repository folder, for Vol. 1 (on Windows write `python` or `py` instead of `python3`):
+
+```bash
+python3 pipeline/make_edition.py lovecraft-selected-letters-1
+python3 pipeline/build_epub.py lovecraft-selected-letters-1/build/NoCorrection/src lovecraft-selected-letters-1/ \
+    --order lovecraft-selected-letters-1/build/NoCorrection/epub_files.txt \
+    --release lovecraft-selected-letters-1/release.toml
+```
+
+The first command derives the edition's source into `lovecraft-selected-letters-1/build/NoCorrection/`
+(deleted and rebuilt on each run; `src/` is never changed); it stops with an ERROR, writing nothing,
+if an errata entry can't be reverted. The second zips it into the EPUB. Builds on Windows and Linux
+were checked to give byte-identical files.
+
+### Where the file appears
+
+Both ways write the EPUB to the volume folder, named after the version in `release.toml`:
+`lovecraft-selected-letters-1/lovecraft_selected_letters_1_v1.0.0_NoCorrection.epub`. To validate it:
+`java -jar epubcheck.jar lovecraft-selected-letters-1/lovecraft_selected_letters_1_v1.0.0_NoCorrection.epub`.
 
 ## How NoCorrection is derived
 
@@ -98,9 +148,9 @@ The asset's address is fixed once published:
 GitHub marks only the newest release of the repository as "Latest" (and `/releases/latest` points to
 it), whatever the volume, so link to each volume's release by its tag, as the README table does.
 
-To build the NoCorrection edition of a release: check out its tag and run
-`.\scripts\build.ps1 N -Edition NoCorrection`. Its BookId comes from `release.toml`, so every build of
-it has the same identifier.
+The NoCorrection edition of any release can be built later from that release's tag (see "Building
+the NoCorrection edition" above). Its BookId comes from `release.toml`, so every build of it has the
+same identifier.
 
 ## Metadata of the NoCorrection edition
 
