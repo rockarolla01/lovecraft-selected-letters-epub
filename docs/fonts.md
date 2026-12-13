@@ -86,7 +86,8 @@ Charis SIL, Merriweather, Alegreya, Letters Garamond.
 Per style: instance the variable font (`wght` 400/700) → make `onum` digits the default →
 build missing polytonic Greek (`add_breathings`) → subset (Latin, Greek, Cyrillic, punctuation,
 arrows, number forms + every character of the volume's text) → add anything still missing from
-EB Garamond (`add_from_donor`) → set names and style flags (`set_style`) → convert to CFF `.otf`.
+EB Garamond (`add_from_donor`) → set names and style flags (`set_style`) → convert to CFF `.otf`, merging overlapping contours
+(`to_cff`, with skia-pathops).
 
 **Polytonic Greek** (`add_breathings`): a letter is decomposed with `unicodedata`; Vollkorn's tonos
 form of its base letter (a composite: letter + acute) shows where the accent goes, and the marks
@@ -112,6 +113,12 @@ fonts lack.
 - **PocketBook and TrueType instances**: PocketBook fails to load TrueType fonts instanced from
   variable fonts (text falls back to sans-serif) but loads CFF `.otf` fine. Always convert to CFF,
   media type `font/otf`.
+- **Overlapping contours must be removed for CFF**: variable fonts draw ~60 % of Vollkorn's glyphs
+  as overlapping shapes (the bar of `4` and `T`, the arms of `E`, the stems of `h p r`), which TrueType
+  rasterisers handle through the OVERLAP flag. Converted to CFF as they were (Dec 2026 builds), they
+  showed as light seams inside those letters on the reader at small sizes, gone when enlarged.
+  `to_cff` merges each glyph's contours with `pathops.simplify` (outline shape unchanged within
+  0.25 % of ink area). Pillow/FreeType sample renders do not show the seams; check on the device.
 - **Readers ignore OpenType features** (`font-feature-settings`), so old-style digits must be the
   default `cmap` digits, not a feature.
 - **Instancing keeps the default instance's names**: without renaming, Bold is "Regular" and Bold

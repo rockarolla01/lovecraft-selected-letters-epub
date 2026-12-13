@@ -4,7 +4,7 @@ Usage:
     python -I pipeline/make_fonts.py <src_dir> [--cache fonts_cache] [--check-only]
 
 Writes <src_dir>/OEBPS/Fonts/Vollkorn-{Regular,Bold,Italic,BoldItalic}.otf and OFL-Vollkorn.txt.
-Requires fontTools and cffsubr (`.venv/Scripts/python -m pip install fonttools cffsubr`).
+Requires fontTools, cffsubr and skia-pathops (`.venv/Scripts/python -m pip install fonttools cffsubr skia-pathops`).
 
 Why the fonts are processed instead of embedded as downloaded:
 - PocketBook readers fail to load TrueType fonts instanced from variable fonts (the text falls
@@ -45,6 +45,7 @@ from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables._g_l_y_f import Glyph, GlyphComponent
 from fontTools.varLib.instancer import instantiateVariableFont
 import cffsubr
+import pathops
 
 GF = "https://github.com/google/fonts/raw/main/ofl/"
 SOURCES = {
@@ -303,8 +304,14 @@ def to_cff(tt: TTFont) -> TTFont:
     gs, order, hm = tt.getGlyphSet(), tt.getGlyphOrder(), tt["hmtx"].metrics
     charstrings = {}
     for g in order:
+        # Variable TrueType glyphs are drawn as overlapping contours (a bar over a stem), which the
+        # OVERLAP flags let TrueType rasterisers handle. In CFF the overlaps show as light seams at
+        # small sizes on anti-aliasing readers, so merge them into one outline (CFF direction:
+        # counter-clockwise outer contours). Components are decomposed on the way.
+        path = pathops.Path()
+        gs[g].draw(path.getPen(glyphSet=gs))
         pen = T2CharStringPen(hm[g][0], gs)
-        gs[g].draw(pen)
+        pathops.simplify(path, clockwise=False).draw(pen)
         charstrings[g] = pen.getCharString()
     nm = tt["name"]
     ps = nm.getDebugName(6) or FAMILY
