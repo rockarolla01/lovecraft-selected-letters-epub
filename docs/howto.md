@@ -21,7 +21,7 @@ or the `/epub-check-build` skill.
 | Script | Runs | Notes |
 |---|---|---|
 | `build.ps1 N` | `build_epub.py` | rebuilds `lovecraft_selected_letters_N.epub` (development build, for Sigil) |
-| `build.ps1 N -Edition Default\|NoCorrection\|All` | `make_edition.py`, `build_epub.py --release` | release build(s) into the volume folder, see below |
+| `build.ps1 N -Edition Default\|NoCorrection\|All` | `make_edition.py`, `build_epub.py --release` | release build(s) into the volume folder; only `Default` is published, see below |
 | `check_epub.ps1 N [-FirstLetter K]` | `check_epub.py` | first letter defaults to 1 for Vol. 1, 179 for Vol. 2 |
 | `extract_epub.ps1 N [-Epub path] [-Force]` | `extract_epub.py` | **replaces `src\`**; lists uncommitted changes there and asks first unless `-Force` |
 | `merge_epub.ps1 N [-Out file]` | `merge_epub.py` | `merged_output.txt`, markup kept |
@@ -43,26 +43,30 @@ java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.ep
 
 The `/epub-check-build` skill runs the structure check, this build and epubcheck in one go.
 
-## Release build (both editions)
+## Release build
 
-A release is stamped with the version and date from the volume's `release.toml` and built in two
-editions, default and NoCorrection (`docs/editions.md`, which also lists the steps of a release):
+A release build is stamped with the version and date from the volume's `release.toml`. Only the
+default edition is released, on GitHub (`docs/editions.md`, "Making a release", lists the steps):
 
 ```powershell
-.\scripts\build.ps1 1 -Edition All
+.\scripts\build.ps1 1 -Edition Default
 ```
 
-or by hand, in Git Bash, inside the volume folder:
+The NoCorrection edition (the printed text, misprints included) is built only on demand:
+`-Edition NoCorrection`, or `-Edition All` for both.
+
+By hand, in Git Bash, inside the volume folder:
 
 ```bash
-../.venv/Scripts/python -I ../pipeline/make_edition.py .        # -> build/NoCorrection/ (src/ + epub_files.txt)
 ../.venv/Scripts/python -I ../pipeline/build_epub.py src . --order epub_files.txt --release release.toml
+# NoCorrection, on demand:
+../.venv/Scripts/python -I ../pipeline/make_edition.py .        # -> build/NoCorrection/ (src/ + epub_files.txt)
 ../.venv/Scripts/python -I ../pipeline/build_epub.py build/NoCorrection/src . --order build/NoCorrection/epub_files.txt --release release.toml
 ```
 
-The files are `lovecraft_selected_letters_1_v<version>.epub` and `..._NoCorrection.epub`, in the volume
-folder next to the development build (`build/` holds only the NoCorrection source); run
-epubcheck on both. Two builds of a release are byte-identical. Don't open a release build in Sigil to
+The files are `lovecraft_selected_letters_1_v<version>.epub` (and `..._NoCorrection.epub`), in the
+volume folder next to the development build (`build/` holds only the NoCorrection source); run
+epubcheck on each. Two builds of a release are byte-identical. Don't open a release build in Sigil to
 edit it: edit the development build, as below.
 The `.epub` is not tracked in git. Nor is epubcheck: if `tools/epubcheck-5.3.0/` is missing,
 download it from https://github.com/w3c/epubcheck/releases and unpack it there.

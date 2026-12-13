@@ -4,6 +4,23 @@ It started around 2024 as a manual effort (it took over a year to produce the EP
 
 This repository contains both the book generation automation scripts and the source files used to create the EPUB editions.
 
+## Downloads
+
+The current release of each volume. Every release lists the corrected misprints and the suspected,
+uncorrected ones on its errata pages; all releases are on the [Releases](https://github.com/rockarolla01/lovecraft-selected-letters-epub/releases) page.
+
+| Volume | Letters | Version | Released | EPUB |
+|---|---|---|---|---|
+| I (1911–1924) | 1–178 | — | — | not released yet |
+| II (1925–1929) | 179–359 | — | — | in progress |
+| III–V | | | | planned |
+<!-- On release, fill in the row (docs/editions.md, "Making a release"), e.g.:
+| I (1911–1924) | 1–178 | 1.0.0 | 2026-12-13 | [lovecraft_selected_letters_1_v1.0.0.epub](https://github.com/rockarolla01/lovecraft-selected-letters-epub/releases/download/vol1-v1.0.0/lovecraft_selected_letters_1_v1.0.0.epub) |
+-->
+
+The released EPUBs correct the misprints of the printed books. A *NoCorrection* edition, with the
+printed text misprints included, can be built from the sources: see [docs/editions.md](docs/editions.md).
+
 Below is the AI-generated summary of the project.
 
 ---

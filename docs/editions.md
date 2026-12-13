@@ -1,6 +1,7 @@
 # Editions, versions and errata
 
-Every release of a volume is built in two **editions**:
+A volume can be built in two **editions**. Only the default edition is released (GitHub Releases, see
+"Making a release"); NoCorrection is built on demand, for readers who want the printed text:
 
 | Edition | File name suffix | Text | `ErrataCorrected.xhtml` | `ErrataUncorrected.xhtml` |
 |---|---|---|---|---|
@@ -51,8 +52,8 @@ twice.
 
 ## Versions and file names
 
-- Version `X.Y.Z` per volume (planned: X = 1, Y = 0; each release of the volume bumps Z). Both editions
-  of a release share the version.
+- Version `X.Y.Z` per volume (planned: X = 1, Y = 0; each release of the volume bumps Z). A NoCorrection
+  build has the version of the release it is built from.
 - File names: `lovecraft_selected_letters_<volume>_v<version>.epub` and
   `lovecraft_selected_letters_<volume>_v<version>_NoCorrection.epub`, e.g.
   `lovecraft_selected_letters_1_v1.0.0.epub`, `lovecraft_selected_letters_2_v1.0.12_NoCorrection.epub`.
@@ -76,9 +77,30 @@ twice.
 
 ### Making a release
 
-1. Bump `version` and `date` in `release.toml` and add a `[[changelog]]` entry at the top.
-2. `.\scripts\build.ps1 N -Edition All` (or the `/epub-check-build` skill with "release").
-3. The checks below; then publish the two versioned files from the volume folder.
+Releases are published by hand on GitHub, one per volume and version, default edition only. The
+EPUBs live as release assets (never in git); the README's "Downloads" table links to the current
+release of each volume.
+
+1. On a branch: bump `version` and `date` in `release.toml`, add a `[[changelog]]` entry at the top,
+   and update the volume's row in the README's "Downloads" table (version, date, the asset link below).
+   Merge it.
+2. On the merged `master`: `.\scripts\build.ps1 N -Edition Default` (or the `/epub-check-build` skill
+   with "release"), then the checks below.
+3. On GitHub, *Releases → Draft a new release*:
+   - tag `vol<N>-v<version>` (e.g. `vol1-v1.0.0`), created on publish, target `master`;
+   - title `Selected Letters <roman N>, v<version>` (e.g. `Selected Letters I, v1.0.0`);
+   - notes: the changelog entry, and a line that the NoCorrection edition can be built from the
+     sources (`docs/editions.md`);
+   - attach `lovecraft_selected_letters_<N>_v<version>.epub` from the volume folder; publish.
+
+The asset's address is fixed once published:
+`https://github.com/rockarolla01/lovecraft-selected-letters-epub/releases/download/vol<N>-v<version>/lovecraft_selected_letters_<N>_v<version>.epub`.
+GitHub marks only the newest release of the repository as "Latest" (and `/releases/latest` points to
+it), whatever the volume, so link to each volume's release by its tag, as the README table does.
+
+To build the NoCorrection edition of a release: check out its tag and run
+`.\scripts\build.ps1 N -Edition NoCorrection`. Its BookId comes from `release.toml`, so every build of
+it has the same identifier.
 
 ## Metadata of the NoCorrection edition
 
@@ -98,9 +120,14 @@ twice.
 
 ## Checks per release
 
-- epubcheck on both editions; `check_epub.py` text-hygiene rules on the default edition only (a
+- epubcheck on the released file; `check_epub.py` and `check_errata.py` on `src/`; two builds give
+  the same SHA-256.
+- `make_edition.py` still succeeds (every corrected entry can be reverted), even though NoCorrection is
+  not released: it keeps the edition buildable on demand.
+
+When a NoCorrection edition is built:
+- epubcheck on it; `check_epub.py` text-hygiene rules on the default edition only (a
   restored misprint such as the unclosed `($5000.00 Reward` is expected to warn in NoCorrection).
-- Two builds give the same SHA-256.
 - The number of places changed between the editions equals the number of reverts the entries and
   overrides call for; no `Rheinhart` left in NoCorrection outside the errata pages.
 - Vol. 1: every restored phrase is found in the scan-01 OCR of its page.

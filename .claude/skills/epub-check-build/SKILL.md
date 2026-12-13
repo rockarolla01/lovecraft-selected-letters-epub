@@ -32,16 +32,20 @@ Run from the repo root in Git Bash:
    (epubcheck is not in git; if `tools/epubcheck-5.3.0/` is missing, tell the user to download it from
    https://github.com/w3c/epubcheck/releases and unpack it there).
    The expected result is `0 fatals / 0 errors / 0 warnings`.
-5. **Release build** (only when the user asks for a release or for the editions; needs
-   `lovecraft-selected-letters-<N>/release.toml`, see `docs/editions.md`). Still inside the volume folder:
-   - `../.venv/Scripts/python -I ../pipeline/make_edition.py .` (NoCorrection edition into
-     `build/NoCorrection/`; any ERROR means an errata entry can't be reverted: report it, see
-     `check_errata.py`);
+5. **Release build** (only when the user asks for a release; needs
+   `lovecraft-selected-letters-<N>/release.toml`, see `docs/editions.md`, "Making a release"). Still
+   inside the volume folder:
    - `../.venv/Scripts/python -I ../pipeline/build_epub.py src . --order epub_files.txt --release release.toml`
-   - `../.venv/Scripts/python -I ../pipeline/build_epub.py build/NoCorrection/src . --order build/NoCorrection/epub_files.txt --release release.toml`
-   - epubcheck on both `lovecraft_selected_letters_<N>_v<version>*.epub` (expected: no errors or warnings);
-   - `../.venv/Scripts/python -I ../pipeline/make_fonts.py build/NoCorrection/src --check-only`;
-   - rebuild both and compare `sha256sum`: the hashes must be identical.
+   - epubcheck on `lovecraft_selected_letters_<N>_v<version>.epub` (expected: no errors or warnings);
+   - rebuild it and compare `sha256sum`: the hashes must be identical;
+   - `../.venv/Scripts/python -I ../pipeline/make_edition.py .` must still succeed, even though the
+     NoCorrection edition is not released (any ERROR means an errata entry can't be reverted: report it,
+     see `check_errata.py`).
+   Only the default edition is published; the user uploads it to GitHub Releases by hand.
+   **NoCorrection**, only when the user asks for it: after `make_edition.py`,
+   `../.venv/Scripts/python -I ../pipeline/build_epub.py build/NoCorrection/src . --order build/NoCorrection/epub_files.txt --release release.toml`,
+   epubcheck on `..._NoCorrection.epub`, and
+   `../.venv/Scripts/python -I ../pipeline/make_fonts.py build/NoCorrection/src --check-only`.
    Don't run `check_epub.py` text checks on the NoCorrection source: its restored misprints warn by design.
 6. Report: errors and warnings from each step, the epub size(s), and the epub path(s). Built `.epub`
    files and `build/` are ignored by git, so don't commit them.
