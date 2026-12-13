@@ -11,6 +11,7 @@ tools/epubcheck-*/
 # build outputs, in every volume folder
 *.epub
 lovecraft-selected-letters-*/merged*.txt
+lovecraft-selected-letters-*/build/
 
 # idea files
 .idea/
@@ -21,3 +22,6 @@ fonts_cache/
 
 # page images, OCR caches and other per-volume intermediates
 lovecraft-selected-letters-*/work/
+
+# personal proof-reading notes
+proofreading/

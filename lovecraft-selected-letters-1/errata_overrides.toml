@@ -1,0 +1,68 @@
+# Errata entries that pipeline/make_edition.py can't revert from their own text (docs/editions.md).
+# Each table is keyed by the id of its <li> in src/OEBPS/Text/ErrataCorrected.xhtml.
+# Text is display text as in the book (curly quotes); matching ignores markup and white space.
+#
+#   places = [{ file, corrected, printed [, pages] }]
+#       corrected: what src/ has now; printed: what the book has. printed is a string when
+#       corrected occurs once in file, or a list with one printed form per occurrence, in reading
+#       order. pages (optional) = the page of each occurrence, as a cross-check.
+#   replace = [[corrected, printed], ...] and expected = N
+#       plain replacement in every file of the book except the errata pages (text, attributes,
+#       nav.xhtml, toc.ncx); the build stops unless there are exactly N places.
+#
+# check_errata.py validates every record against src/.
+
+# a. m., p. m. => a.m., p.m.: the printed form of every occurrence (29 with a space, 5 without)
+[am-pm]
+places = [
+  { file = "Section0024.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["48"] },
+  { file = "Section0035.xhtml", corrected = "p.m.", printed = ["p.m."], pages = ["66"] },
+  { file = "Section0062.xhtml", corrected = "a.m.", printed = ["a.m."], pages = ["108"] },
+  { file = "Section0083.xhtml", corrected = "a.m.", printed = ["a. m.", "a. m."], pages = ["144", "147"] },
+  { file = "Section0086.xhtml", corrected = "a.m.", printed = ["a.m."], pages = ["150"] },
+  { file = "Section0087.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["151"] },
+  { file = "Section0088.xhtml", corrected = "p.m.", printed = ["p. m.", "p. m."], pages = ["152", "153"] },
+  { file = "Section0099.xhtml", corrected = "p.m.", printed = ["p. m.", "p. m.", "p. m.", "p. m.", "p. m."], pages = ["167", "167", "168", "168", "168"] },
+  { file = "Section0103.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["183"] },
+  { file = "Section0103.xhtml", corrected = "p.m.", printed = ["p.m."], pages = ["175"] },
+  { file = "Section0107.xhtml", corrected = "p.m.", printed = ["p. m."], pages = ["189"] },
+  { file = "Section0108.xhtml", corrected = "p.m.", printed = ["p.m."], pages = ["190"] },
+  { file = "Section0127.xhtml", corrected = "p.m.", printed = ["p. m."], pages = ["218"] },
+  { file = "Section0135.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["236"] },
+  { file = "Section0137.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["237"] },
+  { file = "Section0137.xhtml", corrected = "p.m.", printed = ["p. m."], pages = ["237"] },
+  { file = "Section0143.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["247"] },
+  { file = "Section0144.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["250"] },
+  { file = "Section0154.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["277"] },
+  { file = "Section0168.xhtml", corrected = "p.m.", printed = ["p. m."], pages = ["323"] },
+  { file = "Section0172.xhtml", corrected = "p.m.", printed = ["p. m."], pages = ["331"] },
+  { file = "Section0175.xhtml", corrected = "a.m.", printed = ["a. m."], pages = ["339"] },
+  { file = "Section0177.xhtml", corrected = "a.m.", printed = ["a. m.", "a. m.", "a. m."], pages = ["346", "351", "351"] },
+  { file = "Section0177.xhtml", corrected = "p.m.", printed = ["p. m."], pages = ["351"] },
+  { file = "Section0178.xhtml", corrected = "a.m.", printed = ["a. m.", "a. m."], pages = ["359", "360"] },
+]
+
+# Reinhardt Kleiner => Rheinhart: letter titles, Contents, Illustrations, Preface, the Boston plate
+# (title, heading, alt, caption), poem dedication in letter 161, nav.xhtml, toc.ncx
+[rheinhart]
+replace = [["Rheinhart", "Reinhardt"], ["RHEINHART", "REINHARDT"]]
+expected = 335
+
+[contents-he-explored]
+places = [{ file = "Contents.xhtml", corrected = "with whom he explored", printed = "with whom explored" }]
+
+[letter4-comma]
+places = [{ file = "Section0004.xhtml", corrected = "H. P. Lovecraft", printed = "H. P. Lovecraft," }]
+
+[letter8-parenthesis]
+places = [{ file = "Section0008.xhtml", corrected = "$5000.00 Reward", printed = "($5000.00 Reward" }]
+
+[letter70-comma]
+places = [{ file = "Section0070.xhtml", corrected = "Pope was tiny", printed = "Pope, was tiny" }]
+
+[letter126-thy-quote]
+# printed without the closing quote (scan p. 217); the note "also closing quote added" is not derivable
+places = [{ file = "Section0126.xhtml", corrected = "“Gorgeous be thy brother”", printed = "“Gorgeous be they brother" }]
+
+[letter77-period]
+places = [{ file = "Section0077.xhtml", corrected = "for his own province.", printed = "for his own province" }]

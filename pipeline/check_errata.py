@@ -25,6 +25,9 @@ Checks:
     if the anchor is in another file (the letter starts partway down page N), the label
     links to the start of the entry's own file instead: <a href="Section0004.xhtml">
   * duplicates within and across both lists
+  * NoCorrection edition (docs/editions.md): every corrected entry can be reverted, i.e. its
+    corrected phrase is found exactly once on its page (or in its file) and the change stays inside
+    one text node; or the <li> has an id with a valid record in <volume-dir>/errata_overrides.toml
   * --notes: items in the working notes whose misprint appears in neither list
 
 Entries with a note instead of a replacement ("comma removed") can't be applied
@@ -38,6 +41,9 @@ import os
 import re
 import sys
 import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import errata_lib  # noqa: E402
 
 ARROW = "⇒"
 QUOTES = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"', " ": " "})
@@ -150,9 +156,10 @@ def parse_errata(path):
         header = strip_tags(g.group(1)).strip()
         section = sum(1 for pos in sections if pos < g.start())
         items = []
-        for li in re.finditer(r"<li>(.*?)</li>", g.group(2), re.S):
+        for li in re.finditer(r"<li\b([^>]*)>(.*?)</li>", g.group(2), re.S):
             line = text.count("\n", 0, g.start(2) + li.start()) + 1
-            items.append((line, li.group(1)))
+            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', li.group(1)))
+            items.append((line, li.group(2), attrs))
         groups.append((header, text.count("\n", 0, g.start()) + 1, g.group(2).count("<ul"), items, section))
     return raw, notes, groups
 
@@ -260,7 +267,7 @@ def check_format(fname, raw, notes, groups, uncorrected):
         if nul != 1:
             report("WARN", w, f"group {header} has {nul} <ul> lists (expected 1)")
         last_page = -1
-        for line, body in items:
+        for line, body, attrs in items:
             w = f"{where}:{line}"
             d = parse_item(body)
             if d["pages"] is None:
@@ -323,7 +330,7 @@ def check_against_text(fname, groups, book, uncorrected, keys):
             if num:
                 report("ERROR", fname, f"no letter file with <title>{num}. ...</title>")
             continue
-        for line, body in items:
+        for line, body, attrs in items:
             w = f"{fname}:{line} [{header}]"
             d = parse_item(body)
             key = (header, d["misprint"])
@@ -384,6 +391,93 @@ def check_against_text(fname, groups, book, uncorrected, keys):
                     report("ERROR", w, f"page {', '.join(want)} in errata, text is on page {', '.join(map(str, got))}")
 
 
+def revert_plan(volume_dir, text_dir, order, groups, book):
+    """How to revert every corrected entry for the NoCorrection edition (docs/editions.md).
+
+    -> edits {path relative to OEBPS: [(raw_a, raw_b, new_raw)]} on the files as they are now,
+       problems [(level, where, message)], count of entries planned.
+    An entry is reverted from its own text when its corrected phrase is found exactly once (on its
+    page, else in its file), or by its override record (<li id> + errata_overrides.toml)."""
+    fname = "ErrataCorrected.xhtml"
+    problems, edits, planned = [], {}, 0
+    xtexts, page = {}, None
+    for name in order:
+        if name in FRONT_EXCLUDE - {"nav.xhtml"}:
+            continue
+        x = errata_lib.XText(open(os.path.join(text_dir, name), encoding="utf-8").read(), page)
+        xtexts[name], page = x, x.last_page
+    raws = {}
+    oebps = os.path.dirname(text_dir)
+    for d, _, fs in os.walk(oebps):
+        for f in sorted(fs):
+            if f.endswith((".xhtml", ".ncx", ".opf")) and f not in FRONT_EXCLUDE - {"nav.xhtml"}:
+                rel = os.path.relpath(os.path.join(d, f), oebps).replace(os.sep, "/")
+                raws[rel] = open(os.path.join(d, f), encoding="utf-8").read()
+    try:
+        overrides = errata_lib.load_overrides(volume_dir)
+    except Exception as e:          # noqa: BLE001 (a TOML syntax error is reported, not raised)
+        problems.append(("ERROR", errata_lib.OVERRIDES, f"can't read: {e}"))
+        overrides = {}
+
+    def add(file_edits):
+        for name, es in file_edits.items():
+            edits.setdefault(name if "/" in name else "Text/" + name, []).extend(es)
+
+    used = set()
+    for header, _, _, items, _ in groups:
+        num = letter_number(header)
+        own = book.letters.get(num) if num else FRONT_HEADERS.get(header)
+        for line, body, attrs in items:
+            w = f"{fname}:{line} [{header}]"
+            d = parse_item(body)
+            eid = attrs.get("id")
+            if eid in overrides:
+                used.add(eid)
+                es, probs = errata_lib.override_edits(eid, overrides[eid], xtexts, raws)
+                problems += [("ERROR", w, f"override {p}") for p in probs]
+                if not probs:
+                    add(es)
+                    planned += 1
+                continue
+            if eid:
+                problems.append(("ERROR", w, f"id={eid!r} has no record in {errata_lib.OVERRIDES}"))
+                continue
+            phrases = None if header == WHOLE_BOOK or not d["arrow"] else                 errata_lib.entry_phrases(d["left_html"], d["right_html"])
+            if phrases is None:
+                problems.append(("ERROR", w, "can't be reverted from the entry's text: give the <li> an id "
+                                 f"and a record in {errata_lib.OVERRIDES}"))
+                continue
+            corrected, printed = phrases
+            x = xtexts.get(own)
+            if x is None:
+                problems.append(("ERROR", w, f"no file for group {header!r}"))
+                continue
+            hits = x.find(errata_lib.norm(corrected), any_case_first=True)
+            want = set(page_list(d["pages"])) if d["pages"] else set()
+            on_page = [h for h in hits if x.pages_of(*h) & want]
+            cand = on_page or hits
+            if len(cand) != 1:
+                where = f"on page {', '.join(sorted(want))}" if on_page else f"in {own}"
+                problems.append(("ERROR", w, f"corrected phrase {corrected!r} found {len(cand)} times {where}: "
+                                 "widen the context so the entry can be reverted"))
+                continue
+            try:
+                add({own: errata_lib.revert_edits(x, *cand[0], corrected, printed)})
+                planned += 1
+            except ValueError as e:
+                problems.append(("ERROR", w, f"can't revert {corrected!r}: {e}"))
+    for eid in sorted(set(overrides) - used):
+        problems.append(("WARN", errata_lib.OVERRIDES, f"record {eid!r} matches no <li id> in {fname}"))
+    return edits, problems, planned
+
+
+def check_editions(volume_dir, text_dir, order, groups, book):
+    """Every corrected entry can be reverted for the NoCorrection edition."""
+    _, problems, _ = revert_plan(volume_dir, text_dir, order, groups, book)
+    for level, where, msg in problems:
+        report(level, where, msg)
+
+
 def check_notes(path, all_items):
     """Report working-note items whose misprint is in neither list (heuristic)."""
     skip = re.compile(r"shouldn't|should not|won't|not a misprint|exclude|no correction|not an error|"
@@ -426,7 +520,9 @@ def main():
         raw, notes, groups = parse_errata(path)
         check_format(fname, raw, notes, groups, uncorrected)
         check_against_text(fname, groups, book, uncorrected, keys)
-        all_items += [NOTE_MARK.sub("", b) for _, _, _, items, _ in groups for _, b in items]
+        if not uncorrected:
+            check_editions(args.volume_dir, text_dir, order, groups, book)
+        all_items += [NOTE_MARK.sub("", b) for _, _, _, items, _ in groups for _, b, _ in items]
 
     if args.notes and not os.path.exists(args.notes):
         print(f"(no draft notes at {args.notes}: skipped, the file is optional)")
