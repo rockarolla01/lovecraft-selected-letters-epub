@@ -24,7 +24,8 @@ Block mapping (rebuilt text -> XHTML):
     ~h hanging item    p.hangingDoubleIndent
     << signature line  div.signature: letterSignature1 (flush right), 2, 3 by the right gap, 3center
     %% plate           skipped (the illustration pages are added by hand)
-Inline: {{N}} -> <a id="pageN"></a>; {___} -> a run of underscores, as printed.
+Inline: {{N}} -> <a id="pageN"></a>; {___} -> a run of underscores, as printed;
+{?word?} -> <span class="ocrCheck">word</span> (engines disagree: check it on the scan, then remove the span).
 """
 import argparse
 import html
@@ -37,6 +38,14 @@ import uuid
 sys.stdout.reconfigure(encoding="utf-8")
 
 BLANK = "______"
+# words the OCR engines disagree on ({?word?} in the rebuilt text): marked for proof-reading, removed later
+OCR_CHECK_CSS = """
+/* proof-reading aid (generated volumes): a word the OCR engines read differently; remove when checked */
+span.ocrCheck {
+  background-color: #ddd;
+  text-decoration: underline;
+}
+"""
 XHTML_HEAD = """<?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE html>
 
@@ -65,6 +74,10 @@ def inline(s, markup=False):
         s = html.escape(s, quote=False)
     s = re.sub(r"\{\{([0-9ivxlc]+)\}\}", r'<a id="page\1"></a>', s)
     s = s.replace("{___}", BLANK)
+    # italic words ({i}word{/i}, from the slant measure): merge neighbours into one <i> run
+    s = re.sub(r"\{/i\}(\s*|-)\{i\}", r"\1", s)
+    s = s.replace("{i}", "<i>").replace("{/i}", "</i>")
+    s = s.replace("{?", '<span class="ocrCheck">').replace("?}", "</span>")
     return s
 
 
@@ -424,6 +437,9 @@ def main():
     other = []
     for f in sorted(os.listdir(os.path.join(tpl, "Styles"))):
         shutil.copy(os.path.join(tpl, "Styles", f), os.path.join(oe, "Styles"))
+        if f == "stylesheet.css":
+            with open(os.path.join(oe, "Styles", f), "a", encoding="utf-8", newline="\n") as fh:
+                fh.write(OCR_CHECK_CSS)
         other.append(f'    <item id="{f}" href="Styles/{f}" media-type="text/css"/>')
     for f in sorted(os.listdir(os.path.join(tpl, "Fonts"))):
         shutil.copy(os.path.join(tpl, "Fonts", f), os.path.join(oe, "Fonts"))

@@ -1,0 +1,538 @@
+/* fonts */
+@font-face {
+  font-family: 'Gravitas One';
+  src: url('../Fonts/GravitasOne.ttf');
+}
+
+@font-face {
+  font-family: "Vollkorn";
+  src: url('../Fonts/Vollkorn-Regular.otf');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Vollkorn";
+  src: url('../Fonts/Vollkorn-Bold.otf');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Vollkorn";
+  src: url('../Fonts/Vollkorn-Italic.otf');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Vollkorn";
+  src: url('../Fonts/Vollkorn-BoldItalic.otf');
+  font-weight: 700;
+  font-style: italic;
+}
+/* title page */
+div.titleBlock {
+  padding: 2em;
+  font-family: "Gravitas One";
+}
+.titleBlock p {
+  font-family: inherit
+}
+p.subTitle {
+  text-align: end;
+  margin-bottom: 2em;
+  font-size: 1.25em;
+  letter-spacing: 0.15ch;
+  word-spacing: 0.3em;
+}
+p.mainTitle {
+  text-align: end;
+  margin-bottom: 0.3em;
+  font-size: 1.65em;
+  letter-spacing: 0.15ch;
+  word-spacing: 0.3em;
+}
+p.halfTitle {
+  text-align: end;
+  margin-top: 5em;
+  font-size: 2em;
+  letter-spacing: 0.15ch;
+  word-spacing: 0.3em;
+}
+p.smallTitle {
+  text-align: center;
+  font-size: 0.82em; 
+}
+p.footerTitle {
+  font-size: 1em; 
+  margin-bottom: 0.5em;
+  word-spacing: 0.3em;
+}
+p.colophonLogo {
+  margin-top: 4em;
+  margin-bottom: 4em;
+  text-align: center;
+}
+.colophonNote {
+  margin-left: 3em;
+  margin-right: 4em;
+  margin-top: 10em;
+  text-align: justify;
+}
+/* contents page */
+ol.contentLettersList {
+  margin-top: 0em;
+  list-style-position: outside;
+}
+ol.contentLettersList > li {
+  padding-left: 0.5em;
+  width: 98%;
+}
+.contentLetterTitle {
+  text-indent: 0;
+  width: 80%;
+}
+.contentLetterDescr {
+  margin-left: 1em;
+}
+.contentLetterDescrLastLine {
+  display: inline-block;
+  width: 80%;
+}
+.contentLetterDescrPage {
+  display: inline-block;
+  width: 10%;
+  text-align: right;
+}
+/* illustrations page (same layout as the contents page) */
+.illustrationsEntry {
+  margin-bottom: 0.6em;
+}
+.illustrationsTitle {
+  display: inline-block;
+  width: 65%;
+  vertical-align: bottom;
+}
+.illustrationsPage {
+  display: inline-block;
+  width: 30%;
+  text-align: right;
+  vertical-align: bottom;
+}
+
+/* main text */
+h1.prefaceFont {
+  font-family: "Gravitas One";
+  text-indent: 0;
+  text-align: start;
+  font-size: 1.65em;
+  letter-spacing: 0.15ch;
+  word-spacing: 0.3em;
+  margin-bottom: 5em;
+}
+.initial {
+  font-family: "Gravitas One";
+  margin: 0;
+}
+.increasedFont {
+  font-size: 125%;
+}
+div.textBody {
+  text-indent: 1.2em;
+  font-feature-settings: "onum" 1;
+  line-height: 1.4;
+  text-align: justify;
+  widows: 2;
+  orphans: 2;
+}
+div.textBodyNoIndent {
+  text-indent: 0em;
+  font-feature-settings: "onum" 1;
+  line-height: 1.4;
+  text-align: justify;
+  widows: 2;
+  orphans: 2;
+}
+div.letterCitationNoRightMargin {
+  margin-left: 1.4em;
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+div.letterCitation {
+  margin-left: 1.2em;
+  margin-right: 1.2em;
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+p, li {
+  margin: 0;
+  font-family: Vollkorn, Georgia, serif;
+}
+.orderedList {
+  text-indent: 0;
+  list-style-position: outside;
+}
+.orderedList > li {
+  padding-left: 0.5em;
+}
+
+.noIndent {
+  text-indent: 0;
+}
+.singleIndent {
+  text-indent: 1.2em;
+}
+.doubleIndent {
+  text-indent: 2.4em;
+}
+.hangingDoubleIndent {
+  padding-left: 2.4em;
+  text-indent: -2.4em;
+}
+.hidden {
+  display: none;
+}
+/*various book sections*/
+/* full-screen image pages: <html class="fullPage">, <body class="fullPage">.
+   Covers: one <svg class="fullPage" width="100%" height="100%" viewBox=...>.
+   Illustrations: <figure class="fullPage"> per screen, holding an <svg height="90%"> (85% for a two-line
+   caption, 100% without caption) and a <figcaption>.
+   No vh: PocketBook ignores it, and a 100vh box overflows into a blank page. */
+html.fullPage, body.fullPage, figure.fullPage {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+svg.fullPage, figure.fullPage svg {
+  display: block; /* no line box (and descender gap) around the SVG */
+}
+.illustrationCaption {
+  margin: 0.6em 0 0 0;
+  text-indent: 0;
+  text-align: center;
+  font-variant: small-caps;
+  font-family: Vollkorn, Georgia, serif;
+}
+p.dustJacketAnnotation {
+  margin-bottom: 1em;
+  text-indent: 1.2em;
+}
+/*margins*/
+.topMargin {
+  margin-top: 0.6em;
+}
+.bottomMargin {
+  margin-bottom: 0.6em;
+}
+.bottomMarginBig {
+  margin-bottom: 1em;
+}
+.bottomMarginBigger {
+  margin-bottom: 5em;
+}
+
+.alignCenter {
+  display: block;
+  text-align: center;
+}
+.alignRight {
+  display: block;
+  text-align: end;
+}
+.svgCenter {
+  display: block;
+  margin: auto;
+}
+.inlineGlyphs {
+  height: 1em;
+  width: auto;
+  vertical-align: -0.15em;
+}
+.centerBlock {
+  text-align: center;
+  text-indent: 0;
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+.tabularNums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+.dinkus {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 1em;
+  margin-bottom: 0.6em;
+}
+/*letter headers*/
+div.letterHeadingsBlock {
+  margin-bottom: 0.8em;
+}
+.letterTitle {
+  text-indent: 0;
+  margin-top: 0;
+  margin-bottom: 0.3em;
+  font-size: 1em;
+  font-weight: normal;
+  line-height: inherit;
+  font-family: Vollkorn, Georgia, serif;
+}
+p.letterSalutation { /*a multi-line salutation is one p with <br/>*/
+  text-indent: 0;
+  margin-top: 0.3em;
+}
+p.letterHeading { /*multi-line heading is one p with <br/>*/
+  /* shrink-to-fit box against the right margin, lines left-aligned inside */
+  display: table;
+  margin-left: auto;
+  margin-right: 0;
+  text-align: left;
+  text-indent: 0;
+}
+/*signatures*/
+div.signature {
+  text-indent: 0;
+  margin-top: 0.8em;
+  text-align: start;
+  /* keep multi-line signatures on one page */
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+p.letterSignature3 {
+  text-indent: 0;
+  margin-right: 5em;
+  text-align: end;
+}
+p.letterSignature3rightIndented {
+  text-indent: 1.2em;
+}
+p.letterSignature3center {
+  text-indent: 0em;
+  text-align: center;
+}
+p.letterSignature3centerIndent {
+  text-indent: 1.2em;
+  text-align: center;
+}
+p.letterSignature2 {
+  text-indent:0;
+  margin-right: 2em;
+  text-align: end;
+}
+p.letterSignature1 {
+  text-indent:0;
+  text-align: end;
+}
+p.letterSignatureLeftmost {
+  text-indent:0;
+  text-align: start;
+}
+p.letterSignatureAlignedLeft {
+  text-indent:0;
+  text-align: start;
+  margin-left: 55%;
+}
+p.letterSignatureParagraph {
+  text-indent: 1.2em;
+  margin-left: 1.2em;
+}
+p.signatureDate {
+  text-indent:0;
+  text-align: start;
+  font-style: italic;
+}
+/* poems */
+div.poemDefault {
+  text-indent:0;
+  display: block;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  text-align: start;
+}
+div.poemLeft {
+  text-indent:0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  width: 75%;
+  text-align: start;
+}
+div.poemLeftWide {
+  text-indent:0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  width: 85%;
+  text-align: start;
+}
+.poemTitleLeftItalic {
+  text-indent:0;
+  margin-top: 1em;
+  margin-bottom: 0.6em;
+  text-align: center;
+  font-style: italic;
+}
+.poemTitleNormalLine1 {
+  text-indent:0;
+  margin-top: 1em;
+  text-align: center;
+}
+.poemTitleNormal { /*one-line title, no second line (letter 49)*/
+  text-indent:0;
+  margin-top: 1em;
+  margin-bottom: 0.6em;
+  text-align: center;
+}
+.poemTitleNormalLine2 {
+  text-indent:0;
+  margin-top: 0.2em;
+  margin-bottom: 0.6em;
+  text-align: center;
+}
+.poemAuthor {
+  text-indent:0;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  text-align: end;
+}
+.poemNewStanza {
+  margin-top: 0.6em;
+}
+div.poemNarrow { /*a narrower centred block inside a poemDefault, letter 49 only*/
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Hanging indent for verse lines too long for the screen: the wrapped part of a line
+   starts 3em deeper than the line itself, so it reads as a continuation, not a new line.
+   3em > 2.4em (doubleIndent), so a wrapped plain line never lines up with an indented one. */
+div.poemDefault p, div.poemLeft p, div.poemLeftWide p {
+  padding-left: 3em;
+  text-indent: -3em;
+}
+div.poemDefault p.singleIndent, div.poemLeft p.singleIndent, div.poemLeftWide p.singleIndent {
+  padding-left: 4.2em; /*line starts at 1.2em*/
+}
+div.poemDefault p.doubleIndent, div.poemLeft p.doubleIndent, div.poemLeftWide p.doubleIndent {
+  padding-left: 5.4em; /*line starts at 2.4em*/
+}
+/* Letter 49: the long 9th line of each stanza stands outside the poemNarrow block (starts further left).
+   On wide screens it keeps the common 3em hang above: left of the whole block, which starts at 15%. */
+/* titles and author: no hang */
+div.poemDefault p.poemTitleLeftItalic, div.poemLeft p.poemTitleLeftItalic, div.poemLeftWide p.poemTitleLeftItalic,
+div.poemDefault p.poemTitleNormal, div.poemLeft p.poemTitleNormal, div.poemLeftWide p.poemTitleNormal,
+div.poemDefault p.poemTitleNormalLine1, div.poemLeft p.poemTitleNormalLine1, div.poemLeftWide p.poemTitleNormalLine1,
+div.poemDefault p.poemTitleNormalLine2, div.poemLeft p.poemTitleNormalLine2, div.poemLeftWide p.poemTitleNormalLine2,
+div.poemDefault p.poemAuthor, div.poemLeft p.poemAuthor, div.poemLeftWide p.poemAuthor {
+  padding-left: 0;
+  text-indent: 0;
+}
+
+/* Narrow screens (or large font): drop the width limits, use almost the full line */
+@media (max-width: 35em) {
+  div.poemLeft, div.poemLeftWide, div.poemNarrow {
+    width: auto;
+    margin-left: 0.5em;
+    margin-right: 0;
+  }
+  /* letter 49: keep the long 9th line (at 0) well left of lines 1,3,5,7 (at 2em);
+     its wrapped part (1em) halfway between line 9 itself and lines 1,3,5,7 */
+  div.poemNarrow {
+    margin-left: 2em;
+  }
+  div.poemDefault p.hangingDoubleIndent {
+    padding-left: 1em;
+    text-indent: -1em;
+  }
+}
+
+/* for letter 161 only - support of a big 3-line curly brace */
+.poemTabularBlock {
+  display: table;
+  border-collapse: collapse;
+  /* keep a bracketed triplet on one page */
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.poemTabularBlockRow {
+  display: table-row;
+}
+.poemTabularBlockCell {
+  display: table-cell;
+  vertical-align: middle;
+}
+.poemTabularBlockCell:first-child {
+  padding-right: 0.5em; /* gap between the longest line and the bracket */
+}
+.tripletBracket { /* brace joining a triplet: border on an empty cell, always exactly as tall as the lines */
+  width: 0.4em;
+  border: 1px solid;
+  border-left: none;
+  border-radius: 0 0.6em 0.6em 0;
+}
+
+/* for letter 178 only */
+.bookList {
+  text-indent: 0;
+  margin-left: 1.5em;
+  margin-top: 0.8em;
+  padding-left: 0em;
+  list-style: none;
+}
+.bookListHeader {
+  margin-left: 2em;
+}
+.bookMarker {
+  display: inline-block;
+  width: 1.3em;
+  margin-left: -1.5em;
+  margin-right: 0.2em;
+  text-align: end;
+}
+/*errata list*/
+.errataListContainer {
+  font-family: Vollkorn, Georgia, serif;
+}
+div.errataGroup {
+  margin-bottom: 0.4em;
+}
+.errataHeader {
+  font-weight: bold;
+}
+ul.errataItem {
+  margin: 0;
+}
+span.errataPage {
+  font-style: italic;
+}
+.errataNote {
+  margin: 0.15em 0 0.35em 1.5em;
+  text-indent: 0;
+  font-size: 0.9em;
+}
+div.errataNote p {
+  margin: 0;
+}
+div.errataNote ul {
+  margin: 0.15em 0 0 0;
+}
+/* "About this e-book" page */
+.ebookInfo {
+  font-family: Vollkorn, Georgia, serif;
+}
+.ebookInfo p.ebookInfoField {
+  text-indent: 0;
+  margin: 0;
+}
+.errataListContainer h2 {
+  margin-top: 1.5em;
+  font-size: 1.3em;
+}
+/* proof-reading aid (generated volumes): a word the OCR engines read differently; remove when checked */
+span.ocrCheck {
+  background-color: #ddd;
+  text-decoration: underline;
+}
