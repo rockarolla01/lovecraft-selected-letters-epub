@@ -58,7 +58,8 @@ PDFs, page images and OCR caches are kept out of git.
 ## Tools
 
 Python 3.13 with PyMuPDF, Java and epubcheck 5.3.0. Optional: Docker for SearXNG and Ollama.
-All tools are free or self-hosted.
+All tools are free or self-hosted. The full list of tools, fonts and open-source projects used,
+with links and licenses, is in [docs/credits.md](docs/credits.md).
 
 ## Notes
 
