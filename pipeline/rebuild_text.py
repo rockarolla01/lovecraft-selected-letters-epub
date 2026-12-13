@@ -50,10 +50,11 @@ ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
 # ---------------------------------------------------------------- hOCR parsing
 
 class Word:
-    __slots__ = ("text", "x0", "y0", "x1", "y1", "conf")
+    __slots__ = ("text", "x0", "y0", "x1", "y1", "conf", "doubt", "voted", "slant")
 
     def __init__(self, text, x0, y0, x1, y1, conf):
         self.text, self.x0, self.y0, self.x1, self.y1, self.conf = text, x0, y0, x1, y1, conf
+        self.doubt, self.voted, self.slant = None, False, None
 
 
 class Line:
@@ -280,6 +281,23 @@ class PageImage:
             return []
         return dots
 
+    def slant(self, w):
+        """Italic score of a word: how much better its ink lines up after a +14° shear than after a -14°
+        one, relative to no shear (italics lean one way; the diagonals of v, w, A lean both ways)."""
+        np = self.np
+        box = self.a[max(0, w.y0):w.y1, max(0, w.x0):w.x1] < 128
+        h = box.shape[0]
+        if h < 10 or box.shape[1] < 10 or box.sum() < 30:
+            return None
+        ys, xs = np.nonzero(box)
+        yc = ys - h * 0.6
+        sc = []
+        for tg in (-0.2493, 0.0, 0.2493):         # tan 14°
+            sx = np.round(xs + yc * tg).astype(int)
+            col = np.bincount(sx - sx.min()).astype(float)
+            sc.append((col ** 2).sum())
+        return 100 * (sc[2] - sc[0]) / sc[1]
+
     def rules(self, x0, x1, y0, y1, em):
         """Blank rules (long thin horizontal strokes) between x0 and x1 in the line box: list of (start, end)."""
         np = self.np
@@ -358,11 +376,16 @@ def load_dictionary():
     return words
 
 
+MARK_RE = re.compile(r"\{/?i\}|\{\?|\?\}")
+
+
 def dehyphen(a, b, vocab, dic, log, where):
-    """a ends with '-', b is the next line's first word. Return the joined token."""
-    head = re.sub(rf"^.*?([{WORD_CH}]+(?:-[{WORD_CH}]+)*)-$", r"\1", a)
-    tailm = re.match(rf"^([{WORD_CH}]+)", b)
-    if not tailm or not re.search(rf"[{WORD_CH}]$", a[:-1]):
+    """a ends with '-', b is the next line's first word. Return the joined token.
+    The decision ignores the inline markers ({i}, {?...?}); the raw strings are joined."""
+    ca, cb = MARK_RE.sub("", a), MARK_RE.sub("", b)
+    head = re.sub(rf"^.*?([{WORD_CH}]+(?:-[{WORD_CH}]+)*)-$", r"\1", ca)
+    tailm = re.match(rf"^([{WORD_CH}]+)", cb)
+    if not tailm or not re.search(rf"[{WORD_CH}]$", ca[:-1]):
         return a + b  # e.g. a dash
     tail = tailm.group(1)
     last = head.split("-")[-1]
@@ -418,7 +441,7 @@ def dots_for(width, em):
     return " ".join(["."] * n)
 
 
-def line_text(line, em, img, left, right):
+def line_text(line, em, img, left, right, mark_doubts=True):
     """Words of a line with dot runs and blank rules restored; returns text."""
     ws = line.words
     # a speck read as a symbol far to the left of the line's text ('§ 10 Barnes St.'): drop it
@@ -511,6 +534,25 @@ def line_text(line, em, img, left, right):
         if pending_dots:
             end_dots()
         t = fix_digits(clean_word(w.text))
+        if isinstance(w.slant, tuple) and w.slant[0] == "parts":
+            # em-dash-joined word: wrap the italic parts (the OCR text may differ from the measured parts)
+            subs = w.slant[1]
+            pieces = re.split(r"(—+)", t)
+            if len([x for x in pieces if x and not x.startswith("—")]) == len(subs):
+                it = iter(subs)
+                t = "".join(x if (not x or x.startswith("—")) else
+                            (italic_wrap(x) if (lambda s: isinstance(s.slant, tuple) and s.slant[1])(next(it)) else x)
+                            for x in pieces)
+            if w.doubt and mark_doubts:
+                t = "{?" + t + "?}"
+        else:
+            is_title = k == 0 and TITLE_RE.match(line.text)
+            if w.doubt and mark_doubts and not is_title:
+                # engines disagree: highlighted in the proof-reading EPUB (a line-end hyphen stays outside;
+                # the marker goes inside the italics so that italic neighbours still merge into one run)
+                t = "{?" + t[:-1] + "?}-" if t.endswith("-") and len(t) > 1 else "{?" + t + "?}"
+            if isinstance(w.slant, tuple) and w.slant[1] and not is_title:
+                t = italic_wrap(t)
         # a word like 'before.' followed by junk dots stays as read
         out.append(t)
     if pending_dots:
@@ -520,6 +562,203 @@ def line_text(line, em, img, left, right):
     s = " ".join(out)
     s = re.sub(r"(?<=[A-Za-z!?;:,])(\s?\.){3,}", lambda m: " " + " ".join("." * len(re.findall(r"\.", m.group(0)))), s)
     return s
+
+
+
+# ---------------------------------------------------------------- engine voting
+
+def load_alt_words(engine_dir, name):
+    """Words of another engine's reading of the same page image: list of Word (image coordinates)."""
+    hocr = os.path.join(engine_dir, name + ".hocr")
+    js = os.path.join(engine_dir, name + ".json")
+    if os.path.exists(hocr):
+        return [w for l in read_hocr(hocr) for w in l.words]
+    if os.path.exists(js):
+        import json
+        d = json.load(open(js, encoding="utf-8"))["pages"][0]
+        h, w = d["dimensions"]
+        out = []
+        for b in d["blocks"]:
+            for l in b["lines"]:
+                for x in l["words"]:
+                    (x0, y0), (x1, y1) = x["geometry"]
+                    out.append(Word(x["value"], int(x0 * w), int(y0 * h), int(x1 * w), int(y1 * h),
+                                    int(round(x["confidence"] * 100))))
+        return out
+    return None
+
+
+def vnorm(t):
+    for a, b in (("‘‘", '"'), ("’’", '"'), ("''", '"'), ("„", '"'), ("“", '"'), ("”", '"'), ("‘", "'"), ("’", "'")):
+        t = t.replace(a, b)
+    return t
+
+
+def match_word(w, buckets):
+    """The other engine's word at the same place, or None (no word, or a different word split)."""
+    cy = (w.y0 + w.y1) // 2
+    cands = []
+    for k in (cy // 60 - 1, cy // 60, cy // 60 + 1):
+        for a in buckets.get(k, ()):
+            ox = min(w.x1, a.x1) - max(w.x0, a.x0)
+            oy = min(w.y1, a.y1) - max(w.y0, a.y0)
+            if ox > 0 and oy > 0.3 * min(w.y1 - w.y0, a.y1 - a.y0):
+                cands.append((a, ox))
+    if not cands:
+        return None
+    # one word covering the same span: both overlaps cover most of each width
+    good = [a for a, ox in cands if ox > 0.6 * (w.x1 - w.x0) and ox > 0.6 * (a.x1 - a.x0)]
+    if len(good) == 1 and len(cands) == 1:
+        return good[0]
+    return None
+
+
+def letters(t):
+    return re.sub(r"[^A-Za-zÀ-ÿ]", "", t).lower()
+
+
+def doctr_quirk(t):
+    """Fold docTR's systematic confusions on these scans: em dash read as hyphen, old-style 1/0 read as
+    I/O, italic h read as b, small caps read as capitals, straight quotes, dropped dashes and apostrophes."""
+    t = vnorm(t).replace("—", "-").replace("-", "").replace("'", "").replace('"', "")
+    t = re.sub(r"(?<=[0-9IO])[IO]|[IO](?=[0-9IO])|^[IO](?=st|nd|rd|th)", lambda m: "1" if m.group(0) == "I" else "0", t)
+    return t.lower().replace("b", "h")
+
+
+def vote_pages(pages, alt_dirs, vocab, dic, report):
+    """Replace a main-engine word when both other engines agree on another reading; list disagreements."""
+    fixed, doubtful = [], []
+    n_words = 0
+    for p in pages:
+        if p["plate"]:
+            continue
+        alts = []
+        for d in alt_dirs:
+            ws = load_alt_words(d, p["name"])
+            if ws is None:
+                continue
+            b = collections.defaultdict(list)
+            for a in ws:
+                b[((a.y0 + a.y1) // 2) // 60].append(a)
+            alts.append(b)
+        if len(alts) < 2:
+            continue
+        for li, line in enumerate(p["lines"]):
+            for w in line.words:
+                if (w.y1 - w.y0) < 25:     # dots
+                    continue
+                n_words += 1
+                others = [match_word(w, b) for b in alts]
+                if any(o is None for o in others):
+                    continue
+                o1, o2 = (vnorm(o.text) for o in others)
+                n0 = vnorm(w.text)
+                where = f"{p['name']} l.{li + 1}"
+                if o1 == o2 and o1 != n0:
+                    l0, l1 = letters(w.text), letters(o1)
+                    known1 = not l1 or l1 in dic or l1 in vocab
+                    known0 = not l0 or l0 in dic or vocab.get(l0, 0) > 2
+                    if known1 or not known0:
+                        fixed.append((where, w.text, others[0].text))
+                        w.text = others[0].text
+                        w.voted = True
+                        continue
+                if o1 == n0 + "—" and n0.endswith(":"):
+                    # the main model drops the dash of ':—' (salutations); the other Tesseract model keeps it
+                    fixed.append((where, w.text, others[0].text))
+                    w.text = others[0].text
+                    w.voted = True
+                    continue
+                if o1 != n0 or o2 != n0:
+                    if letters(o1) == letters(n0) == letters(o2) and n0.lower() == o1.lower() == o2.lower():
+                        continue
+                    if o1 == n0 and doctr_quirk(n0) == doctr_quirk(o2):
+                        continue     # both Tesseract models agree; docTR differs only by its usual confusions
+                    if o2 == n0 and "—" not in o1.replace(n0, "", 1):
+                        continue     # the main engine and docTR (independent) agree; docTR only drops dashes
+                    w.doubt = (others[0].text, others[1].text)
+                    doubtful.append((where, w.text, others[0].text, others[1].text))
+    report.append("## Engine voting")
+    report.append("")
+    report.append(f"{n_words} words; {len(fixed)} replaced (the two other engines agree), "
+                  f"{len(doubtful)} doubtful (engines disagree).")
+    report.append("")
+    report.append("| Where | Main | Now (both others) |")
+    report.append("|---|---|---|")
+    for wh, a, b in fixed:
+        report.append(f"| {wh} | {a} | {b} |")
+    report.append("")
+    report.append("### Doubtful words")
+    report.append("")
+    report.append("| Where | Main | Engine 2 | Engine 3 |")
+    report.append("|---|---|---|---|")
+    for wh, a, b, c in doubtful:
+        report.append(f"| {wh} | {a} | {b} | {c} |")
+    report.append("")
+    return fixed, doubtful
+
+# ---------------------------------------------------------------- italics
+
+ITALIC_SURE = 24      # slant score of a clearly italic word (roman words: about -16..+10)
+ITALIC_WEAK = 12      # a short word next to an italic one
+
+
+def mark_italics(lines, img):
+    """Set w.slant and decide italics for the words of a page, in reading order. A word is italic if it
+    scores ITALIC_SURE and is a 'reliable' word (4+ letters, no f: the roman f's hook and digits lean too);
+    short words, f-words and numbers are italic only when next to a reliable italic word and above ITALIC_WEAK."""
+    # words joined by em dashes ('complete—Zanoni') are measured part by part: each part gets a box
+    # proportional to its number of characters
+    seq = []
+    for l in lines:
+        for w in l.words:
+            if (w.y1 - w.y0) < 25:
+                continue
+            parts = re.split(r"(—+)", w.text)
+            if len(parts) == 1:
+                seq.append(w)
+                continue
+            n = len(w.text)
+            x = w.x0
+            subs = []
+            for part in parts:
+                wd = (w.x1 - w.x0) * len(part) / n
+                if part and not part.startswith("—"):
+                    subs.append(Word(part, int(x), w.y0, int(x + wd), w.y1, w.conf))
+                x += wd
+            w.slant = ("parts", subs)
+            seq.extend(subs)
+    for w in seq:
+        w.slant = img.slant(w)
+    def reliable(w):
+        core = re.sub(r"[^A-Za-z]", "", w.text)
+        return len(core) >= 4 and "f" not in core
+    ital = [False] * len(seq)
+    for i, w in enumerate(seq):
+        if w.slant is not None and w.slant >= ITALIC_SURE and reliable(w):
+            ital[i] = True
+    changed = True
+    while changed:
+        changed = False
+        for i, w in enumerate(seq):
+            if ital[i] or w.slant is None or w.slant < ITALIC_WEAK:
+                continue
+            if (i > 0 and ital[i - 1]) or (i + 1 < len(seq) and ital[i + 1]):
+                ital[i] = changed = True
+    for w, it in zip(seq, ital):
+        w.slant = (w.slant, it)     # (score, italic?)
+    return sum(ital)
+
+
+def italic_wrap(t):
+    """'{i}' + word + '{/i}', with leading/trailing punctuation outside the italics."""
+    m = re.match(r"^([“‘\"'(\[]*)(.*?)([.,;:!?)\]”’\"']*)$", t)
+    pre, core, post = m.group(1), m.group(2), m.group(3)
+    if core.endswith("-"):
+        core, post = core[:-1], "-" + post
+    if not core:
+        return t
+    return f"{pre}{{i}}{core}{{/i}}{post}"
 
 
 # ---------------------------------------------------------------- line classes
@@ -560,6 +799,7 @@ def main():
     ap.add_argument("--vocab-src", help="unpacked EPUB of another volume (word list for de-hyphenation)")
     ap.add_argument("--no-images", action="store_true", help="skip the blank-rule search in the images")
     ap.add_argument("--pages", help="only these image names (comma list), for testing")
+    ap.add_argument("--vote", help="other engines' output folders (comma list, hOCR or docTR JSON) for word voting")
     args = ap.parse_args()
 
     files = sorted(glob.glob(os.path.join(args.hocr_dir, "*.hocr")))
@@ -610,7 +850,11 @@ def main():
     vocab = build_vocab(pages, args.vocab_src)
     dic = load_dictionary()
     hyph_log = []
+    doubtful = []
+    if args.vote:
+        _, doubtful = vote_pages(pages, args.vote.split(","), vocab, dic, report)
 
+    n_italic = 0
     blocks = []          # list of (kind, payload) in reading order
     expected = args.first_letter
     title_issues = []
@@ -665,6 +909,7 @@ def main():
         img = None
         if p["img"] and not args.no_images:
             img = PageImage(p["img"])
+            n_italic += mark_italics(lines, img)
         page_no = p.get("number")
         pending_page = page_no
         body_size = statistics.median([l.size for l in lines])
@@ -857,6 +1102,7 @@ def main():
     if args.report:
         with open(args.report, "w", encoding="utf-8", newline="\n") as fh:
             fh.write("\n".join(report) + "\n")
+    print(f"{n_italic} italic words")
     print(f"{len(pages)} pages, {expected - args.first_letter} letters, {len(hyph_log)} hyphen notes, "
           f"{len(flags)} flags, {nr} blank rules -> {args.out}")
 
