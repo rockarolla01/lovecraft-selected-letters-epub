@@ -56,7 +56,7 @@ Fonts considered and rejected are listed in `docs/fonts.md`.
 
 | Project | Used for | License |
 |---|---|---|
-| [Sigil](https://github.com/Sigil-Ebook/Sigil) + PageEdit | hand-making and editing the Vol. 1 EPUB | GPL-3.0 |
+| [Sigil](https://github.com/Sigil-Ebook/Sigil) + [PageEdit](https://github.com/Sigil-Ebook/PageEdit) | hand-making and editing the Vol. 1 EPUB | GPL-3.0 |
 | [EPUBCheck 5.3.0](https://github.com/w3c/epubcheck) | validating every build | BSD-3-Clause |
 | [Java 21](https://openjdk.org) | runs EPUBCheck | GPL-2.0 with Classpath Exception (OpenJDK) |
 | [Calibre](https://github.com/kovidgoyal/calibre) | e-book viewer; source of the Hunspell dictionaries | GPL-3.0 |
