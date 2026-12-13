@@ -56,9 +56,29 @@ twice.
 - File names: `lovecraft_selected_letters_<volume>_v<version>.epub` and
   `lovecraft_selected_letters_<volume>_v<version>_NoCorrection.epub`, e.g.
   `lovecraft_selected_letters_1_v1.0.0.epub`, `lovecraft_selected_letters_2_v1.0.12_NoCorrection.epub`.
-- `lovecraft-selected-letters-<N>/release.toml`: version, release date, changelog. The release date
-  sets `dc:date`, `dcterms:modified` and the zip timestamps, so two builds of a release are
-  byte-identical.
+- `lovecraft-selected-letters-<N>/release.toml`: version, release date, changelog (newest first; a
+  record for the repository, not shown in the book), and the BookId of each edition other than the default.
+- A **release build** (`build_epub.py --release release.toml`, or `scripts\build.ps1 N -Edition
+  Default|NoCorrection|All`) stamps the copy it zips, never `src/`:
+  - `content.opf`: `dc:date` = the release date, `dcterms:modified` = that date at `00:00:00Z`,
+    `<meta property="schema:version">`;
+  - `Text/EbookInfo.xhtml` ("About this e-book", after the errata pages): version and date;
+    `make_edition.py` fills in the edition's name and note;
+  - every zip entry gets the release date as its timestamp, so two builds of a release are
+    byte-identical.
+
+  The output goes to the volume folder `lovecraft-selected-letters-<N>/`, next to the development
+  build (`*.epub` is not in git), named from the OPF's `group-position` and `schema:bookEdition`.
+  `build/` holds only the intermediate NoCorrection source (`build/NoCorrection/`). Never unpack a release build into `src/`
+  (`extract_epub.py`): its stamps would end up in git.
+- A **development build** (`build_epub.py` without `--release`, `build.ps1 N`) is the unversioned
+  `lovecraft_selected_letters_<N>.epub` for Sigil; its "About this e-book" page says "development build".
+
+### Making a release
+
+1. Bump `version` and `date` in `release.toml` and add a `[[changelog]]` entry at the top.
+2. `.\scripts\build.ps1 N -Edition All` (or the `/epub-check-build` skill with "release").
+3. The checks below; then publish the two versioned files from the volume folder.
 
 ## Metadata of the NoCorrection edition
 
@@ -68,8 +88,10 @@ twice.
   EPUB 3; few reading apps display it).
 - **`dc:description`:** one sentence saying that this edition keeps the printed text and lists the
   misprints on the errata pages (Calibre and some reading apps show it in the book's details).
-- **`BookId`:** its own identifier, stable across versions: `uuid5(<the volume's UUID>, "NoCorrection")`;
-  the default edition keeps the volume's UUID. With a shared identifier some reading apps (Apple Books,
+- **`BookId`:** its own identifier, stable across versions, stored in `release.toml`
+  (`[editions.NoCorrection] book_id`; Vol. 1's was made as `uuid5(<the volume's UUID>, "NoCorrection")`).
+  `make_edition.py` stops if it is missing. The default edition keeps the BookId of `src/content.opf`
+  (also `dtb:uid` in `toc.ncx`). With a shared identifier some reading apps (Apple Books,
   reportedly) treat the editions as one book and replace one with the other; KOReader and PocketBook key
   reading positions on the file, and Calibre detects duplicates by title and author, so a separate
   identifier costs nothing there.

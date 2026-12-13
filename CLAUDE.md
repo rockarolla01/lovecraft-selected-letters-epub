@@ -18,6 +18,9 @@ Read before starting work:
 lovecraft-selected-letters-1/        Vol. 1 (letters 1–178)
   src/                               unpacked EPUB source (mimetype, META-INF/, OEBPS/), tracked in git
   epub_files.txt                     zip order for the build
+  release.toml                       version, date, changelog, NoCorrection BookId (docs/editions.md)
+  errata_overrides.toml              errata entries the NoCorrection edition can't revert from their own text
+  build/                             NoCorrection edition source (make_edition.py), NOT in git (ignored)
   misprints.md                       OPTIONAL draft of future errata (may be absent; the Errata*.xhtml pages are the record)
   pdf_source/, *.epub                NOT in git (ignored)
 lovecraft-selected-letters-2/        Vol. 2 (letters start at 179)
@@ -45,6 +48,8 @@ The README's "volumes/volN" layout is *planned*, not done. Don't restructure wit
 cd lovecraft-selected-letters-1 && ../.venv/Scripts/python -I ../pipeline/build_epub.py \
     src lovecraft_selected_letters_1.epub --order epub_files.txt
 java -jar ../tools/epubcheck-5.3.0/epubcheck.jar lovecraft_selected_letters_1.epub
+../.venv/Scripts/python -I ../pipeline/make_edition.py .   # NoCorrection edition (errata reverted) -> build/NoCorrection/; docs/editions.md
+../.venv/Scripts/python -I ../pipeline/build_epub.py src . --order epub_files.txt --release release.toml   # release build: version/date stamped, lovecraft_selected_letters_1_v<ver>.epub
 ../.venv/Scripts/python -I ../pipeline/extract_pdf_images.py "pdf_source/<file>.pdf" work/scan01/raw [--pages 1-10] [--force]   # page photos out losslessly, for ScanTailor
 ../.venv/Scripts/python -I ../pipeline/render_pdf_pages.py "pdf_source/<file>.pdf" work/scan01/raw [--dpi 400] [--pages 1-10] [--force]   # render whole pages to grayscale PNG (Vol. 2: vector glyphs, no photos)
 ../.venv/Scripts/python -I ../pipeline/images_to_pdf.py work/scan01/full_processing/src/out "pdf_source/<name> dewarped.pdf" [--scale 1]   # ScanTailor TIFFs -> one grayscale PDF (default 300 dpi)

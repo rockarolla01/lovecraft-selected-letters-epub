@@ -7,7 +7,8 @@ Generated volumes must match this structure.
 - `OEBPS/Text/`: `cover.xhtml`, `FrontFlap`, `TitlePage`, `Colophon`, `Frontispiece`, `Contents`, `Preface`,
   `HalfTitle`, `Pic*.xhtml` (illustration pages), **`Section0001…0178.xhtml` = one per letter**
   (`SectionNNNN` = letter number; in Vol. 2 the numbering continues from 179),
-  `ErrataCorrected`, `ErrataUncorrected`, back matter (`BackFlap`, `BackCoverAnnotation`, `BackCover`), `nav.xhtml`.
+  `ErrataCorrected`, `ErrataUncorrected`, `EbookInfo` ("About this e-book": version, date and edition,
+  filled in by release builds; `docs/editions.md`), back matter (`BackFlap`, `BackCoverAnnotation`, `BackCover`), `nav.xhtml`.
 - `OEBPS/ncx/toc.ncx`: generated from `nav.xhtml` by `pipeline/gen_ncx.py`.
 - `OEBPS/Styles/stylesheet.css` (main), `sgc-nav.css` (hides the landmarks and page-list navs).
 - `OEBPS/Fonts/`: `GravitasOne.ttf` (title page, front-matter headings, initials; embedded unmodified because

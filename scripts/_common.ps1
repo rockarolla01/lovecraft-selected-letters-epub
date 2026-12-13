@@ -68,6 +68,8 @@ function Get-Volume([string]$Volume, [string]$Verb = 'process') {
         Src   = Join-Path $dir 'src'
         Order = Join-Path $dir 'epub_files.txt'
         Epub  = Join-Path $dir "lovecraft_selected_letters_$n.epub"
+        Release = Join-Path $dir 'release.toml'
+        Build   = Join-Path $dir 'build'
     }
 }
 

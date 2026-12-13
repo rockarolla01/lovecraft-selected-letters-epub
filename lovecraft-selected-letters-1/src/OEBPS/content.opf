@@ -254,6 +254,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <item id="ncx" href="ncx/toc.ncx" media-type="application/x-dtbncx+xml"/>
     <item id="ErrataCorrected.xhtml" href="Text/ErrataCorrected.xhtml" media-type="application/xhtml+xml"/>
     <item id="ErrataUncorrected.xhtml" href="Text/ErrataUncorrected.xhtml" media-type="application/xhtml+xml"/>
+    <item id="EbookInfo.xhtml" href="Text/EbookInfo.xhtml" media-type="application/xhtml+xml"/>
   </manifest>
   <spine toc="ncx">
     <itemref idref="cover.xhtml"/>
@@ -449,6 +450,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <itemref idref="Section0178.xhtml"/>
     <itemref idref="ErrataCorrected.xhtml"/>
     <itemref idref="ErrataUncorrected.xhtml"/>
+    <itemref idref="EbookInfo.xhtml"/>
     <itemref idref="Colophon.xhtml"/>
     <itemref idref="BackFlap.xhtml"/>
     <itemref idref="BackCoverAnnotation.xhtml"/>

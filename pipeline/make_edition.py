@@ -4,7 +4,8 @@
 Usage:
     python pipeline/make_edition.py <volume-dir> [--out DIR]
 
-<volume-dir> holds src/, epub_files.txt and errata_overrides.toml (e.g. lovecraft-selected-letters-1).
+<volume-dir> holds src/, epub_files.txt, errata_overrides.toml and release.toml (e.g.
+lovecraft-selected-letters-1).
 The edition is written to <volume-dir>/build/NoCorrection/ (src/ + epub_files.txt), ready for
 build_epub.py; that folder is deleted and rebuilt on every run. src/ itself is never changed.
 
@@ -13,7 +14,8 @@ build_epub.py; that folder is deleted and rebuilt on every run. src/ itself is n
   2. the corrected entries move, unchanged, to a section "Misprints not corrected in this
      edition" at the top of ErrataUncorrected.xhtml; ErrataCorrected.xhtml keeps only a remark;
   3. content.opf: schema:bookEdition, an edition sentence before dc:description, and the
-     edition's own BookId (uuid5 of the volume's UUID and "NoCorrection"), also in toc.ncx.
+     edition's own BookId ([editions.NoCorrection] book_id in release.toml), also in toc.ncx;
+  4. Text/EbookInfo.xhtml (if present): the edition's name and note.
 
 Then the result is checked: every reverted entry's printed phrase is in its file, and no
 corrected form of a book-wide override is left outside the errata pages.
@@ -25,7 +27,7 @@ import os
 import re
 import shutil
 import sys
-import uuid
+import tomllib
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check_errata as ce  # noqa: E402
@@ -43,6 +45,11 @@ INTRO = ("The text of this edition keeps these misprints as printed. "
 SUSPECTED_TITLE = "Suspected errata"
 DESCRIPTION = (f"{EDITION} edition: the text keeps the wording of the printed book, misprints included; "
                "they are listed with their corrections on the errata pages.")
+INFO_PAGE = "EbookInfo.xhtml"
+EDITION_NOTE = (f"In this edition the text keeps the wording of the printed book, misprints included. "
+                f'The misprints corrected in the default edition are listed, with their corrections, under '
+                f'<a href="{UNCORRECTED}#{SECTION_ID}">{SECTION_TITLE}</a>; other suspected errors under '
+                f'<a href="{UNCORRECTED}">Suspected errata (uncorrected)</a>.')
 
 
 def read(path):
@@ -80,14 +87,26 @@ def errata_pages(corr_raw, unc_raw):
     return corrected, uncorrected
 
 
-def edition_metadata(opf):
+def edition_book_id(volume_dir):
+    """The edition's BookId from release.toml ([editions.NoCorrection] book_id)."""
+    path = os.path.join(volume_dir, "release.toml")
+    with open(path, "rb") as f:
+        rel = tomllib.load(f)
+    book_id = rel.get("editions", {}).get(EDITION, {}).get("book_id")
+    if not book_id or not re.fullmatch(r"urn:uuid:[0-9a-f-]{36}", book_id):
+        raise ValueError(f'{path}: no [editions.{EDITION}] book_id = "urn:uuid:…"')
+    return book_id
+
+
+def edition_metadata(opf, new_id):
     """schema:bookEdition, the edition sentence before dc:description, the edition's BookId.
-    -> (opf, old uuid, new uuid)"""
-    m = re.search(r'(<dc:identifier id="BookId">urn:uuid:)([0-9a-f-]+)(</dc:identifier>)', opf)
+    -> (opf, old id, new id)"""
+    m = re.search(r'(<dc:identifier id="BookId">)(urn:uuid:[0-9a-f-]+)(</dc:identifier>)', opf)
     if not m:
         raise ValueError("content.opf: no <dc:identifier id=\"BookId\">urn:uuid:…")
     old_id = m.group(2)
-    new_id = str(uuid.uuid5(uuid.UUID(old_id), EDITION))
+    if old_id == new_id:
+        raise ValueError(f"release.toml: the {EDITION} book_id is the default edition's BookId")
     opf = opf[:m.start(2)] + new_id + opf[m.end(2):]
     if "<dc:description>" in opf:
         opf = opf.replace("<dc:description>", f"<dc:description>{DESCRIPTION}\n\n", 1)
@@ -96,6 +115,16 @@ def edition_metadata(opf):
     opf = re.sub(r"(<dc:title>.*?</dc:title>)(\s*)",
                  rf'\1\2<meta property="schema:bookEdition">{EDITION}</meta>\2', opf, count=1)
     return opf, old_id, new_id
+
+
+def edition_info(page):
+    """The edition's name and note on the "About this e-book" page."""
+    for elem_id, inner in (("ebook-edition", EDITION), ("ebook-edition-note", EDITION_NOTE)):
+        pat = re.compile(rf'(<(\w+)\b[^>]*\bid="{elem_id}"[^>]*>)(.*?)(</\2>)', re.S)
+        if len(pat.findall(page)) != 1:
+            raise ValueError(f'{INFO_PAGE}: needs exactly one element with id="{elem_id}"')
+        page = pat.sub(lambda m: m.group(1) + inner + m.group(4), page, count=1)
+    return page
 
 
 def verify(volume_dir, out_text_dir, order, groups, book):
@@ -145,6 +174,11 @@ def main():
     order = [os.path.basename(l.strip()) for l in open(order_file, encoding="utf-8")
              if l.strip().endswith(".xhtml") and "/Text/" in l.replace("\\", "/")]
 
+    try:
+        new_id = edition_book_id(vol)
+    except (OSError, ValueError) as e:
+        print(f"ERROR {e}")
+        sys.exit(1)
     book = ce.Book(text_dir, order)
     _, _, groups = ce.parse_errata(os.path.join(text_dir, CORRECTED))
     edits, problems, planned = ce.revert_plan(vol, text_dir, order, groups, book)
@@ -166,7 +200,9 @@ def main():
     new_files["Text/" + CORRECTED], new_files["Text/" + UNCORRECTED] = corr, unc
     opf_rel = "content.opf"
     new_files[opf_rel], old_id, new_id = edition_metadata(new_files.get(opf_rel)
-                                                          or read(os.path.join(oebps, opf_rel)))
+                                                          or read(os.path.join(oebps, opf_rel)), new_id)
+    if os.path.exists(os.path.join(text_dir, INFO_PAGE)):
+        new_files["Text/" + INFO_PAGE] = edition_info(read(os.path.join(text_dir, INFO_PAGE)))
     for d, _, fs in os.walk(oebps):         # the NCX's dtb:uid must match the BookId
         for f in fs:
             if f.endswith(".ncx"):
