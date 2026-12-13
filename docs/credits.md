@@ -9,9 +9,6 @@ as they were checked; see each project for the authoritative terms. Setup instru
 | Project | Used for | License |
 |---|---|---|
 | [ScanTailor Advanced](https://github.com/ScanTailor-Advanced/scantailor-advanced) (v1.2.1) | splitting spreads, de-warping, deskewing and cropping the Vol. 1 page photos; built natively on Windows (`docs/scantailor-build.md`) | GPL-3.0 |
-| [vigri/scantailor-advanced](https://github.com/vigri/scantailor-advanced), [4lex4/scantailor-advanced](https://github.com/4lex4/scantailor-advanced) | earlier forks (the first WSL build; the original project) | GPL-3.0 |
-| [MSYS2](https://www.msys2.org) (MinGW-w64 GCC, CMake, Ninja, [Qt 6](https://www.qt.io), [Boost](https://www.boost.org), libtiff, libpng, libjpeg-turbo, zlib) | toolchain and libraries for building ScanTailor Advanced | various open-source licenses |
-| [page-dewarp](https://github.com/lmmx/page-dewarp) | scripted de-warp fallback (not needed so far) | MIT |
 
 ## OCR
 
@@ -21,7 +18,6 @@ as they were checked; see each project for the authoritative terms. Setup instru
 | [tessdata_best](https://github.com/tesseract-ocr/tessdata_best) | the more accurate English model (`eng_best`) | Apache-2.0 |
 | [docTR](https://github.com/mindee/doctr) | OCR engine 2, on the GPU | Apache-2.0 |
 | [PyTorch](https://pytorch.org) + torchvision | GPU runtime for docTR and the masked language model | BSD-3-Clause |
-| [Surya](https://github.com/VikParuchuri/surya) | optional alternative to docTR (not used so far) | GPL-3.0 code, separately licensed weights |
 
 ## Proof-reading and suspect detection
 
@@ -60,26 +56,16 @@ Fonts considered and rejected are listed in `docs/fonts.md`.
 
 | Project | Used for | License |
 |---|---|---|
-| [Sigil](https://github.com/Sigil-Ebook/Sigil) | hand-making and editing the Vol. 1 EPUB | GPL-3.0 |
+| [Sigil](https://github.com/Sigil-Ebook/Sigil) + PageEdit | hand-making and editing the Vol. 1 EPUB | GPL-3.0 |
 | [EPUBCheck 5.3.0](https://github.com/w3c/epubcheck) | validating every build | BSD-3-Clause |
 | [Java 21](https://openjdk.org) | runs EPUBCheck | GPL-2.0 with Classpath Exception (OpenJDK) |
 | [Calibre](https://github.com/kovidgoyal/calibre) | e-book viewer; source of the Hunspell dictionaries | GPL-3.0 |
-| [Git](https://git-scm.com) / [Git for Windows](https://gitforwindows.org) (Git Bash) | version control, shell | GPL-2.0 |
+| [epub-proofreading-helper](https://github.com/rockarolla01/epub-proofreading-helper) | vibe-coded specifically for this project | MIT |
 
 The pipeline's own scripts (`pipeline/`, `scripts/`) build, check and unpack EPUBs with the Python
 standard library only (no `zip` tool needed).
-
-## Planned, not used yet
-
-| Project | Planned for | License |
-|---|---|---|
-| [Ollama](https://github.com/ollama/ollama) with a quantized 7–8B model (e.g. Qwen 2.5, Llama 3.1) | suspect detection, layer 3 (local LLM) | MIT (models under their own licenses) |
-| [SearXNG](https://github.com/searxng/searxng) | self-hosted web lookups for unknown words | AGPL-3.0 |
-| [Flask](https://github.com/pallets/flask) or static HTML | the review UI | BSD-3-Clause |
-| [Jinja2](https://github.com/pallets/jinja) | XHTML templates for EPUB generation | BSD-3-Clause |
 
 ## Other tools
 
 - [Claude Code](https://claude.com/claude-code) (Anthropic; not open source): writing the pipeline,
   documentation, and reading disputed scan crops as a third OCR vote (`.claude/rules/proofreading.md`).
-- NVIDIA GeForce driver (CUDA 12): GPU for docTR and RoBERTa; the CUDA runtime comes with the PyTorch wheels.
