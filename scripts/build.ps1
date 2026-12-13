@@ -16,6 +16,7 @@
                     build\NoCorrection\ (an intermediate source folder, not an output), which
                     pipeline\make_edition.py derives from src\ first
       All           both
+    Only the default edition is published (GitHub Releases); NoCorrection is built on demand.
     Never unpack a release build into src\: its stamps would end up in git.
 
     Without a volume number, the script asks for one.
@@ -23,7 +24,7 @@
 .EXAMPLE
     .\scripts\build.ps1 1
 .EXAMPLE
-    .\scripts\build.ps1 1 -Edition All
+    .\scripts\build.ps1 1 -Edition Default
 #>
 param(
     [Parameter(Position = 0)]
@@ -80,5 +81,5 @@ if ($Edition -in 'NoCorrection', 'All') {
     Invoke-PipelineTool 'build_epub.py' @((Join-Path $ed 'src'), $out, '--order', (Join-Path $ed 'epub_files.txt'), '--release', $v.Release)
 }
 Write-Host ''
-Write-Host "Done. Check both with epubcheck (or the /epub-check-build skill)."
+Write-Host "Done. Check with epubcheck (or the /epub-check-build skill)."
 Wait-Key
