@@ -19,10 +19,9 @@ judgment that can't be made consistently.
 
 ### What you need
 
-- **The sources** of the version you want: either `git clone
-  https://github.com/rockarolla01/lovecraft-selected-letters-epub` and `git checkout vol1-v1.0.0` (the
-  release's tag), or, without git, the *Source code (zip)* attached to that release on GitHub's
-  Releases page, unpacked.
+- **The sources** of the version you want: 
+  - either `git clone https://github.com/rockarolla01/lovecraft-selected-letters-epub`; optionally checkout to a specific release tag, `git checkout vol1-v1.0.0`;
+  - or, without git, download the *Source code (zip)* from GitHub.
 - **Python 3.11 or newer** (python.org; on Linux and macOS usually already installed as `python3`).
   The two scripts use only Python's standard library: no packages to install, so **no virtual
   environment is needed** to run them directly.
