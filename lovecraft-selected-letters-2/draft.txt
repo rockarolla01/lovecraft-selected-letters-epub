@@ -2,7 +2,7 @@
 
 The second volume of Lovecraft's letters covers his last year of married life and residence in New York, his separation from his wife and return to his native Providence, and the beginnings of his antiquarian explorations. It includes as well detailed accounts of the origins and development of his long critique, <i>Supernatural Horror in Literature</i>, his fantastic novel, <i>The Dream Quest of Unknown Kadath</i>, his macabre tales, <i>The Horror at Red Hook</i>, <i>In the Vault</i>, <i>The Call of Cthulhu</i>, and others.
 
-Among literary matters of special interest are his ghost-writing for Houdini, his solution of the puzzle concerning the Voss-de-Castro-Bierce authorship of <i>The Monk and the Hangman's Daughter<i>, and his correspondence with such other noted fantasistes as Frank Belknap Long, Clark Ashton Smith, Vincent Starrett, Donald Wandrei, and August Derleth.
+Among literary matters of special interest are his ghost-writing for Houdini, his solution of the puzzle concerning the Voss-de-Castro-Bierce authorship of <i>The Monk and the Hangman's Daughter</i>, and his correspondence with such other noted fantasistes as Frank Belknap Long, Clark Ashton Smith, Vincent Starrett, Donald Wandrei, and August Derleth.
 
 Not only are his daily life and events recorded, his views of post-war America of the 1920s, but the full range of his mind and imagination are illustrated in his concept of the cosmos, while his vivid narratives of horror-dreams rank among the most remarkable in the literature of nightmares.
 
@@ -49,7 +49,7 @@ On the illness of Sonia Lovecraft the preceding October; his wife takes a new jo
 Mental recreation of other and better days his sole pleasure. 21
 
 190. FRANK BELKNAP LONG / AUGUST 10, 1925
-On the new <i>United Amateur</i>; helping Samuel Loveman move into new quarters; Loveman's <i>Sphinx</i> and <i>The Hermaphrodite<i>; as host to a meeting of his Kalem Klub friends. 21
+On the new <i>United Amateur</i>; helping Samuel Loveman move into new quarters; Loveman's <i>Sphinx</i> and <i>The Hermaphrodite</i>; as host to a meeting of his Kalem Klub friends. 21
 
 191. MRS. F. C. CLARK / AUGUST 13, 1925   <--- SIC (to unknown)
 <i>He</i> written in Scott Park. 23
@@ -84,7 +84,7 @@ On Frank Belknap Long's forthcoming book, <i>A Man from Genoa</i>. 30
 201. MRS. F. C. CLARK / DECEMBER 22, 1925
 His appreciation of his wife's devotion, and his longing for a return home to New England. 32
 
-202 CLARK ASHTON SMITH / DECEMBER 27, 1925
+202. CLARK ASHTON SMITH / DECEMBER 27, 1925
 <a id="pagevii"></a>On Smith's supreme gift of cosmic vision. 33
 
 203. JAMES F, MORTON / DECEMBER 27, 1925
@@ -238,7 +238,7 @@ About the death of George Sterling. 94
 On the mood of his new work. 95
 
 253. AUGUST DERLETH / DECEMBER 25, 1926
-His <I>Polaris</i> written in 1918; <i>Celephais</i> and Dunsany's influence. 95
+His <i>Polaris</i> written in 1918; <i>Celephais</i> and Dunsany's influence. 95
 
 254. AUGUST DERLETH / JANUARY 2, 1927
 No art, he holds, in such literary modernism as <i>Erik Dorn</i> and <i>The Wasteland</i>. 96   <--- NO ART - double-check
@@ -283,7 +283,7 @@ On Oswald Spengler's <i>The Decline of the West</i>; on the necessity of birth c
 The complete list of his Gothic circle; of his indifference toward mankind. 121
 
 268. JAMES F. MORTON / APRIL 1, 1927
-On his sensitivity to cold weather; expanding his <i>Supernatural Horror in Literature<i>; creating an ideal world of England's great period. 122
+On his sensitivity to cold weather; expanding his <i>Supernatural Horror in Literature</i>; creating an ideal world of England's great period. 122
 
 269. VINCENT STARRETT / APRIL 11, 1927
 On the lack of market for macabre writing. 124
@@ -307,7 +307,7 @@ A dentist's bill; of revision work; in praise of beans. 129   <-- SIC? on praise
 On testing various brands of canned beans. 130
 
 276. BERNARD AUSTIN DWYER / JUNE, 1927
-All genuine art is local and rooted in the soil; on <i>The Dream-Quest of Unknown Kadath<i>; the artistic decadence of New York today; the damage of urban industrial life; <i>reminiscent</i> individual art still possible; fantastic art and literature; art of the future either regional or individual; the mediocre banalities of intellectual new "art"; the growth of New England culture cut short by the blight of industrialism and modernity; the modern world's general culture is decadent; the dawn of an era of sober retrospection in New England; his compulsion toward antiquarianism; <i>The Festival</i> and <i>The Tomb</i> the product of archaistic passion joined to fantastic imagination; the milieu of his present abode; the basis for <i>The Unnamable</i>. 130
+All genuine art is local and rooted in the soil; on <i>The Dream-Quest of Unknown Kadath</i>; the artistic decadence of New York today; the damage of urban industrial life; <i>reminiscent</i> individual art still possible; fantastic art and literature; art of the future either regional or individual; the mediocre banalities of intellectual new "art"; the growth of New England culture cut short by the blight of industrialism and modernity; the modern world's general culture is decadent; the dawn of an era of sober retrospection in New England; his compulsion toward antiquarianism; <i>The Festival</i> and <i>The Tomb</i> the product of archaistic passion joined to fantastic imagination; the milieu of his present abode; the basis for <i>The Unnamable</i>. 130
 
 277. CLARK ASHTON SMITH / JUNE 3, 1927
 Of writing, and doing professional prose revision in the open air. 140
@@ -438,7 +438,7 @@ On the rarity of sensitivity to the fantastic. 222
 Of O'Brien's listing of <i>The Colour out of Space</i>. 223
 
 319. FRANK BELKNAP LONG / FEBRUARY 10, 1928
-Of Dwyer and the West Shokan terrain; on beards; <i>Weird Tales</i> to reprint <i>The Lurking Fear</i>; <a id="pagexvi"></a><i>Tales of Magic and Mystery</i> accepts <i>Cool Air</i>; on mail lost. 223
+Of Dwyer and the West Shokan terrain; on beards; <a id="pagexvi"></a><i>Weird Tales</i> to reprint <i>The Lurking Fear</i>; <i>Tales of Magic and Mystery</i> accepts <i>Cool Air</i>; on mail lost. 223
 
 
 320. ZEALIA BROWN REED (BISHOP) / FEBRUARY 13, 1928
