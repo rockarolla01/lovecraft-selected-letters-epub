@@ -116,9 +116,10 @@ fonts lack.
 - **Overlapping contours must be removed for CFF**: variable fonts draw ~60 % of Vollkorn's glyphs
   as overlapping shapes (the bar of `4` and `T`, the arms of `E`, the stems of `h p r`), which TrueType
   rasterisers handle through the OVERLAP flag. Converted to CFF as they were (Dec 2026 builds), they
-  showed as light seams inside those letters on the reader at small sizes, gone when enlarged.
-  `to_cff` merges each glyph's contours with `pathops.simplify` (outline shape unchanged within
-  0.25 % of ink area). Pillow/FreeType sample renders do not show the seams; check on the device.
+  showed as light seams inside those letters at small sizes on a PC (in a browser and in the Windows
+  font preview), gone when enlarged; the PocketBook rendered them fine. `to_cff` merges each glyph's
+  contours with `pathops.simplify` (outline shape unchanged within 0.25 % of ink area). Pillow/FreeType
+  sample renders do not show the seams: check new fonts in a browser on Windows as well as on the reader.
 - **Readers ignore OpenType features** (`font-feature-settings`), so old-style digits must be the
   default `cmap` digits, not a feature.
 - **Instancing keeps the default instance's names**: without renaming, Bold is "Regular" and Bold
