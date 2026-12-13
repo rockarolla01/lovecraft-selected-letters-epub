@@ -194,6 +194,7 @@ OEBPS/Text/Section0177.xhtml
 OEBPS/Text/Section0178.xhtml
 OEBPS/Text/ErrataCorrected.xhtml
 OEBPS/Text/ErrataUncorrected.xhtml
+OEBPS/Text/EbookInfo.xhtml
 OEBPS/Text/Colophon.xhtml
 OEBPS/Text/BackFlap.xhtml
 OEBPS/Text/BackCoverAnnotation.xhtml

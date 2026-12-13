@@ -1,0 +1,20 @@
+# Release of Vol. 1 (docs/editions.md). Read by pipeline/build_epub.py --release and
+# pipeline/make_edition.py.
+#
+# For each release: bump `version` (X.Y.Z; Z per release), set `date` and add a [[changelog]]
+# entry at the top of the list. The date sets dc:date, dcterms:modified and the zip timestamps,
+# so two builds of one release are byte-identical.
+
+version = "1.0.0"
+date = "2026-12-13"
+
+# The default edition's BookId is the one in src/OEBPS/content.opf. Each other edition has its
+# own, fixed for good: never change it, or reading apps take a new version for another book.
+[editions.NoCorrection]
+book_id = "urn:uuid:68e72e51-cd0c-5e00-87e1-2e757716a6ea"
+
+# Newest first. A record for the repository; the book shows only the version and date.
+[[changelog]]
+version = "1.0.0"
+date = "2026-12-13"
+changes = ["First release."]

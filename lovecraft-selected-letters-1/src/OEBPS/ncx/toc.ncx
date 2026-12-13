@@ -1144,5 +1144,11 @@
     </navLabel>
     <content src="../Text/ErrataUncorrected.xhtml" />
   </navPoint>
+  <navPoint id="navPoint190">
+    <navLabel>
+      <text>About this e-book</text>
+    </navLabel>
+    <content src="../Text/EbookInfo.xhtml" />
+  </navPoint>
 </navMap>
 </ncx>

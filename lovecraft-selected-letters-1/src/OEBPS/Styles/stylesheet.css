@@ -519,6 +519,14 @@ div.errataNote p {
 div.errataNote ul {
   margin: 0.15em 0 0 0;
 }
+/* "About this e-book" page */
+.ebookInfo {
+  font-family: Vollkorn, Georgia, serif;
+}
+.ebookInfo p.ebookInfoField {
+  text-indent: 0;
+  margin: 0;
+}
 .errataListContainer h2 {
   margin-top: 1.5em;
   font-size: 1.3em;

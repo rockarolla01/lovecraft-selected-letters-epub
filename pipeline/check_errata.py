@@ -404,7 +404,8 @@ def revert_plan(volume_dir, text_dir, order, groups, book):
     for name in order:
         if name in FRONT_EXCLUDE - {"nav.xhtml"}:
             continue
-        x = errata_lib.XText(open(os.path.join(text_dir, name), encoding="utf-8").read(), page)
+        # newline="": the edits' offsets must match the files as make_edition.py reads them (CRLF kept)
+        x = errata_lib.XText(open(os.path.join(text_dir, name), encoding="utf-8", newline="").read(), page)
         xtexts[name], page = x, x.last_page
     raws = {}
     oebps = os.path.dirname(text_dir)
@@ -412,7 +413,7 @@ def revert_plan(volume_dir, text_dir, order, groups, book):
         for f in sorted(fs):
             if f.endswith((".xhtml", ".ncx", ".opf")) and f not in FRONT_EXCLUDE - {"nav.xhtml"}:
                 rel = os.path.relpath(os.path.join(d, f), oebps).replace(os.sep, "/")
-                raws[rel] = open(os.path.join(d, f), encoding="utf-8").read()
+                raws[rel] = open(os.path.join(d, f), encoding="utf-8", newline="").read()
     try:
         overrides = errata_lib.load_overrides(volume_dir)
     except Exception as e:          # noqa: BLE001 (a TOML syntax error is reported, not raised)
