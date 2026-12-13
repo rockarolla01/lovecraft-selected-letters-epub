@@ -4,7 +4,8 @@ META-INF/ and OEBPS/).  Complements epubcheck with book-specific rules:
 structure (manifest, links, CSS classes, nav/ncx, letter template and numbering,
 Contents entries, page anchors) and text hygiene (comments, invisible or
 unexpected characters, mixed-alphabet words, empty elements, unbalanced
-quotes/brackets, suspicious spacing, OCR-style digits in letter headings).
+quotes/brackets, suspicious spacing, OCR-style digits in letter headings), and a count of
+the span.ocrCheck marks a generated volume still carries (OCR words to check on the scan).
 
 Usage:
     python pipeline/check_epub.py <epub-src-dir> [--first-letter N]
@@ -431,6 +432,18 @@ def main():
             for o, c in ("()", "[]", ("“", "”")):
                 if t.count(o) != t.count(c):
                     rep("WARN", f"{h}: unbalanced {o}{c} in '{' '.join(t.split())[:60]}…'")
+
+    # ---- proof-reading marks left by the generator (pipeline/gen_epub.py): words the OCR engines
+    # read differently, to be checked on the scan and then unwrapped
+    ocr_check = Counter()
+    for h, d in docs.items():
+        n = sum(1 for e in d.iter() if "ocrCheck" in (e.get("class") or "").split())
+        if n:
+            ocr_check[h] = n
+    if ocr_check:
+        worst = ", ".join(f"{os.path.basename(h)} {n}" for h, n in ocr_check.most_common(5))
+        rep("INFO", f"OCR words still to check (span.ocrCheck): {sum(ocr_check.values())} in "
+                    f"{len(ocr_check)} files (most: {worst})")
 
     print(f"\nletters: {len(letters)} ({nums[0] if nums else '-'}..{nums[-1] if nums else '-'}), "
           f"page anchors: {len(roman)} roman + {len(arabic)} arabic")
