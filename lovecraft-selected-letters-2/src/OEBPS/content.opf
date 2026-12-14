@@ -23,6 +23,7 @@
     <meta property="dcterms:modified">2026-01-01T00:00:00Z</meta>
     <dc:rights>Originally published by Arkham House in 1968.</dc:rights>
     <dc:identifier id="BookId">urn:uuid:b60e0fd8-a79a-5783-b834-66b2457cf9ae</dc:identifier>
+    <meta name="cover" content="01_cover.jpg"/>
   </metadata>
   <manifest>
     <item id="nav.xhtml" href="Text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
@@ -220,16 +221,48 @@
     <item id="Section0357.xhtml" href="Text/Section0357.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0358.xhtml" href="Text/Section0358.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0359.xhtml" href="Text/Section0359.xhtml" media-type="application/xhtml+xml"/>
+    <item id="img01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="img02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
+    <item id="img03_frontispiece_four_views.jpg" href="Images/03_frontispiece_four_views.jpg" media-type="image/jpeg"/>
+    <item id="img04_self_portrait.jpg" href="Images/04_self_portrait.jpg" media-type="image/jpeg"/>
+    <item id="img05_sonia_greene_lovecraft.jpg" href="Images/05_sonia_greene_lovecraft.jpg" media-type="image/jpeg"/>
+    <item id="img06_frank_belknap_long.jpg" href="Images/06_frank_belknap_long.jpg" media-type="image/jpeg"/>
+    <item id="img07_kleiner.jpg" href="Images/07_kleiner.jpg" media-type="image/jpeg"/>
+    <item id="img08_clark_ashton_smith.jpg" href="Images/08_clark_ashton_smith.jpg" media-type="image/jpeg"/>
+    <item id="img09_smith_sculptures.jpg" href="Images/09_smith_sculptures.jpg" media-type="image/jpeg"/>
+    <item id="img10_august_derleth.jpg" href="Images/10_august_derleth.jpg" media-type="image/jpeg"/>
+    <item id="img11_samuel_loveman.jpg" href="Images/11_samuel_loveman.jpg" media-type="image/jpeg"/>
+    <item id="img12_wandrei_lovecraft_long.jpg" href="Images/12_wandrei_lovecraft_long.jpg" media-type="image/jpeg"/>
+    <item id="FrontFlap.xhtml" href="Text/FrontFlap.xhtml" media-type="application/xhtml+xml"/>
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="Frontispiece.xhtml" href="Text/Frontispiece.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="TitlePage.xhtml" href="Text/TitlePage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="HalfTitle.xhtml" href="Text/HalfTitle.xhtml" media-type="application/xhtml+xml"/>
+    <item id="PicSelfPortrait.xhtml" href="Text/PicSelfPortrait.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicSoniaGreene.xhtml" href="Text/PicSoniaGreene.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicFrankBelknapLong.xhtml" href="Text/PicFrankBelknapLong.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicKleiner.xhtml" href="Text/PicKleiner.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicClarkAshtonSmith.xhtml" href="Text/PicClarkAshtonSmith.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicSmithSculptures.xhtml" href="Text/PicSmithSculptures.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicAugustDerleth.xhtml" href="Text/PicAugustDerleth.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicSamuelLoveman.xhtml" href="Text/PicSamuelLoveman.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+    <item id="PicWandreiLovecraftLong.xhtml" href="Text/PicWandreiLovecraftLong.xhtml" media-type="application/xhtml+xml" properties="svg"/>
   </manifest>
   <spine toc="ncx">
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="FrontFlap.xhtml"/>
+    <itemref idref="Frontispiece.xhtml"/>
+    <itemref idref="TitlePage.xhtml"/>
     <itemref idref="Contents.xhtml"/>
     <itemref idref="Illustrations.xhtml"/>
     <itemref idref="Preface.xhtml"/>
+    <itemref idref="HalfTitle.xhtml"/>
     <itemref idref="Section0179.xhtml"/>
     <itemref idref="Section0180.xhtml"/>
     <itemref idref="Section0181.xhtml"/>
     <itemref idref="Section0182.xhtml"/>
     <itemref idref="Section0183.xhtml"/>
+    <itemref idref="PicSelfPortrait.xhtml"/>
     <itemref idref="Section0184.xhtml"/>
     <itemref idref="Section0185.xhtml"/>
     <itemref idref="Section0186.xhtml"/>
@@ -258,6 +291,7 @@
     <itemref idref="Section0209.xhtml"/>
     <itemref idref="Section0210.xhtml"/>
     <itemref idref="Section0211.xhtml"/>
+    <itemref idref="PicSoniaGreene.xhtml"/>
     <itemref idref="Section0212.xhtml"/>
     <itemref idref="Section0213.xhtml"/>
     <itemref idref="Section0214.xhtml"/>
@@ -284,6 +318,7 @@
     <itemref idref="Section0235.xhtml"/>
     <itemref idref="Section0236.xhtml"/>
     <itemref idref="Section0237.xhtml"/>
+    <itemref idref="PicFrankBelknapLong.xhtml"/>
     <itemref idref="Section0238.xhtml"/>
     <itemref idref="Section0239.xhtml"/>
     <itemref idref="Section0240.xhtml"/>
@@ -308,6 +343,7 @@
     <itemref idref="Section0259.xhtml"/>
     <itemref idref="Section0260.xhtml"/>
     <itemref idref="Section0261.xhtml"/>
+    <itemref idref="PicKleiner.xhtml"/>
     <itemref idref="Section0262.xhtml"/>
     <itemref idref="Section0263.xhtml"/>
     <itemref idref="Section0264.xhtml"/>
@@ -342,6 +378,7 @@
     <itemref idref="Section0293.xhtml"/>
     <itemref idref="Section0294.xhtml"/>
     <itemref idref="Section0295.xhtml"/>
+    <itemref idref="PicClarkAshtonSmith.xhtml"/>
     <itemref idref="Section0296.xhtml"/>
     <itemref idref="Section0297.xhtml"/>
     <itemref idref="Section0298.xhtml"/>
@@ -353,6 +390,7 @@
     <itemref idref="Section0304.xhtml"/>
     <itemref idref="Section0305.xhtml"/>
     <itemref idref="Section0306.xhtml"/>
+    <itemref idref="PicSmithSculptures.xhtml"/>
     <itemref idref="Section0307.xhtml"/>
     <itemref idref="Section0308.xhtml"/>
     <itemref idref="Section0309.xhtml"/>
@@ -369,6 +407,7 @@
     <itemref idref="Section0320.xhtml"/>
     <itemref idref="Section0321.xhtml"/>
     <itemref idref="Section0322.xhtml"/>
+    <itemref idref="PicAugustDerleth.xhtml"/>
     <itemref idref="Section0323.xhtml"/>
     <itemref idref="Section0324.xhtml"/>
     <itemref idref="Section0325.xhtml"/>
@@ -392,6 +431,7 @@
     <itemref idref="Section0343.xhtml"/>
     <itemref idref="Section0344.xhtml"/>
     <itemref idref="Section0345.xhtml"/>
+    <itemref idref="PicSamuelLoveman.xhtml"/>
     <itemref idref="Section0346.xhtml"/>
     <itemref idref="Section0347.xhtml"/>
     <itemref idref="Section0348.xhtml"/>
@@ -399,6 +439,7 @@
     <itemref idref="Section0350.xhtml"/>
     <itemref idref="Section0351.xhtml"/>
     <itemref idref="Section0352.xhtml"/>
+    <itemref idref="PicWandreiLovecraftLong.xhtml"/>
     <itemref idref="Section0353.xhtml"/>
     <itemref idref="Section0354.xhtml"/>
     <itemref idref="Section0355.xhtml"/>
@@ -408,4 +449,7 @@
     <itemref idref="Section0359.xhtml"/>
     <itemref idref="nav.xhtml" linear="no"/>
   </spine>
+  <guide>
+    <reference type="cover" title="Cover" href="Text/cover.xhtml"/>
+  </guide>
 </package>

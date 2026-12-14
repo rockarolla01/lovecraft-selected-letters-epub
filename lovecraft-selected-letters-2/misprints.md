@@ -11,3 +11,14 @@ Notes on misprints not yet written up as entries on the errata pages (`ErrataCor
 - Page vi (entry 189): Mental recreation of other and better days his sole pleasure ⇒ <i>period added</i>
 - Page xx (entry 358): the fixed ways of the <b>comos</b> beyond our subjective notions ⇒ cosmos
 - Page xx (entry 358): the anti-cultural commercialism of American business ⇒ <i>period added</i>
+
+### Illustrations
+
+- Page xx: <b>Reinhardt</b> Kleiner ⇒ Rheinhart (<i>also the plate caption facing page 105, printed "Reinhart"</i>)
+  <p class="errataNote">Letter 262 prints the name correctly, "Rheinhart Kleiner". Vol. 1 makes the same correction.</p>
+
+## Possible errata (to check later)
+
+### Illustrations
+
+- Page xx (list) and the plate facing p. 201: Some sculptures <b>of</b> Clark Ashton Smith (list) vs. Some sculptures <b>by</b> Clark Ashton Smith (plate caption). Left as printed in both; probably no entry needed.

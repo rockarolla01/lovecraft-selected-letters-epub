@@ -534,6 +534,10 @@ def line_text(line, em, img, left, right, mark_doubts=True):
         if pending_dots:
             end_dots()
         t = fix_digits(clean_word(w.text))
+        if TITLE_RE.match(line.text):
+            # letter titles carry no inline marks (gen_epub upper-cases them into <h1>, <title> and the nav)
+            out.append(t)
+            continue
         if isinstance(w.slant, tuple) and w.slant[0] == "parts":
             # em-dash-joined word: wrap the italic parts (the OCR text may differ from the measured parts)
             subs = w.slant[1]
@@ -546,12 +550,11 @@ def line_text(line, em, img, left, right, mark_doubts=True):
             if w.doubt and mark_doubts:
                 t = "{?" + t + "?}"
         else:
-            is_title = k == 0 and TITLE_RE.match(line.text)
-            if w.doubt and mark_doubts and not is_title:
+            if w.doubt and mark_doubts:
                 # engines disagree: highlighted in the proof-reading EPUB (a line-end hyphen stays outside;
                 # the marker goes inside the italics so that italic neighbours still merge into one run)
                 t = "{?" + t[:-1] + "?}-" if t.endswith("-") and len(t) > 1 else "{?" + t + "?}"
-            if isinstance(w.slant, tuple) and w.slant[1] and not is_title:
+            if isinstance(w.slant, tuple) and w.slant[1]:
                 t = italic_wrap(t)
         # a word like 'before.' followed by junk dots stays as read
         out.append(t)

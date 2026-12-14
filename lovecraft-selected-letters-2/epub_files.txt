@@ -1,14 +1,20 @@
 mimetype
 META-INF/container.xml
 OEBPS/content.opf
+OEBPS/Text/cover.xhtml
+OEBPS/Text/FrontFlap.xhtml
+OEBPS/Text/Frontispiece.xhtml
+OEBPS/Text/TitlePage.xhtml
 OEBPS/Text/Contents.xhtml
 OEBPS/Text/Illustrations.xhtml
 OEBPS/Text/Preface.xhtml
+OEBPS/Text/HalfTitle.xhtml
 OEBPS/Text/Section0179.xhtml
 OEBPS/Text/Section0180.xhtml
 OEBPS/Text/Section0181.xhtml
 OEBPS/Text/Section0182.xhtml
 OEBPS/Text/Section0183.xhtml
+OEBPS/Text/PicSelfPortrait.xhtml
 OEBPS/Text/Section0184.xhtml
 OEBPS/Text/Section0185.xhtml
 OEBPS/Text/Section0186.xhtml
@@ -37,6 +43,7 @@ OEBPS/Text/Section0208.xhtml
 OEBPS/Text/Section0209.xhtml
 OEBPS/Text/Section0210.xhtml
 OEBPS/Text/Section0211.xhtml
+OEBPS/Text/PicSoniaGreene.xhtml
 OEBPS/Text/Section0212.xhtml
 OEBPS/Text/Section0213.xhtml
 OEBPS/Text/Section0214.xhtml
@@ -63,6 +70,7 @@ OEBPS/Text/Section0234.xhtml
 OEBPS/Text/Section0235.xhtml
 OEBPS/Text/Section0236.xhtml
 OEBPS/Text/Section0237.xhtml
+OEBPS/Text/PicFrankBelknapLong.xhtml
 OEBPS/Text/Section0238.xhtml
 OEBPS/Text/Section0239.xhtml
 OEBPS/Text/Section0240.xhtml
@@ -87,6 +95,7 @@ OEBPS/Text/Section0258.xhtml
 OEBPS/Text/Section0259.xhtml
 OEBPS/Text/Section0260.xhtml
 OEBPS/Text/Section0261.xhtml
+OEBPS/Text/PicKleiner.xhtml
 OEBPS/Text/Section0262.xhtml
 OEBPS/Text/Section0263.xhtml
 OEBPS/Text/Section0264.xhtml
@@ -121,6 +130,7 @@ OEBPS/Text/Section0292.xhtml
 OEBPS/Text/Section0293.xhtml
 OEBPS/Text/Section0294.xhtml
 OEBPS/Text/Section0295.xhtml
+OEBPS/Text/PicClarkAshtonSmith.xhtml
 OEBPS/Text/Section0296.xhtml
 OEBPS/Text/Section0297.xhtml
 OEBPS/Text/Section0298.xhtml
@@ -132,6 +142,7 @@ OEBPS/Text/Section0303.xhtml
 OEBPS/Text/Section0304.xhtml
 OEBPS/Text/Section0305.xhtml
 OEBPS/Text/Section0306.xhtml
+OEBPS/Text/PicSmithSculptures.xhtml
 OEBPS/Text/Section0307.xhtml
 OEBPS/Text/Section0308.xhtml
 OEBPS/Text/Section0309.xhtml
@@ -148,6 +159,7 @@ OEBPS/Text/Section0319.xhtml
 OEBPS/Text/Section0320.xhtml
 OEBPS/Text/Section0321.xhtml
 OEBPS/Text/Section0322.xhtml
+OEBPS/Text/PicAugustDerleth.xhtml
 OEBPS/Text/Section0323.xhtml
 OEBPS/Text/Section0324.xhtml
 OEBPS/Text/Section0325.xhtml
@@ -171,6 +183,7 @@ OEBPS/Text/Section0342.xhtml
 OEBPS/Text/Section0343.xhtml
 OEBPS/Text/Section0344.xhtml
 OEBPS/Text/Section0345.xhtml
+OEBPS/Text/PicSamuelLoveman.xhtml
 OEBPS/Text/Section0346.xhtml
 OEBPS/Text/Section0347.xhtml
 OEBPS/Text/Section0348.xhtml
@@ -178,6 +191,7 @@ OEBPS/Text/Section0349.xhtml
 OEBPS/Text/Section0350.xhtml
 OEBPS/Text/Section0351.xhtml
 OEBPS/Text/Section0352.xhtml
+OEBPS/Text/PicWandreiLovecraftLong.xhtml
 OEBPS/Text/Section0353.xhtml
 OEBPS/Text/Section0354.xhtml
 OEBPS/Text/Section0355.xhtml
@@ -187,6 +201,7 @@ OEBPS/Text/Section0358.xhtml
 OEBPS/Text/Section0359.xhtml
 OEBPS/Text/nav.xhtml
 OEBPS/ncx/toc.ncx
+OEBPS/Images/
 OEBPS/Styles/sgc-nav.css
 OEBPS/Styles/stylesheet.css
 OEBPS/Fonts/GravitasOne.ttf
