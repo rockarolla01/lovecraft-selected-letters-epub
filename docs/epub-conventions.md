@@ -4,10 +4,10 @@ Source: `lovecraft-selected-letters-1/src/` (EPUB 3 with a legacy NCX; Sigil 2.7
 Generated volumes must match this structure.
 
 ## Files
-- `OEBPS/Text/`: `cover.xhtml`, `FrontFlap`, `TitlePage`, `Colophon`, `Frontispiece`, `Contents`, `Preface`,
+- `OEBPS/Text/`: `cover.xhtml`, `FrontFlap`, `TitlePage`, `Frontispiece`, `Contents`, `Preface`,
   `HalfTitle`, `Pic*.xhtml` (illustration pages), **`Section0001…0178.xhtml` = one per letter**
   (`SectionNNNN` = letter number; in Vol. 2 the numbering continues from 179),
-  `ErrataCorrected`, `ErrataUncorrected`, `EbookInfo` ("About this e-book": version, date and edition,
+  `Colophon` (the printer's note, after the last letter as in print), `ErrataCorrected`, `ErrataUncorrected`, `EbookInfo` ("About this e-book": version, date and edition,
   filled in by release builds; `docs/editions.md`), back matter (`BackFlap`, `BackCoverAnnotation`, `BackCover`), `nav.xhtml`.
   Jacket pages have no heading; their `<title>`s are `Front Flap Annotation` (`FrontFlap`),
   `Back Flap Annotation` (`BackFlap`) and `Back Cover Annotation` (`BackCoverAnnotation`), the same in every volume.
