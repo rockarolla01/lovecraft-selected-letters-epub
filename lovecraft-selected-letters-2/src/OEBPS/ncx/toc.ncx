@@ -30,1085 +30,1145 @@
   </navPoint>
   <navPoint id="navPoint4">
     <navLabel>
+      <text>SELECTED LETTERS II</text>
+    </navLabel>
+    <content src="../Text/HalfTitle.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint5">
+    <navLabel>
       <text>179. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0179.xhtml" />
   </navPoint>
-  <navPoint id="navPoint5">
+  <navPoint id="navPoint6">
     <navLabel>
       <text>180. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0180.xhtml" />
   </navPoint>
-  <navPoint id="navPoint6">
+  <navPoint id="navPoint7">
     <navLabel>
       <text>181. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0181.xhtml" />
   </navPoint>
-  <navPoint id="navPoint7">
+  <navPoint id="navPoint8">
     <navLabel>
       <text>182. TO EDGAR J. DAVIS</text>
     </navLabel>
     <content src="../Text/Section0182.xhtml" />
   </navPoint>
-  <navPoint id="navPoint8">
+  <navPoint id="navPoint9">
     <navLabel>
       <text>183. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0183.xhtml" />
   </navPoint>
-  <navPoint id="navPoint9">
+  <navPoint id="navPoint10">
+    <navLabel>
+      <text>A self-portrait of Lovecraft</text>
+    </navLabel>
+    <content src="../Text/PicSelfPortrait.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint11">
     <navLabel>
       <text>184. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0184.xhtml" />
   </navPoint>
-  <navPoint id="navPoint10">
+  <navPoint id="navPoint12">
     <navLabel>
       <text>185. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0185.xhtml" />
   </navPoint>
-  <navPoint id="navPoint11">
+  <navPoint id="navPoint13">
     <navLabel>
       <text>186. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0186.xhtml" />
   </navPoint>
-  <navPoint id="navPoint12">
+  <navPoint id="navPoint14">
     <navLabel>
       <text>187. TO MAURICE W. MOE</text>
     </navLabel>
     <content src="../Text/Section0187.xhtml" />
   </navPoint>
-  <navPoint id="navPoint13">
+  <navPoint id="navPoint15">
     <navLabel>
       <text>188. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0188.xhtml" />
   </navPoint>
-  <navPoint id="navPoint14">
+  <navPoint id="navPoint16">
     <navLabel>
       <text>189. TO (UNKNOWN)</text>
     </navLabel>
     <content src="../Text/Section0189.xhtml" />
   </navPoint>
-  <navPoint id="navPoint15">
+  <navPoint id="navPoint17">
     <navLabel>
       <text>190. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0190.xhtml" />
   </navPoint>
-  <navPoint id="navPoint16">
+  <navPoint id="navPoint18">
     <navLabel>
       <text>191. TO (UNKNOWN)</text>
     </navLabel>
     <content src="../Text/Section0191.xhtml" />
   </navPoint>
-  <navPoint id="navPoint17">
+  <navPoint id="navPoint19">
     <navLabel>
       <text>192. TO MRS. ALFRED GALPIN</text>
     </navLabel>
     <content src="../Text/Section0192.xhtml" />
   </navPoint>
-  <navPoint id="navPoint18">
+  <navPoint id="navPoint20">
     <navLabel>
       <text>193. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0193.xhtml" />
   </navPoint>
-  <navPoint id="navPoint19">
+  <navPoint id="navPoint21">
     <navLabel>
       <text>194. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0194.xhtml" />
   </navPoint>
-  <navPoint id="navPoint20">
+  <navPoint id="navPoint22">
     <navLabel>
       <text>195. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0195.xhtml" />
   </navPoint>
-  <navPoint id="navPoint21">
+  <navPoint id="navPoint23">
     <navLabel>
       <text>196. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0196.xhtml" />
   </navPoint>
-  <navPoint id="navPoint22">
+  <navPoint id="navPoint24">
     <navLabel>
       <text>197. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0197.xhtml" />
   </navPoint>
-  <navPoint id="navPoint23">
+  <navPoint id="navPoint25">
     <navLabel>
       <text>198. TO (UNKNOWN)</text>
     </navLabel>
     <content src="../Text/Section0198.xhtml" />
   </navPoint>
-  <navPoint id="navPoint24">
+  <navPoint id="navPoint26">
     <navLabel>
       <text>199. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0199.xhtml" />
   </navPoint>
-  <navPoint id="navPoint25">
+  <navPoint id="navPoint27">
     <navLabel>
       <text>200. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0200.xhtml" />
   </navPoint>
-  <navPoint id="navPoint26">
+  <navPoint id="navPoint28">
     <navLabel>
       <text>201. TO (UNKNOWN)</text>
     </navLabel>
     <content src="../Text/Section0201.xhtml" />
   </navPoint>
-  <navPoint id="navPoint27">
+  <navPoint id="navPoint29">
     <navLabel>
       <text>202. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0202.xhtml" />
   </navPoint>
-  <navPoint id="navPoint28">
+  <navPoint id="navPoint30">
     <navLabel>
       <text>203. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0203.xhtml" />
   </navPoint>
-  <navPoint id="navPoint29">
+  <navPoint id="navPoint31">
     <navLabel>
       <text>204. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0204.xhtml" />
   </navPoint>
-  <navPoint id="navPoint30">
+  <navPoint id="navPoint32">
     <navLabel>
       <text>205. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0205.xhtml" />
   </navPoint>
-  <navPoint id="navPoint31">
+  <navPoint id="navPoint33">
     <navLabel>
       <text>206. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0206.xhtml" />
   </navPoint>
-  <navPoint id="navPoint32">
+  <navPoint id="navPoint34">
     <navLabel>
       <text>207. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0207.xhtml" />
   </navPoint>
-  <navPoint id="navPoint33">
+  <navPoint id="navPoint35">
     <navLabel>
       <text>208. TO (UNKNOWN)</text>
     </navLabel>
     <content src="../Text/Section0208.xhtml" />
   </navPoint>
-  <navPoint id="navPoint34">
+  <navPoint id="navPoint36">
     <navLabel>
       <text>209. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0209.xhtml" />
   </navPoint>
-  <navPoint id="navPoint35">
+  <navPoint id="navPoint37">
     <navLabel>
       <text>210. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0210.xhtml" />
   </navPoint>
-  <navPoint id="navPoint36">
+  <navPoint id="navPoint38">
     <navLabel>
       <text>211. TO WALTER J. COATES</text>
     </navLabel>
     <content src="../Text/Section0211.xhtml" />
   </navPoint>
-  <navPoint id="navPoint37">
+  <navPoint id="navPoint39">
+    <navLabel>
+      <text>Sonia Greene Lovecraft</text>
+    </navLabel>
+    <content src="../Text/PicSoniaGreene.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint40">
     <navLabel>
       <text>212. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0212.xhtml" />
   </navPoint>
-  <navPoint id="navPoint38">
+  <navPoint id="navPoint41">
     <navLabel>
       <text>213. TO MRS. F. C. CLARK</text>
     </navLabel>
     <content src="../Text/Section0213.xhtml" />
   </navPoint>
-  <navPoint id="navPoint39">
+  <navPoint id="navPoint42">
     <navLabel>
       <text>214. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0214.xhtml" />
   </navPoint>
-  <navPoint id="navPoint40">
+  <navPoint id="navPoint43">
     <navLabel>
       <text>215. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0215.xhtml" />
   </navPoint>
-  <navPoint id="navPoint41">
+  <navPoint id="navPoint44">
     <navLabel>
       <text>216. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0216.xhtml" />
   </navPoint>
-  <navPoint id="navPoint42">
+  <navPoint id="navPoint45">
     <navLabel>
       <text>217. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0217.xhtml" />
   </navPoint>
-  <navPoint id="navPoint43">
+  <navPoint id="navPoint46">
     <navLabel>
       <text>218. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0218.xhtml" />
   </navPoint>
-  <navPoint id="navPoint44">
+  <navPoint id="navPoint47">
     <navLabel>
       <text>219. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0219.xhtml" />
   </navPoint>
-  <navPoint id="navPoint45">
+  <navPoint id="navPoint48">
     <navLabel>
       <text>220. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0220.xhtml" />
   </navPoint>
-  <navPoint id="navPoint46">
+  <navPoint id="navPoint49">
     <navLabel>
       <text>221. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0221.xhtml" />
   </navPoint>
-  <navPoint id="navPoint47">
+  <navPoint id="navPoint50">
     <navLabel>
       <text>222. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0222.xhtml" />
   </navPoint>
-  <navPoint id="navPoint48">
+  <navPoint id="navPoint51">
     <navLabel>
       <text>223. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0223.xhtml" />
   </navPoint>
-  <navPoint id="navPoint49">
+  <navPoint id="navPoint52">
     <navLabel>
       <text>224. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0224.xhtml" />
   </navPoint>
-  <navPoint id="navPoint50">
+  <navPoint id="navPoint53">
     <navLabel>
       <text>225. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0225.xhtml" />
   </navPoint>
-  <navPoint id="navPoint51">
+  <navPoint id="navPoint54">
     <navLabel>
       <text>226. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0226.xhtml" />
   </navPoint>
-  <navPoint id="navPoint52">
+  <navPoint id="navPoint55">
     <navLabel>
       <text>227. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0227.xhtml" />
   </navPoint>
-  <navPoint id="navPoint53">
+  <navPoint id="navPoint56">
     <navLabel>
       <text>228. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0228.xhtml" />
   </navPoint>
-  <navPoint id="navPoint54">
+  <navPoint id="navPoint57">
     <navLabel>
       <text>229. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0229.xhtml" />
   </navPoint>
-  <navPoint id="navPoint55">
+  <navPoint id="navPoint58">
     <navLabel>
       <text>230. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0230.xhtml" />
   </navPoint>
-  <navPoint id="navPoint56">
+  <navPoint id="navPoint59">
     <navLabel>
       <text>231. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0231.xhtml" />
   </navPoint>
-  <navPoint id="navPoint57">
+  <navPoint id="navPoint60">
     <navLabel>
       <text>232. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0232.xhtml" />
   </navPoint>
-  <navPoint id="navPoint58">
+  <navPoint id="navPoint61">
     <navLabel>
       <text>233. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0233.xhtml" />
   </navPoint>
-  <navPoint id="navPoint59">
+  <navPoint id="navPoint62">
     <navLabel>
       <text>234. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0234.xhtml" />
   </navPoint>
-  <navPoint id="navPoint60">
+  <navPoint id="navPoint63">
     <navLabel>
       <text>235. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0235.xhtml" />
   </navPoint>
-  <navPoint id="navPoint61">
+  <navPoint id="navPoint64">
     <navLabel>
       <text>236. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0236.xhtml" />
   </navPoint>
-  <navPoint id="navPoint62">
+  <navPoint id="navPoint65">
     <navLabel>
-      <text>237. TO {I}THE{/I} {I}PROVIDENCE{/I} {I}SUNDAY{/I} {I}JOURNAL{/I}</text>
+      <text>237. TO The Providence Sunday Journal</text>
     </navLabel>
     <content src="../Text/Section0237.xhtml" />
   </navPoint>
-  <navPoint id="navPoint63">
+  <navPoint id="navPoint66">
+    <navLabel>
+      <text>Frank Belknap Long</text>
+    </navLabel>
+    <content src="../Text/PicFrankBelknapLong.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint67">
     <navLabel>
       <text>238. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0238.xhtml" />
   </navPoint>
-  <navPoint id="navPoint64">
+  <navPoint id="navPoint68">
     <navLabel>
       <text>239. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0239.xhtml" />
   </navPoint>
-  <navPoint id="navPoint65">
+  <navPoint id="navPoint69">
     <navLabel>
       <text>240. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0240.xhtml" />
   </navPoint>
-  <navPoint id="navPoint66">
+  <navPoint id="navPoint70">
     <navLabel>
       <text>241. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0241.xhtml" />
   </navPoint>
-  <navPoint id="navPoint67">
+  <navPoint id="navPoint71">
     <navLabel>
       <text>242. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0242.xhtml" />
   </navPoint>
-  <navPoint id="navPoint68">
+  <navPoint id="navPoint72">
     <navLabel>
       <text>243. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0243.xhtml" />
   </navPoint>
-  <navPoint id="navPoint69">
+  <navPoint id="navPoint73">
     <navLabel>
       <text>244. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0244.xhtml" />
   </navPoint>
-  <navPoint id="navPoint70">
+  <navPoint id="navPoint74">
     <navLabel>
       <text>245. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0245.xhtml" />
   </navPoint>
-  <navPoint id="navPoint71">
+  <navPoint id="navPoint75">
     <navLabel>
       <text>246. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0246.xhtml" />
   </navPoint>
-  <navPoint id="navPoint72">
+  <navPoint id="navPoint76">
     <navLabel>
       <text>247. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0247.xhtml" />
   </navPoint>
-  <navPoint id="navPoint73">
+  <navPoint id="navPoint77">
     <navLabel>
       <text>248. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0248.xhtml" />
   </navPoint>
-  <navPoint id="navPoint74">
+  <navPoint id="navPoint78">
     <navLabel>
       <text>249. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0249.xhtml" />
   </navPoint>
-  <navPoint id="navPoint75">
+  <navPoint id="navPoint79">
     <navLabel>
       <text>250. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0250.xhtml" />
   </navPoint>
-  <navPoint id="navPoint76">
+  <navPoint id="navPoint80">
     <navLabel>
       <text>251. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0251.xhtml" />
   </navPoint>
-  <navPoint id="navPoint77">
+  <navPoint id="navPoint81">
     <navLabel>
       <text>252. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0252.xhtml" />
   </navPoint>
-  <navPoint id="navPoint78">
+  <navPoint id="navPoint82">
     <navLabel>
       <text>253. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0253.xhtml" />
   </navPoint>
-  <navPoint id="navPoint79">
+  <navPoint id="navPoint83">
     <navLabel>
       <text>254. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0254.xhtml" />
   </navPoint>
-  <navPoint id="navPoint80">
+  <navPoint id="navPoint84">
     <navLabel>
       <text>255. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0255.xhtml" />
   </navPoint>
-  <navPoint id="navPoint81">
+  <navPoint id="navPoint85">
     <navLabel>
       <text>256. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0256.xhtml" />
   </navPoint>
-  <navPoint id="navPoint82">
+  <navPoint id="navPoint86">
     <navLabel>
       <text>257. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0257.xhtml" />
   </navPoint>
-  <navPoint id="navPoint83">
+  <navPoint id="navPoint87">
     <navLabel>
       <text>258. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0258.xhtml" />
   </navPoint>
-  <navPoint id="navPoint84">
+  <navPoint id="navPoint88">
     <navLabel>
       <text>259. TO DONALD WANDREI</text>
     </navLabel>
     <content src="../Text/Section0259.xhtml" />
   </navPoint>
-  <navPoint id="navPoint85">
+  <navPoint id="navPoint89">
     <navLabel>
       <text>260. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0260.xhtml" />
   </navPoint>
-  <navPoint id="navPoint86">
+  <navPoint id="navPoint90">
     <navLabel>
       <text>261. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0261.xhtml" />
   </navPoint>
-  <navPoint id="navPoint87">
+  <navPoint id="navPoint91">
+    <navLabel>
+      <text>Rheinhart Kleiner</text>
+    </navLabel>
+    <content src="../Text/PicKleiner.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint92">
     <navLabel>
       <text>262. TO BERNARD AUSTIN DWYER</text>
     </navLabel>
     <content src="../Text/Section0262.xhtml" />
   </navPoint>
-  <navPoint id="navPoint88">
+  <navPoint id="navPoint93">
     <navLabel>
       <text>263. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0263.xhtml" />
   </navPoint>
-  <navPoint id="navPoint89">
+  <navPoint id="navPoint94">
     <navLabel>
       <text>264. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0264.xhtml" />
   </navPoint>
-  <navPoint id="navPoint90">
+  <navPoint id="navPoint95">
     <navLabel>
       <text>265. TO BERNARD AUSTIN DWYER</text>
     </navLabel>
     <content src="../Text/Section0265.xhtml" />
   </navPoint>
-  <navPoint id="navPoint91">
+  <navPoint id="navPoint96">
     <navLabel>
       <text>266. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0266.xhtml" />
   </navPoint>
-  <navPoint id="navPoint92">
+  <navPoint id="navPoint97">
     <navLabel>
       <text>267. TO DONALD WANDREI</text>
     </navLabel>
     <content src="../Text/Section0267.xhtml" />
   </navPoint>
-  <navPoint id="navPoint93">
+  <navPoint id="navPoint98">
     <navLabel>
       <text>268. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0268.xhtml" />
   </navPoint>
-  <navPoint id="navPoint94">
+  <navPoint id="navPoint99">
     <navLabel>
       <text>269. TO VINCENT STARRETT</text>
     </navLabel>
     <content src="../Text/Section0269.xhtml" />
   </navPoint>
-  <navPoint id="navPoint95">
+  <navPoint id="navPoint100">
     <navLabel>
       <text>270. TO DONALD WANDREI</text>
     </navLabel>
     <content src="../Text/Section0270.xhtml" />
   </navPoint>
-  <navPoint id="navPoint96">
+  <navPoint id="navPoint101">
     <navLabel>
       <text>271. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0271.xhtml" />
   </navPoint>
-  <navPoint id="navPoint97">
+  <navPoint id="navPoint102">
     <navLabel>
       <text>272. TO DONALD WANDREI</text>
     </navLabel>
     <content src="../Text/Section0272.xhtml" />
   </navPoint>
-  <navPoint id="navPoint98">
+  <navPoint id="navPoint103">
     <navLabel>
       <text>273. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0273.xhtml" />
   </navPoint>
-  <navPoint id="navPoint99">
+  <navPoint id="navPoint104">
     <navLabel>
       <text>274. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0274.xhtml" />
   </navPoint>
-  <navPoint id="navPoint100">
+  <navPoint id="navPoint105">
     <navLabel>
       <text>275. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0275.xhtml" />
   </navPoint>
-  <navPoint id="navPoint101">
+  <navPoint id="navPoint106">
     <navLabel>
       <text>276. TO BERNARD AUSTIN DWYER</text>
     </navLabel>
     <content src="../Text/Section0276.xhtml" />
   </navPoint>
-  <navPoint id="navPoint102">
+  <navPoint id="navPoint107">
     <navLabel>
       <text>277. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0277.xhtml" />
   </navPoint>
-  <navPoint id="navPoint103">
+  <navPoint id="navPoint108">
     <navLabel>
       <text>278. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0278.xhtml" />
   </navPoint>
-  <navPoint id="navPoint104">
+  <navPoint id="navPoint109">
     <navLabel>
       <text>279. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0279.xhtml" />
   </navPoint>
-  <navPoint id="navPoint105">
+  <navPoint id="navPoint110">
     <navLabel>
       <text>280. TO FARNSWORTH WRIGHT</text>
     </navLabel>
     <content src="../Text/Section0280.xhtml" />
   </navPoint>
-  <navPoint id="navPoint106">
+  <navPoint id="navPoint111">
     <navLabel>
-      <text>281. TO JAMES {?F,?} MORTON</text>
+      <text>281. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0281.xhtml" />
   </navPoint>
-  <navPoint id="navPoint107">
+  <navPoint id="navPoint112">
     <navLabel>
       <text>282. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0282.xhtml" />
   </navPoint>
-  <navPoint id="navPoint108">
+  <navPoint id="navPoint113">
     <navLabel>
       <text>283. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0283.xhtml" />
   </navPoint>
-  <navPoint id="navPoint109">
+  <navPoint id="navPoint114">
     <navLabel>
       <text>284. TO FARNSWORTH WRIGHT</text>
     </navLabel>
     <content src="../Text/Section0284.xhtml" />
   </navPoint>
-  <navPoint id="navPoint110">
+  <navPoint id="navPoint115">
     <navLabel>
       <text>285. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0285.xhtml" />
   </navPoint>
-  <navPoint id="navPoint111">
+  <navPoint id="navPoint116">
     <navLabel>
       <text>286. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0286.xhtml" />
   </navPoint>
-  <navPoint id="navPoint112">
+  <navPoint id="navPoint117">
     <navLabel>
       <text>287. TO FARNSWORTH WRIGHT</text>
     </navLabel>
     <content src="../Text/Section0287.xhtml" />
   </navPoint>
-  <navPoint id="navPoint113">
+  <navPoint id="navPoint118">
     <navLabel>
       <text>288. TO MAURICE W. MOE</text>
     </navLabel>
     <content src="../Text/Section0288.xhtml" />
   </navPoint>
-  <navPoint id="navPoint114">
+  <navPoint id="navPoint119">
     <navLabel>
       <text>289. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0289.xhtml" />
   </navPoint>
-  <navPoint id="navPoint115">
+  <navPoint id="navPoint120">
     <navLabel>
       <text>290. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0290.xhtml" />
   </navPoint>
-  <navPoint id="navPoint116">
+  <navPoint id="navPoint121">
     <navLabel>
       <text>291. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0291.xhtml" />
   </navPoint>
-  <navPoint id="navPoint117">
+  <navPoint id="navPoint122">
     <navLabel>
       <text>292. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0292.xhtml" />
   </navPoint>
-  <navPoint id="navPoint118">
+  <navPoint id="navPoint123">
     <navLabel>
       <text>293. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0293.xhtml" />
   </navPoint>
-  <navPoint id="navPoint119">
+  <navPoint id="navPoint124">
     <navLabel>
-      <text>294. TO JAMES {?F,?} MORTON</text>
+      <text>294. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0294.xhtml" />
   </navPoint>
-  <navPoint id="navPoint120">
+  <navPoint id="navPoint125">
     <navLabel>
       <text>295. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0295.xhtml" />
   </navPoint>
-  <navPoint id="navPoint121">
+  <navPoint id="navPoint126">
+    <navLabel>
+      <text>Clark Ashton Smith with some of his sculptures</text>
+    </navLabel>
+    <content src="../Text/PicClarkAshtonSmith.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint127">
     <navLabel>
       <text>296. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0296.xhtml" />
   </navPoint>
-  <navPoint id="navPoint122">
+  <navPoint id="navPoint128">
     <navLabel>
       <text>297. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0297.xhtml" />
   </navPoint>
-  <navPoint id="navPoint123">
+  <navPoint id="navPoint129">
     <navLabel>
       <text>298. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0298.xhtml" />
   </navPoint>
-  <navPoint id="navPoint124">
+  <navPoint id="navPoint130">
     <navLabel>
       <text>299. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0299.xhtml" />
   </navPoint>
-  <navPoint id="navPoint125">
+  <navPoint id="navPoint131">
     <navLabel>
       <text>300. TO WALTER J. COATES</text>
     </navLabel>
     <content src="../Text/Section0300.xhtml" />
   </navPoint>
-  <navPoint id="navPoint126">
+  <navPoint id="navPoint132">
     <navLabel>
       <text>301. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0301.xhtml" />
   </navPoint>
-  <navPoint id="navPoint127">
+  <navPoint id="navPoint133">
     <navLabel>
       <text>302. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0302.xhtml" />
   </navPoint>
-  <navPoint id="navPoint128">
+  <navPoint id="navPoint134">
     <navLabel>
       <text>303. TO BERNARD AUSTIN DWYER</text>
     </navLabel>
     <content src="../Text/Section0303.xhtml" />
   </navPoint>
-  <navPoint id="navPoint129">
+  <navPoint id="navPoint135">
     <navLabel>
       <text>304. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0304.xhtml" />
   </navPoint>
-  <navPoint id="navPoint130">
+  <navPoint id="navPoint136">
     <navLabel>
       <text>305. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0305.xhtml" />
   </navPoint>
-  <navPoint id="navPoint131">
+  <navPoint id="navPoint137">
     <navLabel>
       <text>306. TO DONALD WANDREI</text>
     </navLabel>
     <content src="../Text/Section0306.xhtml" />
   </navPoint>
-  <navPoint id="navPoint132">
+  <navPoint id="navPoint138">
+    <navLabel>
+      <text>Some sculptures by Clark Ashton Smith</text>
+    </navLabel>
+    <content src="../Text/PicSmithSculptures.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint139">
     <navLabel>
       <text>307. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0307.xhtml" />
   </navPoint>
-  <navPoint id="navPoint133">
+  <navPoint id="navPoint140">
     <navLabel>
       <text>308. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0308.xhtml" />
   </navPoint>
-  <navPoint id="navPoint134">
+  <navPoint id="navPoint141">
     <navLabel>
       <text>309. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0309.xhtml" />
   </navPoint>
-  <navPoint id="navPoint135">
+  <navPoint id="navPoint142">
     <navLabel>
       <text>310. TO VINCENT STARRETT</text>
     </navLabel>
     <content src="../Text/Section0310.xhtml" />
   </navPoint>
-  <navPoint id="navPoint136">
+  <navPoint id="navPoint143">
     <navLabel>
       <text>311. TO DONALD WANDREI</text>
     </navLabel>
     <content src="../Text/Section0311.xhtml" />
   </navPoint>
-  <navPoint id="navPoint137">
+  <navPoint id="navPoint144">
     <navLabel>
       <text>312. TO FARNSWORTH WRIGHT</text>
     </navLabel>
     <content src="../Text/Section0312.xhtml" />
   </navPoint>
-  <navPoint id="navPoint138">
+  <navPoint id="navPoint145">
     <navLabel>
       <text>313. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0313.xhtml" />
   </navPoint>
-  <navPoint id="navPoint139">
+  <navPoint id="navPoint146">
     <navLabel>
-      <text>314. TO JAMES {?F,?} MORTON</text>
+      <text>314. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0314.xhtml" />
   </navPoint>
-  <navPoint id="navPoint140">
+  <navPoint id="navPoint147">
     <navLabel>
       <text>315. TO BERNARD AUSTIN DWYER</text>
     </navLabel>
     <content src="../Text/Section0315.xhtml" />
   </navPoint>
-  <navPoint id="navPoint141">
+  <navPoint id="navPoint148">
     <navLabel>
       <text>316. TO VINCENT STARRETT</text>
     </navLabel>
     <content src="../Text/Section0316.xhtml" />
   </navPoint>
-  <navPoint id="navPoint142">
+  <navPoint id="navPoint149">
     <navLabel>
       <text>317. TO DONALD WANDREI</text>
     </navLabel>
     <content src="../Text/Section0317.xhtml" />
   </navPoint>
-  <navPoint id="navPoint143">
+  <navPoint id="navPoint150">
     <navLabel>
       <text>318. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0318.xhtml" />
   </navPoint>
-  <navPoint id="navPoint144">
+  <navPoint id="navPoint151">
     <navLabel>
       <text>319. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0319.xhtml" />
   </navPoint>
-  <navPoint id="navPoint145">
+  <navPoint id="navPoint152">
     <navLabel>
       <text>320. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0320.xhtml" />
   </navPoint>
-  <navPoint id="navPoint146">
+  <navPoint id="navPoint153">
     <navLabel>
       <text>321. TO BERNARD AUSTIN DWYER</text>
     </navLabel>
     <content src="../Text/Section0321.xhtml" />
   </navPoint>
-  <navPoint id="navPoint147">
+  <navPoint id="navPoint154">
     <navLabel>
       <text>322. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0322.xhtml" />
   </navPoint>
-  <navPoint id="navPoint148">
+  <navPoint id="navPoint155">
+    <navLabel>
+      <text>August Derleth</text>
+    </navLabel>
+    <content src="../Text/PicAugustDerleth.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint156">
     <navLabel>
       <text>323. TO DONALD WANDREI</text>
     </navLabel>
     <content src="../Text/Section0323.xhtml" />
   </navPoint>
-  <navPoint id="navPoint149">
+  <navPoint id="navPoint157">
     <navLabel>
       <text>324. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0324.xhtml" />
   </navPoint>
-  <navPoint id="navPoint150">
+  <navPoint id="navPoint158">
     <navLabel>
       <text>325. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0325.xhtml" />
   </navPoint>
-  <navPoint id="navPoint151">
+  <navPoint id="navPoint159">
     <navLabel>
       <text>326. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0326.xhtml" />
   </navPoint>
-  <navPoint id="navPoint152">
+  <navPoint id="navPoint160">
     <navLabel>
       <text>327. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0327.xhtml" />
   </navPoint>
-  <navPoint id="navPoint153">
+  <navPoint id="navPoint161">
     <navLabel>
       <text>328. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0328.xhtml" />
   </navPoint>
-  <navPoint id="navPoint154">
+  <navPoint id="navPoint162">
     <navLabel>
       <text>329. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0329.xhtml" />
   </navPoint>
-  <navPoint id="navPoint155">
+  <navPoint id="navPoint163">
     <navLabel>
       <text>330. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0330.xhtml" />
   </navPoint>
-  <navPoint id="navPoint156">
+  <navPoint id="navPoint164">
     <navLabel>
       <text>331. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0331.xhtml" />
   </navPoint>
-  <navPoint id="navPoint157">
+  <navPoint id="navPoint165">
     <navLabel>
       <text>332. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0332.xhtml" />
   </navPoint>
-  <navPoint id="navPoint158">
+  <navPoint id="navPoint166">
     <navLabel>
       <text>333. TO JAMES F. MORTON</text>
     </navLabel>
     <content src="../Text/Section0333.xhtml" />
   </navPoint>
-  <navPoint id="navPoint159">
+  <navPoint id="navPoint167">
     <navLabel>
       <text>334. TO AUGUST DERLETH</text>
     </navLabel>
     <content src="../Text/Section0334.xhtml" />
   </navPoint>
-  <navPoint id="navPoint160">
+  <navPoint id="navPoint168">
     <navLabel>
       <text>335. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0335.xhtml" />
   </navPoint>
-  <navPoint id="navPoint161">
+  <navPoint id="navPoint169">
     <navLabel>
       <text>336. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0336.xhtml" />
   </navPoint>
-  <navPoint id="navPoint162">
+  <navPoint id="navPoint170">
     <navLabel>
       <text>337. TO FARNSWORTH WRIGHT</text>
     </navLabel>
     <content src="../Text/Section0337.xhtml" />
   </navPoint>
-  <navPoint id="navPoint163">
+  <navPoint id="navPoint171">
     <navLabel>
       <text>338. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0338.xhtml" />
   </navPoint>
-  <navPoint id="navPoint164">
+  <navPoint id="navPoint172">
     <navLabel>
       <text>339. TO JAMES FERDINAND MORTON</text>
     </navLabel>
     <content src="../Text/Section0339.xhtml" />
   </navPoint>
-  <navPoint id="navPoint165">
+  <navPoint id="navPoint173">
     <navLabel>
       <text>340. TO MAURICE W. MOE</text>
     </navLabel>
     <content src="../Text/Section0340.xhtml" />
   </navPoint>
-  <navPoint id="navPoint166">
+  <navPoint id="navPoint174">
     <navLabel>
       <text>341. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0341.xhtml" />
   </navPoint>
-  <navPoint id="navPoint167">
+  <navPoint id="navPoint175">
     <navLabel>
       <text>342. TO FARNSWORTH WRIGHT</text>
     </navLabel>
     <content src="../Text/Section0342.xhtml" />
   </navPoint>
-  <navPoint id="navPoint168">
+  <navPoint id="navPoint176">
     <navLabel>
       <text>343. TO FRANK BELKNAP LONG</text>
     </navLabel>
     <content src="../Text/Section0343.xhtml" />
   </navPoint>
-  <navPoint id="navPoint169">
+  <navPoint id="navPoint177">
     <navLabel>
       <text>344. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0344.xhtml" />
   </navPoint>
-  <navPoint id="navPoint170">
+  <navPoint id="navPoint178">
     <navLabel>
       <text>345. TO MR. HARRIS</text>
     </navLabel>
     <content src="../Text/Section0345.xhtml" />
   </navPoint>
-  <navPoint id="navPoint171">
+  <navPoint id="navPoint179">
+    <navLabel>
+      <text>Samuel Loveman</text>
+    </navLabel>
+    <content src="../Text/PicSamuelLoveman.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint180">
     <navLabel>
       <text>346. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0346.xhtml" />
   </navPoint>
-  <navPoint id="navPoint172">
+  <navPoint id="navPoint181">
     <navLabel>
       <text>347. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0347.xhtml" />
   </navPoint>
-  <navPoint id="navPoint173">
+  <navPoint id="navPoint182">
     <navLabel>
       <text>348. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0348.xhtml" />
   </navPoint>
-  <navPoint id="navPoint174">
+  <navPoint id="navPoint183">
     <navLabel>
       <text>349. TO ZEALIA BROWN REED (BISHOP)</text>
     </navLabel>
     <content src="../Text/Section0349.xhtml" />
   </navPoint>
-  <navPoint id="navPoint175">
+  <navPoint id="navPoint184">
     <navLabel>
       <text>350. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0350.xhtml" />
   </navPoint>
-  <navPoint id="navPoint176">
+  <navPoint id="navPoint185">
     <navLabel>
       <text>351. TO CLARK ASHTON SMITH</text>
     </navLabel>
     <content src="../Text/Section0351.xhtml" />
   </navPoint>
-  <navPoint id="navPoint177">
+  <navPoint id="navPoint186">
     <navLabel>
       <text>352. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0352.xhtml" />
   </navPoint>
-  <navPoint id="navPoint178">
+  <navPoint id="navPoint187">
+    <navLabel>
+      <text>Donald Wandrei, H. P. Lovecraft, and Frank Belknap Long</text>
+    </navLabel>
+    <content src="../Text/PicWandreiLovecraftLong.xhtml" />
+  </navPoint>
+  <navPoint id="navPoint188">
     <navLabel>
       <text>353. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0353.xhtml" />
   </navPoint>
-  <navPoint id="navPoint179">
+  <navPoint id="navPoint189">
     <navLabel>
       <text>354. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0354.xhtml" />
   </navPoint>
-  <navPoint id="navPoint180">
+  <navPoint id="navPoint190">
     <navLabel>
       <text>355. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0355.xhtml" />
   </navPoint>
-  <navPoint id="navPoint181">
+  <navPoint id="navPoint191">
     <navLabel>
       <text>356. TO WILFRED BLANCH TALMAN</text>
     </navLabel>
     <content src="../Text/Section0356.xhtml" />
   </navPoint>
-  <navPoint id="navPoint182">
+  <navPoint id="navPoint192">
     <navLabel>
       <text>357. TO JAMES FERDINAND MORTON</text>
     </navLabel>
     <content src="../Text/Section0357.xhtml" />
   </navPoint>
-  <navPoint id="navPoint183">
+  <navPoint id="navPoint193">
     <navLabel>
       <text>358. TO MISS ELIZABETH TOLDRIDGE</text>
     </navLabel>
     <content src="../Text/Section0358.xhtml" />
   </navPoint>
-  <navPoint id="navPoint184">
+  <navPoint id="navPoint194">
     <navLabel>
       <text>359. TO AUGUST DERLETH</text>
     </navLabel>
