@@ -221,6 +221,9 @@
     <item id="Section0357.xhtml" href="Text/Section0357.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0358.xhtml" href="Text/Section0358.xhtml" media-type="application/xhtml+xml"/>
     <item id="Section0359.xhtml" href="Text/Section0359.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackFlap.xhtml" href="Text/BackFlap.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackCoverAnnotation.xhtml" href="Text/BackCoverAnnotation.xhtml" media-type="application/xhtml+xml"/>
+    <item id="BackCover.xhtml" href="Text/BackCover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="img01_cover.jpg" href="Images/01_cover.jpg" media-type="image/jpeg" properties="cover-image"/>
     <item id="img02_arkham_house_logo.png" href="Images/02_arkham_house_logo.png" media-type="image/png"/>
     <item id="img03_frontispiece_four_views.jpg" href="Images/03_frontispiece_four_views.jpg" media-type="image/jpeg"/>
@@ -233,6 +236,7 @@
     <item id="img10_august_derleth.jpg" href="Images/10_august_derleth.jpg" media-type="image/jpeg"/>
     <item id="img11_samuel_loveman.jpg" href="Images/11_samuel_loveman.jpg" media-type="image/jpeg"/>
     <item id="img12_wandrei_lovecraft_long.jpg" href="Images/12_wandrei_lovecraft_long.jpg" media-type="image/jpeg"/>
+    <item id="img13_back_cover.jpg" href="Images/13_back_cover.jpg" media-type="image/jpeg"/>
     <item id="FrontFlap.xhtml" href="Text/FrontFlap.xhtml" media-type="application/xhtml+xml"/>
     <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     <item id="Frontispiece.xhtml" href="Text/Frontispiece.xhtml" media-type="application/xhtml+xml" properties="svg"/>
@@ -447,6 +451,9 @@
     <itemref idref="Section0357.xhtml"/>
     <itemref idref="Section0358.xhtml"/>
     <itemref idref="Section0359.xhtml"/>
+    <itemref idref="BackFlap.xhtml"/>
+    <itemref idref="BackCoverAnnotation.xhtml"/>
+    <itemref idref="BackCover.xhtml"/>
     <itemref idref="nav.xhtml" linear="no"/>
   </spine>
   <guide>
