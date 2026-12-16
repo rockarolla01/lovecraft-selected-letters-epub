@@ -6,7 +6,7 @@
 # so two builds of one release are byte-identical.
 
 version = "1.0.0"
-date = "2026-12-13"
+date = "2026-12-16"
 
 # The default edition's BookId is the one in src/OEBPS/content.opf. Each other edition has its
 # own, fixed for good: never change it, or reading apps take a new version for another book.
@@ -16,5 +16,5 @@ book_id = "urn:uuid:68e72e51-cd0c-5e00-87e1-2e757716a6ea"
 # Newest first. A record for the repository; the book shows only the version and date.
 [[changelog]]
 version = "1.0.0"
-date = "2026-12-13"
+date = "2026-12-16"
 changes = ["First release."]
