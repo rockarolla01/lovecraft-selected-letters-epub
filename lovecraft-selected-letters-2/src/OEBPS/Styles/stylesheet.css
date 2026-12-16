@@ -81,7 +81,7 @@ p.colophonLogo {
 ol.contentLettersList {
   margin-top: 0em;
   list-style-position: outside;
-  padding-left: 3em; /* room for 3-digit numbers; the default 40px is fixed and too narrow */
+  padding-left: 2.3em; /* room for 3-digit numbers; the default 40px is fixed and too narrow */
 }
 ol.contentLettersList > li {
   padding-left: 0.5em;
