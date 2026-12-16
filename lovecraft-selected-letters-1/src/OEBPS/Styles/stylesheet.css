@@ -326,10 +326,12 @@ p.letterSignatureLeftmost {
   text-indent:0;
   text-align: start;
 }
-p.letterSignatureAlignedLeft {
-  text-indent:0;
-  text-align: start;
-  margin-left: 55%;
+/* signature block like p.letterHeading: shrink-to-fit box against the right margin,
+   lines left-aligned inside (letter 26); its lines are p.letterSignatureLeftmost */
+div.signatureRightBlock {
+  display: table;
+  margin-left: auto;
+  margin-right: 0;
 }
 p.letterSignatureParagraph {
   text-indent: 1.2em;

@@ -51,8 +51,11 @@ Generated volumes must match this structure.
 - The salutation is a single `<p class="letterSalutation">`; a multi-line salutation uses `<br/>`
   (as the heading does), not several paragraphs, because each `letterSalutation` gets a 0.3em top margin.
 - Signature lines step right-to-left: `letterSignature1` (flush right), `2` (margin-right 2em), `3` (5em),
-  plus `letterSignature3center`, `letterSignatureAlignedLeft`, `letterSignatureLeftmost`, `signatureDate`,
+  plus `letterSignature3center`, `letterSignatureLeftmost`, `signatureDate`,
   and per-line inline `margin-right` where the print layout needs it.
+  A signature whose lines are left-aligned with each other (letters 26, 102, 177) uses
+  `<div class="signature signatureRightBlock">` with `letterSignatureLeftmost` lines: like `letterHeading`,
+  a shrink-to-fit box flush with the right margin.
 - Omitted passages: `<p>. . . . .</p>`, or a leading `. . . . .` at the start of a paragraph.
 - Section break: `<p class="dinkus">* * * * *</p>`.
 - Verse: `div.poemLeft` / `poemLeftWide` / `poemDefault`, `poemNarrow`, `poemNewStanza`,
