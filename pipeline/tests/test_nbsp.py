@@ -81,10 +81,10 @@ class Numeral(Case):
 
     def test_one_letter_numeral(self):
         self.check("change a George V for a Richard", "change a George~V for a Richard")
-        self.check("disabled—Class V Div. G. without", "disabled—Class~V Div. G. without")
+        self.check("disabled—Class V Div. G. without", "disabled—Class~V Div.~G. without")
         # before a sentence word "V." is a numeral, not an initial
         self.check("subject of H.~M.~George V. In early", "subject of H.~M.~George~V. In early")
-        self.check("myself in Class V. Div. G.—totally", "myself in Class~V. Div. G.—totally")
+        self.check("myself in Class V. Div. G.—totally", "myself in Class~V. Div.~G.—totally")
 
     def test_v_as_middle_initial(self):
         self.check("with Winifred V. Jackson; the", "with Winifred V.~Jackson; the")
@@ -120,7 +120,7 @@ class MiddleInitial(Case):
         self.check("the works of A. Conan Doyle being", "the works of A.~Conan Doyle being")
 
     def test_contents_upper_case(self):
-        self.check("JAMES F. MORTON / FEBRUARY 10, 1923", "JAMES F.~MORTON / FEBRUARY 10, 1923")
+        self.check("JAMES F. MORTON / FEBRUARY 10, 1923", "JAMES F.~MORTON / FEBRUARY~10, 1923")
 
     def test_roman_names(self):
         self.check("Romans such as M. Tullius Cicero, T. Pomponius Atticus",
@@ -168,7 +168,7 @@ class Title(Case):
 
     def test_upper_case_title(self):
         self.check("MRS. ANNE TILLERY RENSHAW / AUGUST", "MRS.~ANNE TILLERY RENSHAW / AUGUST")
-        self.check("MRS. F. C. CLARK / MARCH 18, 1924", "MRS.~F.~C.~CLARK / MARCH 18, 1924")
+        self.check("MRS. F. C. CLARK / MARCH 18, 1924", "MRS.~F.~C.~CLARK / MARCH~18, 1924")
 
 
 class Saint(Case):
@@ -220,6 +220,36 @@ class Number(Case):
         self.check("Van Long at 9 a. m. sharp.", "Van Long at 9~a.~m. sharp.")
 
 
+class Label(Case):
+    def test_division_letter(self):
+        self.check("myself in Class~V. Div. G.—totally", "myself in Class~V. Div.~G.—totally")
+        self.check("disabled—Class~V Div. G. without", "disabled—Class~V Div.~G. without")
+
+    def test_label_before_word_untouched(self):
+        self.unchanged("the Ch. Street house")
+
+
+class Date(Case):
+    def test_month_and_day(self):
+        self.check("my commission expires July 52nd", "my commission expires July~52nd")
+        self.check("on Sunday, May 24, thieves", "on Sunday, May~24, thieves")
+
+    def test_abbreviated_month(self):
+        self.check("On Dec. 31st the last", "On Dec.~31st the last")
+        self.check("at nine a. m. of Aug. 20, 1890 that", "at nine a.~m. of Aug.~20, 1890 that")
+        self.check("(Jan. 22.)", "(Jan.~22.)")
+
+    def test_contents_capitals_year_stays_breakable(self):
+        self.check("JAMES F. MORTON / FEBRUARY 10, 1923", "JAMES F.~MORTON / FEBRUARY~10, 1923")
+
+    def test_month_without_day_untouched(self):
+        self.unchanged("in May 1923 we went")
+        self.unchanged("March 1915 and later")
+
+    def test_modal_may_untouched(self):
+        self.unchanged("it may 5 times")
+
+
 class Dots(Case):
     def test_short_run_joined_to_word(self):
         self.check("but thou and Galpinius! . . .", "but thou and Galpinius!~.~.~.")
@@ -256,6 +286,10 @@ class Skipped(unittest.TestCase):
                     '<p class="letterSalutation">R. St. John, Viscount Bolinbusted</p></div>'
                     '<div class="signature"><p class="letterSignature1">H. P. Lovecraft</p>'
                     '<p class="letterSignature2">Edw. Softly</p></div>')
+        self.assertEqual(nbsp.process(html, "Test.xhtml", defaultdict(list)), html)
+
+    def test_signature_date(self):
+        html = page('<p class="signatureDate">July 52nd, 1923</p>')
         self.assertEqual(nbsp.process(html, "Test.xhtml", defaultdict(list)), html)
 
     def test_signature_class_on_paragraph(self):

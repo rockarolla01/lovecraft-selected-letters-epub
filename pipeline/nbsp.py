@@ -27,6 +27,9 @@ Rules (each space found is reported under its rule):
              "street, kept"). NOT_STREET words (And, Bishop, ...) before St. don't count as street names.
              St. at the start of a text node (word before it unknown) is listed as "saint?" and kept
   number     No. / Nos. / Vol. / p. / pp. -> a number; a number -> a.m. / p.m.; inside "a. m."
+  label      Div. / Sec. / Ch. / Art. / Pl. / Fig. -> a single letter or a number: "Class V. Div.&#160;G."
+  date       a month (full, abbreviated, in capitals) -> the day: "July&#160;52nd", "Aug.&#160;20th",
+             "FEBRUARY&#160;10, 1923". The space before the year stays ordinary
   dots       inside a dot run of up to MAX_DOTS dots (". . ."), and between a word and a dot run that
              follows it, so a line never starts with stray dots. Longer runs keep normal spaces: a long
              unbreakable run could not fit a narrow screen
@@ -43,7 +46,7 @@ NBSP = " "
 MAX_DOTS = 5
 TOKEN = re.compile(r"(<[^>]*>)")
 SKIP_FILES = {"nav.xhtml", "cover.xhtml", "BackCover.xhtml"}
-SKIP_CLASS = re.compile(r'class="[^"]*\b(letterHeadingsBlock|signature|letterHeading|letterSignature\w*)\b')
+SKIP_CLASS = re.compile(r'class="[^"]*\b(letterHeadingsBlock|signature|signatureDate|letterHeading|letterSignature\w*)\b')
 SKIP_TAG = {"h1", "title", "head"}
 # abbreviations that are not a person's initials, so the next capitalised word usually starts a new
 # sentence or a new name: places, degrees, railways
@@ -61,6 +64,10 @@ INITIAL_CHAIN = re.compile(r"(?<![\w’])((?:[A-Z]\. )+[A-Z]\.)(?:( )(?=" + WORD
 TITLE = re.compile(r"(?<![\w’])(" + TITLES + r"|" + TITLES.upper() + r")\.( )(?=" + WORD + r"|[A-Z]\.)")
 NUMBER_BEFORE = re.compile(r"(?<![\w’])(No|Nos|Vol|Vols|p|pp)\.( )(?=[\dIVXLC]+\b)")
 NUMBER_AFTER = re.compile(r"(\d)( )(?=[ap]\.\s?m\.)")
+LABEL = re.compile(r"(?<![\w’])(Div|Sec|Ch|Art|Pl|Fig)\.( )(?=(?:[A-Z]|\d+)\.?(?![\w’]))")
+MONTHS = ("January|February|March|April|May|June|July|August|September|October|November|December|"
+          "Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec|Janr|Febr|Septr|Octr|Novr|Decr")
+DATE = re.compile(r"(?<![\w’])(?:" + MONTHS + "|" + MONTHS.upper() + r")\.?( )(?=\d{1,2}(?:st|nd|rd|th|d)?(?![\w’]))")
 AM_PM = re.compile(r"(?<![\w’])[ap]\.( )(?=m\.)")  # "a. m."
 # words that start a sentence (or are Latin/function words), never a forename or surname
 SENTENCE_WORDS = {"In", "However", "The", "It", "This", "That", "These", "Those", "There", "Then", "Thus",
@@ -129,6 +136,10 @@ def spaces(text):
         hits.append((m.start(2), "number"))
     for m in AM_PM.finditer(text):
         hits.append((m.start(1), "number"))
+    for m in LABEL.finditer(text):
+        hits.append((m.start(2), "label"))
+    for m in DATE.finditer(text):
+        hits.append((m.start(1), "date"))
     for m in DOT_RUN.finditer(text):
         run = m.group(0)
         # punctuation after the run stays with it (Chicago): ". . . ?", ". . . . ,"; not ” ) ] (no space there)
@@ -145,7 +156,7 @@ def spaces(text):
     return hits
 
 
-CHANGE = {"initials", "middle", "forename", "numeral", "ampersand", "surname", "title", "saint", "number", "dots", "dots punct"}
+CHANGE = {"initials", "middle", "forename", "numeral", "ampersand", "surname", "title", "saint", "number", "label", "date", "dots", "dots punct"}
 
 
 def process(html, name, report):
@@ -207,7 +218,7 @@ def main():
             if a.write:
                 with open(path, "w", encoding="utf-8", newline="") as f:
                     f.write(new)
-    order = ["initials", "middle", "forename", "numeral", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots punct", "dots (long run, kept)"]
+    order = ["initials", "middle", "forename", "numeral", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "label", "date", "dots", "dots punct", "dots (long run, kept)"]
     for rule in order:
         hits = report.get(rule, [])
         print(f"\n## {rule}: {len(hits)}")
