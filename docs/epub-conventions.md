@@ -9,8 +9,8 @@ Generated volumes must match this structure.
   (`SectionNNNN` = letter number; in Vol. 2 the numbering continues from 179),
   `Colophon` (the printer's note, after the last letter as in print), `ErrataCorrected`, `ErrataUncorrected`, `EbookInfo` ("About this e-book": version, date and edition,
   filled in by release builds; `docs/editions.md`), back matter (`BackFlap`, `BackCoverAnnotation`, `BackCover`), `nav.xhtml`.
-  Jacket pages have no heading; their `<title>`s are `Front Flap Annotation` (`FrontFlap`),
-  `Back Flap Annotation` (`BackFlap`) and `Back Cover Annotation` (`BackCoverAnnotation`), the same in every volume.
+  Jacket pages have no heading; their `<title>`s are `Front flap annotation` (`FrontFlap`),
+  `Back flap annotation` (`BackFlap`) and `Back cover annotation` (`BackCoverAnnotation`), the same in every volume.
 - `OEBPS/ncx/toc.ncx`: generated from `nav.xhtml` by `pipeline/gen_ncx.py`.
 - `OEBPS/Styles/stylesheet.css` (main), `sgc-nav.css` (hides the landmarks and page-list navs).
 - `OEBPS/Fonts/`: `GravitasOne.ttf` (title page, front-matter headings, initials; embedded unmodified because

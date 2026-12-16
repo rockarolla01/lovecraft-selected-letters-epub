@@ -458,7 +458,7 @@ This first volume of the Lovecraft letters begins in 1911, when Lovecraft was 21
     <itemref idref="nav.xhtml" linear="no"/>
   </spine>
   <guide>
-    <reference type="toc" title="Table of Contents" href="Text/nav.xhtml#toc"/>
+    <reference type="toc" title="Table of contents" href="Text/nav.xhtml#toc"/>
     <reference type="cover" title="Cover" href="Text/cover.xhtml"/>
   </guide>
 </package>

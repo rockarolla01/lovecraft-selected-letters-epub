@@ -341,13 +341,13 @@ def render_nav(items):
 
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en" xml:lang="en">
 <head>
-  <title>ePub NAV</title>
+  <title>Navigation</title>
   <meta charset="utf-8"/>
   <link href="../Styles/sgc-nav.css" rel="stylesheet" type="text/css"/>
 </head>
 <body epub:type="frontmatter">
   <nav epub:type="toc" id="toc" role="doc-toc">
-    <h1>Table of Contents</h1>
+    <h1>Table of contents</h1>
     <ol>
 {lis}
     </ol>
@@ -356,7 +356,7 @@ def render_nav(items):
     <h1>Landmarks</h1>
     <ol>
       <li>
-        <a epub:type="toc" href="#toc">Table of Contents</a>
+        <a epub:type="toc" href="#toc">Table of contents</a>
       </li>
     </ol>
   </nav>
@@ -455,7 +455,7 @@ def main():
     write("Contents.xhtml", render_contents(draft, nums))
     write("Illustrations.xhtml", render_illustrations(draft))
     write("Preface.xhtml", render_preface(draft))
-    nav = [("Contents.xhtml", "CONTENTS"), ("Illustrations.xhtml", "ILLUSTRATIONS"), ("Preface.xhtml", "PREFACE")]
+    nav = [("Contents.xhtml", "Contents"), ("Illustrations.xhtml", "Illustrations"), ("Preface.xhtml", "Preface")]
     for L in letters:
         name = f"Section{L['num']:04d}.xhtml"
         write(name, render_letter(L))
