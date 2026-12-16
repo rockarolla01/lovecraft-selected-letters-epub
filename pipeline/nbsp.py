@@ -7,6 +7,7 @@ signatures, <h1>/<title>, nav.xhtml and the jacket/cover pages are skipped (shor
 Rules (each space found is reported under its rule):
 
   initials   between initials: "H. P.", "R. I.", "U. S. A."
+  ampersand  around "&" between initials: "N. Y. N. H. & H.", "N. Y. C. & H. R."
   surname    last initial -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
              Not after a place abbreviation (R. I., N. Y., ...) or a lone "I.", which usually end a sentence
   title      Mr. Mrs. Dr. Prof. ... (also MRS. etc.) -> the next capitalised word or initial
@@ -49,6 +50,7 @@ TITLE = re.compile(r"(?<![\w’])(" + TITLES + r"|" + TITLES.upper() + r")\.( )(
 NUMBER_BEFORE = re.compile(r"(?<![\w’])(No|Nos|Vol|Vols|p|pp)\.( )(?=[\dIVXLC]+\b)")
 NUMBER_AFTER = re.compile(r"(\d)( )(?=[ap]\.\s?m\.)")
 AM_PM = re.compile(r"(?<![\w’])[ap]\.( )(?=m\.)")  # "a. m."
+AMPERSAND = re.compile(r"(?<![\w’])[A-Z]\.( )&amp;( )(?=[A-Z]\.)")
 DOT_RUN = re.compile(r"(?<!\.)\.(?: \.)+(?!\.)")
 
 
@@ -64,6 +66,8 @@ def spaces(text):
         if m.group(2):
             if chain not in PLACES:
                 hits.append((m.start(2), "surname"))
+    for m in AMPERSAND.finditer(text):
+        hits += [(m.start(1), "ampersand"), (m.start(2), "ampersand")]
     for m in TITLE.finditer(text):
         if m.group(1) not in ("St", "ST"):
             hits.append((m.start(2), "title"))
@@ -96,7 +100,7 @@ def spaces(text):
     return hits
 
 
-CHANGE = {"initials", "surname", "title", "saint", "number", "dots"}
+CHANGE = {"initials", "ampersand", "surname", "title", "saint", "number", "dots"}
 
 
 def process(html, name, report):
@@ -158,7 +162,7 @@ def main():
             if a.write:
                 with open(path, "w", encoding="utf-8", newline="") as f:
                     f.write(new)
-    order = ["initials", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots (long run, kept)"]
+    order = ["initials", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots (long run, kept)"]
     for rule in order:
         hits = report.get(rule, [])
         print(f"\n## {rule}: {len(hits)}")
