@@ -10,6 +10,7 @@ Rules (each space found is reported under its rule):
   middle     a single middle initial -> the surname: "James F.&#160;Morton". The space after the first
              name stays ordinary (a whole word may end a line). Not when the next word starts a sentence
              (George V. In ...)
+  forename   an abbreviated first name -> the surname: "Geo.&#160;Schilling", "Chas.&#160;Dickens"
   ampersand  around "&" between initials: "N. Y. N. H. & H.", "N. Y. C. & H. R."
   surname    last initial -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
              Not after a place abbreviation (R. I., N. Y., ...) or a lone "I.", which usually end a sentence
@@ -60,6 +61,8 @@ SENTENCE_WORDS = {"In", "However", "The", "It", "This", "That", "These", "Those"
                   "Not", "No", "Yes", "Now", "He", "She", "We", "They", "You", "I", "My", "His", "Her", "Our",
                   "What", "When", "Where", "Which", "Who", "Why", "How", "Vivat", "Div", "Capital", "Class"}
 MIDDLE = re.compile(r"(?<![\w’.])([A-Z][a-z’]+)( )([A-Z])\.( )(?=([A-Z][\w’-]+))")
+FORENAMES = r"Geo|Wm|Chas|Thos|Jas|Jno|Saml|Benj|Robt|Edw|Jos|Danl|Richd|Fredk|Nathl|Alexr|Wilfd"
+FORENAME = re.compile(r"(?<![\w’])(" + FORENAMES + r")\.( )(?=" + WORD + ")")
 AMPERSAND = re.compile(r"(?<![\w’])[A-Z]\.( )&amp;( )(?=[A-Z]\.)")
 # dots separated by spaces or (after an earlier run of this script) by &#160;
 DOT_RUN = re.compile(r"(?<!\.)\.(?:(?: |&#160;)\.)+(?!\.)")
@@ -81,6 +84,8 @@ def spaces(text):
         if m.group(5) in SENTENCE_WORDS:
             continue
         hits.append((m.start(4), "middle"))
+    for m in FORENAME.finditer(text):
+        hits.append((m.start(2), "forename"))
     for m in AMPERSAND.finditer(text):
         hits += [(m.start(1), "ampersand"), (m.start(2), "ampersand")]
     for m in TITLE.finditer(text):
@@ -118,7 +123,7 @@ def spaces(text):
     return hits
 
 
-CHANGE = {"initials", "middle", "ampersand", "surname", "title", "saint", "number", "dots", "dots punct"}
+CHANGE = {"initials", "middle", "forename", "ampersand", "surname", "title", "saint", "number", "dots", "dots punct"}
 
 
 def process(html, name, report):
@@ -180,7 +185,7 @@ def main():
             if a.write:
                 with open(path, "w", encoding="utf-8", newline="") as f:
                     f.write(new)
-    order = ["initials", "middle", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots punct", "dots (long run, kept)"]
+    order = ["initials", "middle", "forename", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots punct", "dots (long run, kept)"]
     for rule in order:
         hits = report.get(rule, [])
         print(f"\n## {rule}: {len(hits)}")
