@@ -22,3 +22,8 @@ Notes on misprints not yet written up as entries on the errata pages (`ErrataCor
 ### Illustrations
 
 - Page xx (list) and the plate facing p. 201: Some sculptures <b>of</b> Clark Ashton Smith (list) vs. Some sculptures <b>by</b> Clark Ashton Smith (plate caption). Left as printed in both; probably no entry needed.
+
+### Letters 335, 336
+
+- Page 249 (letter 335): their congeners (E. E. <b>Cumings</b>, Hart Crane, Aldous Huxley ⇒ <i>perhaps "Cummings"</i>
+  <p class="errataNote">Letter 336 (page 251) has "E. E. Cummings", and letter 340 has "cummings" in verse. Check the scan: misprint, Lovecraft's own slip, or a transcription error.</p>

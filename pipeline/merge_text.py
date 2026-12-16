@@ -6,7 +6,7 @@ Usage:
 
 Files are taken in reading order from the OPF <spine> (only XHTML documents; the OPF, NCX,
 CSS, images and fonts are skipped). Each block element (p, h1, li, div, ...) becomes its own
-line, <br/> becomes a line break, entities are decoded (&amp; -> &, &#160; -> no-break space),
+line, <br/> becomes a line break, entities are decoded (&amp; -> &), no-break spaces (&#160;) become plain spaces,
 runs of whitespace inside a block are collapsed, and files are separated by a blank line.
 With --markers, each file starts with a "===== Text/Section0010.xhtml =====" line, so a hit
 can be traced back to its source file. Use it for reading, word counts, spell-checking or
@@ -51,7 +51,7 @@ class TextExtractor(HTMLParser):
         self.skip = 0        # depth inside SKIP elements
 
     def flush(self):
-        line = re.sub(r"[ \t\r\n]+", " ", "".join(self.cur)).strip(" ")
+        line = re.sub(r"[ \t\r\n\u00a0]+", " ", "".join(self.cur)).strip(" ")
         if line:
             self.lines.append(line)
         self.cur = []
