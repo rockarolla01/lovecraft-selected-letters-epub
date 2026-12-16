@@ -305,6 +305,41 @@ class Skipped(unittest.TestCase):
         self.assertEqual(out, 'see <a href="Section0003.xhtml#page8">Page 8</a> of Mr.~Moe')
 
 
+class PageAnchor(Case):
+    """Text split by an empty page anchor is checked as one string; the anchor stays where it is."""
+
+    def test_initials_split_by_anchor(self):
+        self.check('and where H. R. <a id="page331"></a>H. the Prince of Wales',
+                   'and where H.~R.~<a id="page331"></a>H. the Prince of Wales')
+        self.check('to you and A. E. P. <a id="page321"></a>G. sundry phases',
+                   'to you and A.~E.~P.~<a id="page321"></a>G. sundry phases')
+
+    def test_space_after_anchor(self):
+        self.check('in Providence, R. <a id="page12"></a>I. For it has',
+                   'in Providence, R.~<a id="page12"></a>I. For it has')
+        self.check('a call from Mr. <a id="page40"></a>W. Paul Cook',
+                   'a call from Mr.~<a id="page40"></a>W.~Paul Cook')
+
+    def test_dots_split_by_anchor(self):
+        self.check('Galpinius! . <a id="page9"></a>. . Then', 'Galpinius!~.~<a id="page9"></a>.~. Then')
+
+    def test_several_anchors(self):
+        self.check('H. <a id="page1"></a>P. <a id="page2"></a>Lovecraft',
+                   'H.~<a id="page1"></a>P.~<a id="page2"></a>Lovecraft')
+
+    def test_self_closing_anchor(self):
+        self.check('where H. R. <a id="page331"/>H. the Prince', 'where H.~R.~<a id="page331"/>H. the Prince')
+
+    def test_other_links_not_seen_through(self):
+        # only empty page anchors are transparent; a link with text is a boundary as before
+        self.unchanged('Mr. <a href="Section0003.xhtml">Moe</a> came')
+
+    def test_anchor_into_skipped_element_not_joined(self):
+        html = page('<p>at the end of the page R. </p><a id="page9"></a>'
+                    '<div class="signature"><p class="letterSignature1">I. Smith</p></div>')
+        self.assertEqual(nbsp.process(html, "Test.xhtml", defaultdict(list)), html)
+
+
 class Idempotent(unittest.TestCase):
     TEXT = ("I respect James F. Morton, Jr. . . . Mr. W. Paul Cook of N. Y. N. H. &amp; H. at 9 a. m. "
             "from St. Augustine, and Geo. Schilling; MRS. F. C. CLARK. Or who knows . . . ? "

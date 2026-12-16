@@ -159,10 +159,25 @@ def spaces(text):
 CHANGE = {"initials", "middle", "forename", "numeral", "ampersand", "surname", "title", "saint", "number", "label", "date", "dots", "dots punct"}
 
 
+PAGE_ANCHOR_OPEN = re.compile(r'<a id="page\w+"\s*>$')
+PAGE_ANCHOR_SELF = re.compile(r'<a id="page\w+"\s*/>$')
+
+
+def page_anchor_after(parts, k):
+    """If an empty page anchor follows the text part k, the index of the text part after it, else None.
+    TOKEN.split alternates text (even) and tags (odd): text, <a id="pageN">, "", </a>, text."""
+    if k + 3 < len(parts) and PAGE_ANCHOR_OPEN.match(parts[k + 1]) and parts[k + 2] == "" and parts[k + 3] == "</a>":
+        return k + 4 if k + 4 < len(parts) else None
+    if k + 1 < len(parts) and PAGE_ANCHOR_SELF.match(parts[k + 1]):
+        return k + 2 if k + 2 < len(parts) else None
+    return None
+
+
 def process(html, name, report):
     parts = TOKEN.split(html)
     stack = []  # (tag, skip)
     in_body = False
+    ok = [False] * len(parts)  # text parts to check: inside <body>, not in a skipped element
     for k, part in enumerate(parts):
         if k % 2:
             m = re.match(r"<(/?)([\w:]+)", part)
@@ -181,19 +196,35 @@ def process(html, name, report):
                 skip = tag in SKIP_TAG or bool(SKIP_CLASS.search(part)) or (bool(stack) and stack[-1][1])
                 stack.append((tag, skip))
             continue
-        if not in_body or (stack and stack[-1][1]) or not part.strip():
+        ok[k] = in_body and not (stack and stack[-1][1])
+
+    # Text parts separated only by empty page anchors are checked as one string ("H. R. <a id="page331"></a>H."),
+    # so a space next to an anchor is seen; each no-break space is written back into the part it came from.
+    chars = {}
+    k = 0
+    while k < len(parts):
+        if k % 2 or not ok[k]:
+            k += 1
             continue
-        hits = spaces(part)
-        if not hits:
+        group = [k]
+        nxt = page_anchor_after(parts, k)
+        while nxt is not None and ok[nxt]:
+            group.append(nxt)
+            nxt = page_anchor_after(parts, nxt)
+        k = group[-1] + 1
+        joined = "".join(parts[g] for g in group)
+        if not joined.strip():
             continue
-        chars = list(part)
-        for i, rule in sorted(set(hits)):
-            a = part[max(0, i - 30):i].replace("\n", " ")
-            b = part[i + 1:i + 31].replace("\n", " ")
+        owner = [(g, off) for g in group for off in range(len(parts[g]))]
+        for i, rule in sorted(set(spaces(joined))):
+            a = joined[max(0, i - 30):i].replace("\n", " ")
+            b = joined[i + 1:i + 31].replace("\n", " ")
             report[rule].append(f"{name}: {a}[_]{b}")
             if rule in CHANGE:
-                chars[i] = "&#160;"
-        parts[k] = "".join(chars)
+                g, off = owner[i]
+                chars.setdefault(g, list(parts[g]))[off] = "&#160;"
+    for g, cs in chars.items():
+        parts[g] = "".join(cs)
     return "".join(parts)
 
 
