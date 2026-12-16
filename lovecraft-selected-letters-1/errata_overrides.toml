@@ -64,5 +64,10 @@ places = [{ file = "Section0070.xhtml", corrected = "Pope was tiny", printed = "
 # printed without the closing quote (scan p. 217); the note "also closing quote added" is not derivable
 places = [{ file = "Section0126.xhtml", corrected = "“Gorgeous be thy brother”", printed = "“Gorgeous be they brother" }]
 
+[letter151-quote]
+# printed with a closing quote for the opening one (scan p. 271); places/entry matching ignores quote direction, so a raw replace is needed
+replace = [["Tuscan—“G.", "Tuscan—”G."]]
+expected = 1
+
 [letter77-period]
 places = [{ file = "Section0077.xhtml", corrected = "for his own province.", printed = "for his own province" }]
