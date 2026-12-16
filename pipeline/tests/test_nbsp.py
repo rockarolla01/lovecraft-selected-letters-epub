@@ -122,6 +122,10 @@ class Forename(Case):
         self.check("the publisher Wm. Goddard, whose", "the publisher Wm.~Goddard, whose")
         self.check("(for Saml. Fraunces’ painting", "(for Saml.~Fraunces’ painting")
 
+    def test_abbreviated_first_name_before_initial(self):
+        self.check("To the Rev.~Jas. T.~Pyke—United", "To the Rev.~Jas.~T.~Pyke—United")
+        self.check("my main standby is Robt. B. Thomas’s old", "my main standby is Robt.~B.~Thomas’s old")
+
 
 class Title(Case):
     def test_titles(self):

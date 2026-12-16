@@ -12,7 +12,8 @@ Rules (each space found is reported under its rule):
              initial and between full words stays ordinary (a whole word may end a line). Not when the next
              word starts a sentence (George V. In ...), not for "I." (the pronoun ends sentences), not
              inside a chain of initials (H. P.: the "surname" rule)
-  forename   an abbreviated first name -> the surname: "Geo.&#160;Schilling", "Chas.&#160;Dickens"
+  forename   an abbreviated first name -> the surname or an initial: "Geo.&#160;Schilling",
+             "Jas.&#160;T.&#160;Pyke"
   ampersand  around "&" between initials: "N. Y. N. H. & H.", "N. Y. C. & H. R."
   surname    last initial of a chain -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
              Not after a place or degree abbreviation (R. I., N. Y., M. D., ...), which usually ends a sentence
@@ -65,7 +66,7 @@ SENTENCE_WORDS = {"In", "However", "The", "It", "This", "That", "These", "Those"
 MIDDLE = re.compile(r"(?<![\w’.])([A-HJ-Z])\.( )(?=([A-Z][\w’-]*))")
 CHAIN_BEFORE = re.compile(r"(?<![\w’])[A-Z]\.(?: |&#160;)$")
 FORENAMES = r"Geo|Wm|Chas|Thos|Jas|Jno|Saml|Benj|Robt|Edw|Jos|Danl|Richd|Fredk|Nathl|Alexr|Wilfd"
-FORENAME = re.compile(r"(?<![\w’])(" + FORENAMES + r")\.( )(?=" + WORD + ")")
+FORENAME = re.compile(r"(?<![\w’])(" + FORENAMES + r")\.( )(?=" + WORD + r"|[A-Z]\.)")
 AMPERSAND = re.compile(r"(?<![\w’])[A-Z]\.( )&amp;( )(?=[A-Z]\.)")
 # dots separated by spaces or (after an earlier run of this script) by &#160;
 DOT_RUN = re.compile(r"(?<!\.)\.(?:(?: |&#160;)\.)+(?!\.)")
