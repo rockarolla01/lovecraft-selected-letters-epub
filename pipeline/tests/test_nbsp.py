@@ -239,6 +239,11 @@ class Date(Case):
         self.check("at nine a. m. of Aug. 20, 1890 that", "at nine a.~m. of Aug.~20, 1890 that")
         self.check("(Jan. 22.)", "(Jan.~22.)")
 
+    def test_lovecraft_month_forms(self):
+        self.check("here at the McNeiler on Jany. 13th! My", "here at the McNeiler on Jany.~13th! My")
+        self.check("your letter of Feby. 3, 1918", "your letter of Feby.~3, 1918")
+        self.check("since Octbr. 12 last", "since Octbr.~12 last")
+
     def test_contents_capitals_year_stays_breakable(self):
         self.check("JAMES F. MORTON / FEBRUARY 10, 1923", "JAMES F.~MORTON / FEBRUARY~10, 1923")
 

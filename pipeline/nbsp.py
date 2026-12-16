@@ -66,7 +66,9 @@ NUMBER_BEFORE = re.compile(r"(?<![\w’])(No|Nos|Vol|Vols|p|pp)\.( )(?=[\dIVXLC]
 NUMBER_AFTER = re.compile(r"(\d)( )(?=[ap]\.\s?m\.)")
 LABEL = re.compile(r"(?<![\w’])(Div|Sec|Ch|Art|Pl|Fig)\.( )(?=(?:[A-Z]|\d+)\.?(?![\w’]))")
 MONTHS = ("January|February|March|April|May|June|July|August|September|October|November|December|"
-          "Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec|Janr|Febr|Septr|Octr|Novr|Decr")
+          "Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec|Janr|Febr|Septr|Octr|Novr|Decr|"
+          # Lovecraft's own forms
+          "Jany|Feby|Apl|Augt|Septbr|Octbr|Novbr|Decbr")
 DATE = re.compile(r"(?<![\w’])(?:" + MONTHS + "|" + MONTHS.upper() + r")\.?( )(?=\d{1,2}(?:st|nd|rd|th|d)?(?![\w’]))")
 AM_PM = re.compile(r"(?<![\w’])[ap]\.( )(?=m\.)")  # "a. m."
 # words that start a sentence (or are Latin/function words), never a forename or surname
