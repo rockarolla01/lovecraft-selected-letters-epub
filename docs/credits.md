@@ -60,7 +60,7 @@ Fonts considered and rejected are listed in `docs/fonts.md`.
 | [EPUBCheck 5.3.0](https://github.com/w3c/epubcheck) | validating every build | BSD-3-Clause |
 | [Java 21](https://openjdk.org) | runs EPUBCheck | GPL-2.0 with Classpath Exception (OpenJDK) |
 | [Calibre](https://github.com/kovidgoyal/calibre) | e-book viewer; source of the Hunspell dictionaries | GPL-3.0 |
-| [epub-proofreading-helper](https://github.com/rockarolla01/epub-proofreading-helper) | EPUB proofreading against the PDF source; vibe-coded specifically for this project | MIT |
+| [proofreading-helper](https://github.com/rockarolla01/proofreading-helper) | EPUB proofreading against the PDF source; vibe-coded specifically for this project | MIT |
 
 The pipeline's own scripts (`pipeline/`, `scripts/`) build, check and unpack EPUBs with the Python
 standard library only (no `zip` tool needed).
