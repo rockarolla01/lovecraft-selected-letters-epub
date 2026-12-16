@@ -7,9 +7,9 @@ signatures, <h1>/<title>, nav.xhtml and the jacket/cover pages are skipped (shor
 Rules (each space found is reported under its rule):
 
   initials   between initials: "H. P.", "R. I.", "U. S. A."
-  middle     a single middle initial between names: "James F. Morton" (both spaces). Not when the next
-             word starts a sentence (George V. In ...), and not before the initial after a function word
-             (By L. Theobald: only "L. Theobald" is joined)
+  middle     a single middle initial -> the surname: "James F.&#160;Morton". The space after the first
+             name stays ordinary (a whole word may end a line). Not when the next word starts a sentence
+             (George V. In ...)
   ampersand  around "&" between initials: "N. Y. N. H. & H.", "N. Y. C. & H. R."
   surname    last initial -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
              Not after a place abbreviation (R. I., N. Y., ...) or a lone "I.", which usually end a sentence
@@ -79,8 +79,6 @@ def spaces(text):
         if m.group(5) in SENTENCE_WORDS:
             continue
         hits.append((m.start(4), "middle"))
-        if m.group(1) not in SENTENCE_WORDS:
-            hits.append((m.start(2), "middle"))
     for m in AMPERSAND.finditer(text):
         hits += [(m.start(1), "ampersand"), (m.start(2), "ampersand")]
     for m in TITLE.finditer(text):
