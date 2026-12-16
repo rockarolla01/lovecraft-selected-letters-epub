@@ -392,6 +392,12 @@ div.poemLeftWide {
   margin-bottom: 0.6em;
   text-align: center;
 }
+/* keep a poem title with the next line (subtitle or first verse line): no title alone at a page end */
+.poemTitleLeftItalic, .poemTitleNormal,
+.poemTitleNormalLine1, .poemTitleNormalLine2 {
+  page-break-after: avoid;
+  break-after: avoid;
+}
 .poemAuthor {
   text-indent:0;
   margin-top: 1em;
