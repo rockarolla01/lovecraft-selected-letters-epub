@@ -14,8 +14,8 @@ Rules (each space found is reported under its rule):
              inside a chain of initials (H. P.: the "surname" rule)
   forename   an abbreviated first name -> the surname: "Geo.&#160;Schilling", "Chas.&#160;Dickens"
   ampersand  around "&" between initials: "N. Y. N. H. & H.", "N. Y. C. & H. R."
-  surname    last initial -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
-             Not after a place abbreviation (R. I., N. Y., ...) or a lone "I.", which usually end a sentence
+  surname    last initial of a chain -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
+             Not after a place or degree abbreviation (R. I., N. Y., M. D., ...), which usually ends a sentence
   title      Mr. Mrs. Dr. Prof. ... (also MRS. etc.) -> the next capitalised word or initial
   saint      St. -> the next capitalised word, unless the word before is an ordinal (49th) or a
              capitalised street name (Angell St. Here ...: "Street" ending a sentence, listed as
