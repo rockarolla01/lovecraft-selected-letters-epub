@@ -52,7 +52,7 @@ SKIP_TAG = {"h1", "title", "head"}
 # sentence or a new name: places, degrees, railways
 PLACES = {"R. I.", "N. Y.", "N. J.", "N. H.", "N. C.", "S. C.", "D. C.", "U. S.", "U. S. A.", "B. C.",
           "A. D.", "P. O.", "R. R.", "N. E.", "M. D.", "A. B.", "H. R.", "S. D."}
-TITLES = r"Mr|Mrs|Messrs|Dr|Prof|Rev|Capt|Col|Gen|Lieut|Gov|Sen|Hon|Mme|Mlle|Mons|Bros|St"
+TITLES = r"Mr|Mrs|Rt|Messrs|Dr|Prof|Rev|Capt|Col|Gen|Lieut|Gov|Sen|Hon|Mme|Mlle|Mons|Bros|St"
 WORD = r"[A-Z][\w’-]"
 # capitalised words that can stand before "St." meaning Saint (sentence starts, titles, prepositions)
 NOT_STREET = {"And", "But", "Or", "The", "Old", "Our", "Of", "By", "From", "To", "In", "At", "On", "Near",

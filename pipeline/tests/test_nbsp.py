@@ -170,6 +170,10 @@ class Title(Case):
         self.check("MRS. ANNE TILLERY RENSHAW / AUGUST", "MRS.~ANNE TILLERY RENSHAW / AUGUST")
         self.check("MRS. F. C. CLARK / MARCH 18, 1924", "MRS.~F.~C.~CLARK / MARCH~18, 1924")
 
+    def test_right_honourable(self):
+        self.check("Dedicated to the Rt. Hon. Rheinhart Kleiner, Gent.",
+                   "Dedicated to the Rt.~Hon.~Rheinhart Kleiner, Gent.")
+
 
 class Saint(Case):
     def test_saint_after_lower_case_or_punctuation(self):
