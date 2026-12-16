@@ -22,6 +22,7 @@ Rules (each space found is reported under its rule):
   dots       inside a dot run of up to MAX_DOTS dots (". . ."), and between a word and a dot run that
              follows it, so a line never starts with stray dots. Longer runs keep normal spaces: a long
              unbreakable run could not fit a narrow screen
+  dots punct between a dot run (any length) and punctuation after it: ". . . ?", ". . . . ," (Chicago)
 """
 import argparse
 import glob
@@ -60,7 +61,8 @@ SENTENCE_WORDS = {"In", "However", "The", "It", "This", "That", "These", "Those"
                   "What", "When", "Where", "Which", "Who", "Why", "How", "Vivat", "Div", "Capital", "Class"}
 MIDDLE = re.compile(r"(?<![\w’.])([A-Z][a-z’]+)( )([A-Z])\.( )(?=([A-Z][\w’-]+))")
 AMPERSAND = re.compile(r"(?<![\w’])[A-Z]\.( )&amp;( )(?=[A-Z]\.)")
-DOT_RUN = re.compile(r"(?<!\.)\.(?: \.)+(?!\.)")
+# dots separated by spaces or (after an earlier run of this script) by &#160;
+DOT_RUN = re.compile(r"(?<!\.)\.(?:(?: |&#160;)\.)+(?!\.)")
 
 
 def spaces(text):
@@ -102,6 +104,9 @@ def spaces(text):
         hits.append((m.start(1), "number"))
     for m in DOT_RUN.finditer(text):
         run = m.group(0)
+        # punctuation after the run stays with it (Chicago): ". . . ?", ". . . . ,"; not ” ) ] (no space there)
+        if text[m.end():m.end() + 1] == " " and text[m.end() + 1:m.end() + 2] in tuple("?!;:,"):
+            hits.append((m.end(), "dots punct"))
         if run.count(".") > MAX_DOTS:
             hits.append((m.start(), "dots (long run, kept)"))
             continue
@@ -113,7 +118,7 @@ def spaces(text):
     return hits
 
 
-CHANGE = {"initials", "middle", "ampersand", "surname", "title", "saint", "number", "dots"}
+CHANGE = {"initials", "middle", "ampersand", "surname", "title", "saint", "number", "dots", "dots punct"}
 
 
 def process(html, name, report):
@@ -175,7 +180,7 @@ def main():
             if a.write:
                 with open(path, "w", encoding="utf-8", newline="") as f:
                     f.write(new)
-    order = ["initials", "middle", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots (long run, kept)"]
+    order = ["initials", "middle", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots punct", "dots (long run, kept)"]
     for rule in order:
         hits = report.get(rule, [])
         print(f"\n## {rule}: {len(hits)}")
