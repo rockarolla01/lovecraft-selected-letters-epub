@@ -67,6 +67,34 @@ class Initials(Case):
         self.check("Edward J. M. D. Plunkett’s", "Edward J.~M.~D.~Plunkett’s")
 
 
+class Numeral(Case):
+    def test_regnal_numbers(self):
+        self.check("the murder’d Louis XVI, whom", "the murder’d Louis~XVI, whom")
+        self.check("finally King George IV) was", "finally King George~IV) was")
+        self.check("from Shakespeare’s Richard II", "from Shakespeare’s Richard~II")
+        self.check("was Pope Leo VI. Accordingly", "was Pope Leo~VI. Accordingly")
+
+    def test_numbered_labels(self):
+        self.check("splendour—. Act III—A wretched", "splendour—. Act~III—A wretched")
+        self.check("DeBry—Plate XII of Pigafetta’s", "DeBry—Plate~XII of Pigafetta’s")
+        self.check("part in Book V which I had", "part in Book~V which I had")
+
+    def test_one_letter_numeral(self):
+        self.check("change a George V for a Richard", "change a George~V for a Richard")
+        self.check("disabled—Class V Div. G. without", "disabled—Class~V Div. G. without")
+        # before a sentence word "V." is a numeral, not an initial
+        self.check("subject of H.~M.~George V. In early", "subject of H.~M.~George~V. In early")
+        self.check("myself in Class V. Div. G.—totally", "myself in Class~V. Div. G.—totally")
+
+    def test_v_as_middle_initial(self):
+        self.check("with Winifred V. Jackson; the", "with Winifred V.~Jackson; the")
+        self.unchanged("with Winifred V.~Jackson; the")
+        self.unchanged("I took David V. and Sir Richard")
+
+    def test_pronoun_i_not_a_numeral(self):
+        self.unchanged("and Then I went home")
+
+
 class Ampersand(Case):
     def test_railway(self):
         self.check("Mine was N. Y. N. H. &amp; H.; his was", "Mine was N.~Y.~N.~H.~&amp;~H.; his was")
@@ -108,7 +136,8 @@ class MiddleInitial(Case):
         self.check("By L. Theobald, Jun.", "By L.~Theobald, Jun.")
 
     def test_sentence_start_after_initial(self):
-        self.unchanged("King George V. In the evening")
+        # "V." is not joined to "In" as an initial (the Numeral rule joins "George~V." instead)
+        self.check("King George V. In the evening", "King George~V. In the evening")
         self.unchanged("a Capital M. However, the rest")
 
     def test_pronoun_i_not_an_initial(self):

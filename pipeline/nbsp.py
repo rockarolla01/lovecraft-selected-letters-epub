@@ -14,6 +14,10 @@ Rules (each space found is reported under its rule):
              inside a chain of initials (H. P.: the "surname" rule)
   forename   an abbreviated first name -> the surname or an initial: "Geo.&#160;Schilling",
              "Jas.&#160;T.&#160;Pyke"
+  numeral    a name -> a Roman numeral after it: "George&#160;V", "Louis&#160;XVI", "Act&#160;II", "Leo&#160;VI.".
+             Not "I" (Then I ...). A one-letter V/X followed by ". Surname" is a middle initial
+             (Winifred V. Jackson, David V. and ...); only before a capitalised sentence word ("George V. In",
+             "Class V. Div.") is it a numeral. Without a period it is one ("George V for", "Book V which")
   ampersand  around "&" between initials: "N. Y. N. H. & H.", "N. Y. C. & H. R."
   surname    last initial of a chain -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
              Not after a place or degree abbreviation (R. I., N. Y., M. D., ...), which usually ends a sentence
@@ -67,6 +71,8 @@ MIDDLE = re.compile(r"(?<![\w’.])([A-HJ-Z])\.( )(?=([A-Z][\w’-]*))")
 CHAIN_BEFORE = re.compile(r"(?<![\w’])[A-Z]\.(?: |&#160;)$")
 FORENAMES = r"Geo|Wm|Chas|Thos|Jas|Jno|Saml|Benj|Robt|Edw|Jos|Danl|Richd|Fredk|Nathl|Alexr|Wilfd"
 FORENAME = re.compile(r"(?<![\w’])(" + FORENAMES + r")\.( )(?=" + WORD + r"|[A-Z]\.)")
+NUMERAL = re.compile(r"(?<![\w’])[A-Z][a-z’]+( )(X{0,3}(?:IX|IV|V?I{0,3}))(?![\w’])")
+AFTER_PERIOD = re.compile(r"\.(?:\s|&#160;)+([A-Z][\w’-]*)")
 AMPERSAND = re.compile(r"(?<![\w’])[A-Z]\.( )&amp;( )(?=[A-Z]\.)")
 # dots separated by spaces or (after an earlier run of this script) by &#160;
 DOT_RUN = re.compile(r"(?<!\.)\.(?:(?: |&#160;)\.)+(?!\.)")
@@ -93,6 +99,15 @@ def spaces(text):
         hits.append((m.start(2), "middle"))
     for m in FORENAME.finditer(text):
         hits.append((m.start(2), "forename"))
+    for m in NUMERAL.finditer(text):
+        num = m.group(2)
+        if not num or num == "I":
+            continue
+        if num in ("V", "X") and text[m.end():m.end() + 1] == ".":
+            after = AFTER_PERIOD.match(text, m.end())
+            if not (after and after.group(1).capitalize() in SENTENCE_WORDS):
+                continue  # an initial: "Winifred V. Jackson", "David V. and", "David V. " before a tag
+        hits.append((m.start(1), "numeral"))
     for m in AMPERSAND.finditer(text):
         hits += [(m.start(1), "ampersand"), (m.start(2), "ampersand")]
     for m in TITLE.finditer(text):
@@ -130,7 +145,7 @@ def spaces(text):
     return hits
 
 
-CHANGE = {"initials", "middle", "forename", "ampersand", "surname", "title", "saint", "number", "dots", "dots punct"}
+CHANGE = {"initials", "middle", "forename", "numeral", "ampersand", "surname", "title", "saint", "number", "dots", "dots punct"}
 
 
 def process(html, name, report):
@@ -192,7 +207,7 @@ def main():
             if a.write:
                 with open(path, "w", encoding="utf-8", newline="") as f:
                     f.write(new)
-    order = ["initials", "middle", "forename", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots punct", "dots (long run, kept)"]
+    order = ["initials", "middle", "forename", "numeral", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots punct", "dots (long run, kept)"]
     for rule in order:
         hits = report.get(rule, [])
         print(f"\n## {rule}: {len(hits)}")
