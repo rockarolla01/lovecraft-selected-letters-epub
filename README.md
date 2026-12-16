@@ -11,7 +11,7 @@ uncorrected ones on its errata pages; all releases are on the [Releases](https:/
 
 | Volume | Letters | Version | Released | EPUB |
 |---|---|---|---|---|
-| I (1911–1924) | 1–178 | — | — | not released yet |
+| I (1911–1924) | 1–178 | 1.0.0 | 2026-12-16 | [lovecraft_selected_letters_1_v1.0.0.epub](https://github.com/rockarolla01/lovecraft-selected-letters-epub/releases/download/vol1-v1.0.0/lovecraft_selected_letters_1_v1.0.0.epub) |
 | II (1925–1929) | 179–359 | — | — | in progress |
 | III–V | | | | planned |
 <!-- On release, fill in the row (docs/editions.md, "Making a release"), e.g.:
