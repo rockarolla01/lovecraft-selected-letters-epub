@@ -7,9 +7,11 @@ signatures, <h1>/<title>, nav.xhtml and the jacket/cover pages are skipped (shor
 Rules (each space found is reported under its rule):
 
   initials   between initials: "H. P.", "R. I.", "U. S. A."
-  middle     a single middle initial -> the surname: "James F.&#160;Morton". The space after the first
-             name stays ordinary (a whole word may end a line). Not when the next word starts a sentence
-             (George V. In ...)
+  middle     a single initial -> the next capitalised word, in any case: "James F.&#160;Morton",
+             "W.&#160;Paul Cook", "JAMES F.&#160;MORTON", "M.&#160;Tullius Cicero". The space before the
+             initial and between full words stays ordinary (a whole word may end a line). Not when the next
+             word starts a sentence (George V. In ...), not for "I." (the pronoun ends sentences), not
+             inside a chain of initials (H. P.: the "surname" rule)
   forename   an abbreviated first name -> the surname: "Geo.&#160;Schilling", "Chas.&#160;Dickens"
   ampersand  around "&" between initials: "N. Y. N. H. & H.", "N. Y. C. & H. R."
   surname    last initial -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
@@ -60,7 +62,8 @@ SENTENCE_WORDS = {"In", "However", "The", "It", "This", "That", "These", "Those"
                   "But", "And", "Or", "So", "If", "As", "At", "On", "Of", "To", "By", "For", "From", "With",
                   "Not", "No", "Yes", "Now", "He", "She", "We", "They", "You", "I", "My", "His", "Her", "Our",
                   "What", "When", "Where", "Which", "Who", "Why", "How", "Vivat", "Div", "Capital", "Class"}
-MIDDLE = re.compile(r"(?<![\w’.])([A-Z][a-z’]+)( )([A-Z])\.( )(?=([A-Z][\w’-]+))")
+MIDDLE = re.compile(r"(?<![\w’.])([A-HJ-Z])\.( )(?=([A-Z][\w’-]*))")
+CHAIN_BEFORE = re.compile(r"(?<![\w’])[A-Z]\.(?: |&#160;)$")
 FORENAMES = r"Geo|Wm|Chas|Thos|Jas|Jno|Saml|Benj|Robt|Edw|Jos|Danl|Richd|Fredk|Nathl|Alexr|Wilfd"
 FORENAME = re.compile(r"(?<![\w’])(" + FORENAMES + r")\.( )(?=" + WORD + ")")
 AMPERSAND = re.compile(r"(?<![\w’])[A-Z]\.( )&amp;( )(?=[A-Z]\.)")
@@ -81,9 +84,12 @@ def spaces(text):
             if chain not in PLACES:
                 hits.append((m.start(2), "surname"))
     for m in MIDDLE.finditer(text):
-        if m.group(5) in SENTENCE_WORDS:
-            continue
-        hits.append((m.start(4), "middle"))
+        nxt = m.group(3)
+        if nxt.capitalize() in SENTENCE_WORDS or re.match(r"[A-Z]\.", text[m.end():m.end() + 2]):
+            continue  # a sentence start, or the next initial of a chain
+        if CHAIN_BEFORE.search(text[:m.start()]):
+            continue  # the last initial of a chain: the "surname" rule decides
+        hits.append((m.start(2), "middle"))
     for m in FORENAME.finditer(text):
         hits.append((m.start(2), "forename"))
     for m in AMPERSAND.finditer(text):
