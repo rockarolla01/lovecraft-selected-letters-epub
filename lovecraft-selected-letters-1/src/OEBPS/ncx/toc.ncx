@@ -12,25 +12,25 @@
 <navMap>
   <navPoint id="navPoint1">
     <navLabel>
-      <text>CONTENTS</text>
+      <text>Contents</text>
     </navLabel>
     <content src="../Text/Contents.xhtml" />
   </navPoint>
   <navPoint id="navPoint2">
     <navLabel>
-      <text>ILLUSTRATIONS</text>
+      <text>Illustrations</text>
     </navLabel>
     <content src="../Text/Illustrations.xhtml" />
   </navPoint>
   <navPoint id="navPoint3">
     <navLabel>
-      <text>PREFACE</text>
+      <text>Preface</text>
     </navLabel>
     <content src="../Text/Preface.xhtml" />
   </navPoint>
   <navPoint id="navPoint4">
     <navLabel>
-      <text>SELECTED LETTERS</text>
+      <text>Selected Letters</text>
     </navLabel>
     <content src="../Text/HalfTitle.xhtml" />
   </navPoint>
