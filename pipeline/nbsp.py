@@ -1,0 +1,177 @@
+"""Put no-break spaces (U+00A0, written as &#160;) where a line break would split a unit.
+
+    python -I pipeline/nbsp.py lovecraft-selected-letters-1/src [--report nbsp.md] [--write]
+
+Without --write it only reports. Only text between tags inside <body> is changed; letter headings,
+signatures, <h1>/<title>, nav.xhtml and the jacket/cover pages are skipped (short lines that never wrap).
+Rules (each space found is reported under its rule):
+
+  initials   between initials: "H. P.", "R. I.", "U. S. A."
+  surname    last initial -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
+             Not after a place abbreviation (R. I., N. Y., ...) or a lone "I.", which usually end a sentence
+  title      Mr. Mrs. Dr. Prof. ... -> the next capitalised word
+  saint      St. -> the next capitalised word, unless the word before is an ordinal (49th) or a
+             capitalised street name (Angell St. Here ...: "Street" ending a sentence, listed as
+             "street, kept"). NOT_STREET words (And, Bishop, ...) before St. don't count as street names.
+             St. at the start of a text node (word before it unknown) is listed as "saint?" and kept
+  number     No. / Nos. / Vol. / p. / pp. -> a number; a number -> a.m. / p.m.; inside "a. m."
+  dots       inside a dot run of up to MAX_DOTS dots (". . ."), and between a word and a dot run that
+             follows it, so a line never starts with stray dots. Longer runs keep normal spaces: a long
+             unbreakable run could not fit a narrow screen
+"""
+import argparse
+import glob
+import os
+import re
+import sys
+from collections import defaultdict
+
+NBSP = " "
+MAX_DOTS = 5
+TOKEN = re.compile(r"(<[^>]*>)")
+SKIP_FILES = {"nav.xhtml", "cover.xhtml", "BackCover.xhtml"}
+SKIP_CLASS = re.compile(r'class="[^"]*\b(letterHeadingsBlock|signature|letterHeading|letterSignature\w*)\b')
+SKIP_TAG = {"h1", "title", "head"}
+# abbreviations that are not a person's initials, so the next capitalised word usually starts a new
+# sentence or a new name: places, degrees, railways
+PLACES = {"R. I.", "N. Y.", "N. J.", "N. H.", "N. C.", "S. C.", "D. C.", "U. S.", "U. S. A.", "B. C.",
+          "A. D.", "P. O.", "R. R.", "N. E.", "M. D.", "A. B.", "H. R.", "S. D."}
+TITLES = r"Mr|Mrs|Messrs|Dr|Prof|Rev|Capt|Col|Gen|Lieut|Gov|Sen|Hon|Mme|Mlle|Mons|Bros|St"
+WORD = r"[A-Z][\w’-]"
+# capitalised words that can stand before "St." meaning Saint (sentence starts, titles, prepositions)
+NOT_STREET = {"And", "But", "Or", "The", "Old", "Our", "Of", "By", "From", "To", "In", "At", "On", "Near",
+              "Bishop", "Father", "Brother", "Sister", "Saint", "Yes", "No", "O", "Oh", "A"}
+PREV_WORD = re.compile(r"([\w’-]+)\W*$")
+
+INITIAL_CHAIN = re.compile(r"(?<![\w’])((?:[A-Z]\. )+[A-Z]\.)(?:( )(?=" + WORD + "))?")
+TITLE = re.compile(r"(?<![\w’])(" + TITLES + r")\.( )(?=" + WORD + ")")
+NUMBER_BEFORE = re.compile(r"(?<![\w’])(No|Nos|Vol|Vols|p|pp)\.( )(?=[\dIVXLC]+\b)")
+NUMBER_AFTER = re.compile(r"(\d)( )(?=[ap]\.\s?m\.)")
+AM_PM = re.compile(r"(?<![\w’])[ap]\.( )(?=m\.)")  # "a. m."
+DOT_RUN = re.compile(r"(?<!\.)\.(?: \.)+(?!\.)")
+
+
+def spaces(text):
+    """(index of the space, rule) for each space in a text node that should become a no-break space."""
+    hits = []
+    for m in INITIAL_CHAIN.finditer(text):
+        chain = m.group(1)
+        start = m.start(1)
+        for i, ch in enumerate(chain):
+            if ch == " ":
+                hits.append((start + i, "initials"))
+        if m.group(2):
+            if chain not in PLACES:
+                hits.append((m.start(2), "surname"))
+    for m in TITLE.finditer(text):
+        if m.group(1) != "St":
+            hits.append((m.start(2), "title"))
+            continue
+        before = text[:m.start(1)]
+        if not before.strip():
+            hits.append((m.start(2), "saint?"))
+            continue
+        w = PREV_WORD.search(before) if before.endswith(" ") else None
+        prev = w.group(1) if w else ""
+        street = bool(re.fullmatch(r"\d+(st|nd|rd|th|d)", prev)) or (
+            prev[:1].isupper() and prev not in NOT_STREET and before.endswith(prev + " "))
+        hits.append((m.start(2), "street, kept" if street else "saint"))
+    for m in NUMBER_BEFORE.finditer(text):
+        hits.append((m.start(2), "number"))
+    for m in NUMBER_AFTER.finditer(text):
+        hits.append((m.start(2), "number"))
+    for m in AM_PM.finditer(text):
+        hits.append((m.start(1), "number"))
+    for m in DOT_RUN.finditer(text):
+        run = m.group(0)
+        if run.count(".") > MAX_DOTS:
+            hits.append((m.start(), "dots (long run, kept)"))
+            continue
+        for i, ch in enumerate(run):
+            if ch == " ":
+                hits.append((m.start() + i, "dots"))
+        if m.start() >= 2 and text[m.start() - 1] == " " and re.match(r"[\w’”!?,;:)]", text[m.start() - 2]):
+            hits.append((m.start() - 1, "dots"))
+    return hits
+
+
+CHANGE = {"initials", "surname", "title", "saint", "number", "dots"}
+
+
+def process(html, name, report):
+    parts = TOKEN.split(html)
+    stack = []  # (tag, skip)
+    in_body = False
+    for k, part in enumerate(parts):
+        if k % 2:
+            m = re.match(r"<(/?)([\w:]+)", part)
+            if not m:
+                continue
+            closing, tag = m.group(1), m.group(2).lower()
+            if tag == "body":
+                in_body = not closing
+            if part.endswith("/>"):
+                continue
+            if closing:
+                while stack:
+                    if stack.pop()[0] == tag:
+                        break
+            else:
+                skip = tag in SKIP_TAG or bool(SKIP_CLASS.search(part)) or (bool(stack) and stack[-1][1])
+                stack.append((tag, skip))
+            continue
+        if not in_body or (stack and stack[-1][1]) or not part.strip():
+            continue
+        hits = spaces(part)
+        if not hits:
+            continue
+        chars = list(part)
+        for i, rule in sorted(set(hits)):
+            a = part[max(0, i - 30):i].replace("\n", " ")
+            b = part[i + 1:i + 31].replace("\n", " ")
+            report[rule].append(f"{name}: {a}[_]{b}")
+            if rule in CHANGE:
+                chars[i] = "&#160;"
+        parts[k] = "".join(chars)
+    return "".join(parts)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("src")
+    ap.add_argument("--report", help="write every hit to this Markdown file")
+    ap.add_argument("--samples", type=int, default=8, help="hits shown per rule on the console")
+    ap.add_argument("--write", action="store_true")
+    a = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+    report, changed = defaultdict(list), 0
+    for path in sorted(glob.glob(os.path.join(a.src, "OEBPS", "Text", "*.xhtml"))):
+        name = os.path.basename(path)
+        if name in SKIP_FILES:
+            continue
+        with open(path, encoding="utf-8", newline="") as f:
+            html = f.read()
+        new = process(html, name, report)
+        if new != html:
+            changed += 1
+            if a.write:
+                with open(path, "w", encoding="utf-8", newline="") as f:
+                    f.write(new)
+    order = ["initials", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots (long run, kept)"]
+    for rule in order:
+        hits = report.get(rule, [])
+        print(f"\n## {rule}: {len(hits)}")
+        step = max(1, len(hits) // max(1, a.samples))
+        for h in hits[::step][:a.samples]:
+            print("  " + h)
+    if a.report:
+        with open(a.report, "w", encoding="utf-8") as f:
+            for rule in order:
+                hits = report.get(rule, [])
+                f.write(f"## {rule}: {len(hits)}\n\n" + "".join(f"- `{h}`\n" for h in hits) + "\n")
+    total = sum(len(report[r]) for r in CHANGE)
+    print(f"\n{total} spaces -> &#160; in {changed} files {'changed' if a.write else '(dry run, nothing written)'}")
+
+
+if __name__ == "__main__":
+    main()
