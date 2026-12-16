@@ -150,6 +150,9 @@ class Forename(Case):
         self.check("English. Chas. Dickens I cannot bear", "English. Chas.~Dickens I cannot bear")
         self.check("the publisher Wm. Goddard, whose", "the publisher Wm.~Goddard, whose")
         self.check("(for Saml. Fraunces’ painting", "(for Saml.~Fraunces’ painting")
+        self.check("such inscriptions as “Tho. Lovecraft, Gent. His Book, 1787”",
+                   "such inscriptions as “Tho.~Lovecraft, Gent. His Book, 1787”")
+        self.check("Thos. Lovecraft", "Thos.~Lovecraft")
 
     def test_abbreviated_first_name_before_initial(self):
         self.check("To the Rev.~Jas. T.~Pyke—United", "To the Rev.~Jas.~T.~Pyke—United")
@@ -173,6 +176,13 @@ class Title(Case):
     def test_right_honourable(self):
         self.check("Dedicated to the Rt. Hon. Rheinhart Kleiner, Gent.",
                    "Dedicated to the Rt.~Hon.~Rheinhart Kleiner, Gent.")
+
+    def test_more_titles(self):
+        self.check("that of Ld. Byron’s verse", "that of Ld.~Byron’s verse")
+        self.check("On Genl. Robert Edward Lee", "On Genl.~Robert Edward Lee")
+        self.check("examination, Maj. Augustus W. Calder, has", "examination, Maj.~Augustus W.~Calder, has")
+        self.check("the brother of Pres. Lowell of Harvard", "the brother of Pres.~Lowell of Harvard")
+        self.check("of displacing Sig. Caruso as", "of displacing Sig.~Caruso as")
 
 
 class Saint(Case):

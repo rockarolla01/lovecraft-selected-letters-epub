@@ -52,7 +52,7 @@ SKIP_TAG = {"h1", "title", "head"}
 # sentence or a new name: places, degrees, railways
 PLACES = {"R. I.", "N. Y.", "N. J.", "N. H.", "N. C.", "S. C.", "D. C.", "U. S.", "U. S. A.", "B. C.",
           "A. D.", "P. O.", "R. R.", "N. E.", "M. D.", "A. B.", "H. R.", "S. D."}
-TITLES = r"Mr|Mrs|Rt|Messrs|Dr|Prof|Rev|Capt|Col|Gen|Lieut|Gov|Sen|Hon|Mme|Mlle|Mons|Bros|St"
+TITLES = r"Mr|Mrs|Rt|Ld|Genl|Maj|Pres|Sig|Messrs|Dr|Prof|Rev|Capt|Col|Gen|Lieut|Gov|Sen|Hon|Mme|Mlle|Mons|Bros|St"
 WORD = r"[A-Z][\w’-]"
 # capitalised words that can stand before "St." meaning Saint (sentence starts, titles, prepositions)
 NOT_STREET = {"And", "But", "Or", "The", "Old", "Our", "Of", "By", "From", "To", "In", "At", "On", "Near",
@@ -78,7 +78,7 @@ SENTENCE_WORDS = {"In", "However", "The", "It", "This", "That", "These", "Those"
                   "What", "When", "Where", "Which", "Who", "Why", "How", "Vivat", "Div", "Capital", "Class"}
 MIDDLE = re.compile(r"(?<![\w’.])([A-HJ-Z])\.( )(?=([A-Z][\w’-]*))")
 CHAIN_BEFORE = re.compile(r"(?<![\w’])[A-Z]\.(?: |&#160;)$")
-FORENAMES = r"Geo|Wm|Chas|Thos|Jas|Jno|Saml|Benj|Robt|Edw|Jos|Danl|Richd|Fredk|Nathl|Alexr|Wilfd"
+FORENAMES = r"Geo|Wm|Chas|Thos|Tho|Jas|Jno|Saml|Benj|Robt|Edw|Jos|Danl|Richd|Fredk|Nathl|Alexr|Wilfd"
 FORENAME = re.compile(r"(?<![\w’])(" + FORENAMES + r")\.( )(?=" + WORD + r"|[A-Z]\.)")
 NUMERAL = re.compile(r"(?<![\w’])[A-Z][a-z’]+( )(X{0,3}(?:IX|IV|V?I{0,3}))(?![\w’])")
 AFTER_PERIOD = re.compile(r"\.(?:\s|&#160;)+([A-Z][\w’-]*)")
