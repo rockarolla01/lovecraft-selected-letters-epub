@@ -7,6 +7,9 @@ signatures, <h1>/<title>, nav.xhtml and the jacket/cover pages are skipped (shor
 Rules (each space found is reported under its rule):
 
   initials   between initials: "H. P.", "R. I.", "U. S. A."
+  middle     a single middle initial between names: "James F. Morton" (both spaces). Not when the next
+             word starts a sentence (George V. In ...), and not before the initial after a function word
+             (By L. Theobald: only "L. Theobald" is joined)
   ampersand  around "&" between initials: "N. Y. N. H. & H.", "N. Y. C. & H. R."
   surname    last initial -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
              Not after a place abbreviation (R. I., N. Y., ...) or a lone "I.", which usually end a sentence
@@ -50,6 +53,12 @@ TITLE = re.compile(r"(?<![\w’])(" + TITLES + r"|" + TITLES.upper() + r")\.( )(
 NUMBER_BEFORE = re.compile(r"(?<![\w’])(No|Nos|Vol|Vols|p|pp)\.( )(?=[\dIVXLC]+\b)")
 NUMBER_AFTER = re.compile(r"(\d)( )(?=[ap]\.\s?m\.)")
 AM_PM = re.compile(r"(?<![\w’])[ap]\.( )(?=m\.)")  # "a. m."
+# words that start a sentence (or are Latin/function words), never a forename or surname
+SENTENCE_WORDS = {"In", "However", "The", "It", "This", "That", "These", "Those", "There", "Then", "Thus",
+                  "But", "And", "Or", "So", "If", "As", "At", "On", "Of", "To", "By", "For", "From", "With",
+                  "Not", "No", "Yes", "Now", "He", "She", "We", "They", "You", "I", "My", "His", "Her", "Our",
+                  "What", "When", "Where", "Which", "Who", "Why", "How", "Vivat", "Div", "Capital", "Class"}
+MIDDLE = re.compile(r"(?<![\w’.])([A-Z][a-z’]+)( )([A-Z])\.( )(?=([A-Z][\w’-]+))")
 AMPERSAND = re.compile(r"(?<![\w’])[A-Z]\.( )&amp;( )(?=[A-Z]\.)")
 DOT_RUN = re.compile(r"(?<!\.)\.(?: \.)+(?!\.)")
 
@@ -66,6 +75,12 @@ def spaces(text):
         if m.group(2):
             if chain not in PLACES:
                 hits.append((m.start(2), "surname"))
+    for m in MIDDLE.finditer(text):
+        if m.group(5) in SENTENCE_WORDS:
+            continue
+        hits.append((m.start(4), "middle"))
+        if m.group(1) not in SENTENCE_WORDS:
+            hits.append((m.start(2), "middle"))
     for m in AMPERSAND.finditer(text):
         hits += [(m.start(1), "ampersand"), (m.start(2), "ampersand")]
     for m in TITLE.finditer(text):
@@ -100,7 +115,7 @@ def spaces(text):
     return hits
 
 
-CHANGE = {"initials", "ampersand", "surname", "title", "saint", "number", "dots"}
+CHANGE = {"initials", "middle", "ampersand", "surname", "title", "saint", "number", "dots"}
 
 
 def process(html, name, report):
@@ -162,7 +177,7 @@ def main():
             if a.write:
                 with open(path, "w", encoding="utf-8", newline="") as f:
                     f.write(new)
-    order = ["initials", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots (long run, kept)"]
+    order = ["initials", "middle", "ampersand", "surname", "title", "saint", "saint?", "street, kept", "number", "dots", "dots (long run, kept)"]
     for rule in order:
         hits = report.get(rule, [])
         print(f"\n## {rule}: {len(hits)}")
