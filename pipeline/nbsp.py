@@ -9,7 +9,7 @@ Rules (each space found is reported under its rule):
   initials   between initials: "H. P.", "R. I.", "U. S. A."
   surname    last initial -> the next capitalised word: "H. P. Lovecraft", "C. A. Smith".
              Not after a place abbreviation (R. I., N. Y., ...) or a lone "I.", which usually end a sentence
-  title      Mr. Mrs. Dr. Prof. ... -> the next capitalised word
+  title      Mr. Mrs. Dr. Prof. ... (also MRS. etc.) -> the next capitalised word or initial
   saint      St. -> the next capitalised word, unless the word before is an ordinal (49th) or a
              capitalised street name (Angell St. Here ...: "Street" ending a sentence, listed as
              "street, kept"). NOT_STREET words (And, Bishop, ...) before St. don't count as street names.
@@ -44,7 +44,8 @@ NOT_STREET = {"And", "But", "Or", "The", "Old", "Our", "Of", "By", "From", "To",
 PREV_WORD = re.compile(r"([\w’-]+)\W*$")
 
 INITIAL_CHAIN = re.compile(r"(?<![\w’])((?:[A-Z]\. )+[A-Z]\.)(?:( )(?=" + WORD + "))?")
-TITLE = re.compile(r"(?<![\w’])(" + TITLES + r")\.( )(?=" + WORD + ")")
+# a title in any case (MRS. in the Contents) -> a capitalised word or an initial (Mrs. F. C. Clark)
+TITLE = re.compile(r"(?<![\w’])(" + TITLES + r"|" + TITLES.upper() + r")\.( )(?=" + WORD + r"|[A-Z]\.)")
 NUMBER_BEFORE = re.compile(r"(?<![\w’])(No|Nos|Vol|Vols|p|pp)\.( )(?=[\dIVXLC]+\b)")
 NUMBER_AFTER = re.compile(r"(\d)( )(?=[ap]\.\s?m\.)")
 AM_PM = re.compile(r"(?<![\w’])[ap]\.( )(?=m\.)")  # "a. m."
@@ -64,7 +65,7 @@ def spaces(text):
             if chain not in PLACES:
                 hits.append((m.start(2), "surname"))
     for m in TITLE.finditer(text):
-        if m.group(1) != "St":
+        if m.group(1) not in ("St", "ST"):
             hits.append((m.start(2), "title"))
             continue
         before = text[:m.start(1)]
